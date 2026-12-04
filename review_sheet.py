@@ -103,11 +103,7 @@ def make():
         if ok(k, 4 if a == 'menus' else 12) and len(en[k]) < 900:
             by_area[a].append(k)
     take('menus', by_area['menus'], 25)
-    by_top = defaultdict(list)                       # base text: spread over sections (books, goals, items...)
-    for k in by_area['base']:
-        by_top[k[0].split('/')[0]].append(k)
-    for top, ks in sorted(by_top.items()):
-        take('base', ks, max(2, round(30 * len(ks) / len(by_area['base']))))
+    # (the base text in translations/base_pl.txt is not sampled: it is not distributed with this project)
     take('books', by_area['books'], 20)
 
     # voice subtitles: per speaker group (as in the earlier sample sheet)

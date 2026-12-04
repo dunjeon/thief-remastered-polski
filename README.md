@@ -119,7 +119,7 @@ Najbardziej przydadzą się uwagi do tłumaczenia od osób, które grają po pol
 
 1. Pobierz **[`review/arkusz_recenzji.csv`](review/arkusz_recenzji.csv)** i otwórz go w Excelu albo LibreOffice Calc
    (separator: średnik, kodowanie UTF-8).
-2. Arkusz zawiera ok. 220 przykładowych zdań ze wszystkich części gry, z oryginałem angielskim.
+2. Arkusz zawiera ok. 190 przykładowych zdań (menu, dialogi, książki z misji 21–24, filmy), z oryginałem angielskim.
    Dla każdego wpisz **ocenę 1–5**, a jeśli coś brzmi źle — **lepszą wersję** i ewentualne uwagi.
 3. Odeślij plik w zgłoszeniu (*Issue*) albo jako *Pull Request*.
 
@@ -227,8 +227,8 @@ The package contains no game files and downloads nothing.
 
 ### Reviewing the translation
 
-[`review/arkusz_recenzji.csv`](review/arkusz_recenzji.csv) is a review sheet with ~220 sample lines from every
-area (menus, books and objectives, missions 21–24, voice subtitles by speaker, cutscenes), each with the English
+[`review/arkusz_recenzji.csv`](review/arkusz_recenzji.csv) is a review sheet with ~190 sample lines from the areas
+translated in this project (menus, missions 21–24 books and objectives, voice subtitles by speaker, cutscenes), each with the English
 original. Reviewers fill in **Ocena 1-5 / Rating**, **Lepsza wersja / Better version** and **Uwagi / Notes**.
 
 ```bash
