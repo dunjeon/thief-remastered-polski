@@ -48,11 +48,14 @@ with an installer for Windows and Linux / Steam Deck.
   </tr>
   <tr>
     <td><img src="docs/screenshots/napisy_film.jpg" alt="Polskie napisy w filmie wprowadzającym"></td>
-    <td><img src="docs/screenshots/mapa.jpg" alt="Mapa misji: polskie menu, angielskie napisy na rysunku mapy"></td>
+    <td><img src="docs/screenshots/mapa.jpg" alt="Mapa posiadłości Bafforda, parter, z polskimi napisami"></td>
   </tr>
   <tr>
     <td align="center">✅ <em>Napisy w filmach</em> (głos pozostaje angielski)</td>
-    <td align="center">✅ <em>Menu mapy</em> · <em>zrzut sprzed dodania polskich map, dziś napisy na mapie też są po polsku</em></td>
+    <td align="center">✅ <em>Mapy misji z polskimi napisami</em> (mapy: raven4444)</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="docs/screenshots/mapa_pietro.jpg" width="50%" alt="Mapa posiadłości Bafforda, 1. piętro, z polskimi napisami"><br>✅ <em>Druga strona mapy: 1. piętro</em></td>
   </tr>
 </table>
 
@@ -215,11 +218,14 @@ Wszystkie znaki towarowe należą do ich właścicieli.
   </tr>
   <tr>
     <td><img src="docs/screenshots/napisy_film.jpg" alt="Polish subtitles in the intro cutscene"></td>
-    <td><img src="docs/screenshots/mapa.jpg" alt="Mission map: Polish menu, English handwriting on the map"></td>
+    <td><img src="docs/screenshots/mapa.jpg" alt="Bafford's Manor map, ground floor, with Polish lettering"></td>
   </tr>
   <tr>
     <td align="center">✅ <em>Cutscene subtitles</em> (voice stays English)</td>
-    <td align="center">✅ <em>Map menu</em> · <em>screenshot taken before the Polish maps were added; the map lettering is now Polish too</em></td>
+    <td align="center">✅ <em>Mission maps with Polish lettering</em> (maps by raven4444)</td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="docs/screenshots/mapa_pietro.jpg" width="50%" alt="Bafford's Manor map, first floor, with Polish lettering"><br>✅ <em>Second map page: first floor</em></td>
   </tr>
 </table>
 
