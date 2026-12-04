@@ -385,6 +385,7 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
 | Cragscleft | Rozpadliny |
 | Dayport | Dzienny Port |
 | Shalebridge | Przedmoście |
+| Taffer (insult) | łacher |
 | The Tarnished Mirror | Zmatowiałe Zwierciadło |
 | Guard (speaker label) | WARTOWNIK |
 

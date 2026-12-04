@@ -75,6 +75,7 @@ TERMS = [
     (r'Garret[a-ząęłóśźż]*|Garrecie', 'Garrett vocative (expect Garretcie)', r'Garrecie'),
     (r'Dayport|Dzienn[a-z]* Port', 'Dayport (expect Dzienny Port)', r'Dayport'),
     (r'Shalebridge|Przedmo|Łupkow', 'Shalebridge (expect Przedmoście)', r'Shalebridge|Łupkow[a-z]* Most'),
+    (r'[Tt]affer|TAFFER|[Łł]acher|ŁACHER', 'taffer (expect łacher)', r'[Tt]affer|TAFFER'),
     (r'Cragscleft|Rozpadlin', 'Cragscleft (expect Rozpadliny)', r'Cragscleft'),
     (r'burrick|bełkotliwc', 'burrick (expect bełkotliwiec)', r'burrick'),
     (r'Cutty|Kusy|Kusego|Kusem', 'Cutty (expect Kusy)', r'Cutty'),
