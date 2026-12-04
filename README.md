@@ -66,7 +66,7 @@ Tłumaczenie nie zostało jeszcze w całości sprawdzone przez wielu graczy — 
 
 ### Instalacja — Windows
 
-1. Zdobądź paczkę `Thief-Polski.zip` (nie jest publikowana w tym repozytorium — patrz [Budowanie](#building)).
+1. Pobierz **`Thief-Polski.zip`** ze strony **[Releases](https://github.com/dunjeon/thief-remastered-polski/releases/latest)**.
 2. **Zamknij grę.**
 3. Rozpakuj archiwum w dowolne miejsce (np. na Pulpit).
 4. Kliknij dwukrotnie **`ZAINSTALUJ.bat`**.
@@ -228,7 +228,7 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 
 ### Installing — Windows
 
-1. Get `Thief-Polski.zip` (not published in this repository — see [Building](#building)).
+1. Download **`Thief-Polski.zip`** from **[Releases](https://github.com/dunjeon/thief-remastered-polski/releases/latest)**.
 2. **Close the game.**
 3. Extract the zip anywhere.
 4. Double-click **`ZAINSTALUJ.bat`** ("install").
@@ -374,6 +374,7 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
 | Cutty | Kusy |
 | burrick | bełkotliwiec |
 | Constantine / Felix | Konstantyn / Feliks |
+| Viktoria | Wiktoria |
 | Guildmaster | Mistrz Gildii |
 | City Wardens | Zarządcy Miasta |
 | Lost City / Precursors | Zaginione Miasto / Prekursorzy |
