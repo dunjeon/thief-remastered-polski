@@ -1,0 +1,317 @@
+# Thief: The Dark Project Remastered — Polska wersja językowa / Polish translation
+
+**[Polski](#polski)** · **[English](#english)**
+
+Nieoficjalne tłumaczenie tekstów gry *Thief: The Dark Project Remastered* (Nightdive Studios) na język polski,
+z instalatorem dla Windows i Linuksa / Steam Decka.
+Unofficial Polish text translation of *Thief: The Dark Project Remastered* (Nightdive Studios),
+with an installer for Windows and Linux / Steam Deck.
+
+---
+
+## Polski
+
+### Co jest przetłumaczone
+
+| Część gry | Stan |
+| --- | --- |
+| Menu, opcje, osiągnięcia, podpowiedzi | ✅ gotowe |
+| Napisy do dialogów (4253 kwestie) | ✅ gotowe |
+| Książki, listy, zwoje, zadania misji, nazwy przedmiotów | ✅ gotowe, także misje 21–24 |
+| Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” |
+| Polskie litery w czcionkach książek | ✅ gotowe |
+| Głosy | ❌ pozostają angielskie |
+
+Tłumaczenie nie zostało jeszcze w całości sprawdzone przez wielu graczy — [pomóż je poprawić](#jak-pomóc).
+
+### Wymagania
+
+- Thief: The Dark Project Remastered ze Steama (Windows, Linux przez Proton albo Steam Deck).
+- ok. 650 MB wolnego miejsca na dysku z grą (na czas instalacji).
+- Linux / Steam Deck: `python3` (jest w praktycznie każdej dystrybucji i na Steam Decku).
+
+### Instalacja — Windows
+
+1. Pobierz `Thief-Polski.zip` z zakładki **[Releases](../../releases/latest)**.
+2. **Zamknij grę.**
+3. Rozpakuj archiwum w dowolne miejsce (np. na Pulpit).
+4. Kliknij dwukrotnie **`ZAINSTALUJ.bat`**.
+   - Jeśli pojawi się niebieskie okno „System Windows ochronił ten komputer”:
+     kliknij **„Więcej informacji”**, a potem **„Uruchom mimo to”**.
+5. Uruchom grę. Język przełącza się sam; jeśli nie: **Ustawienia → Język → Polski** (w angielskiej wersji menu: *Options → Language*).
+
+### Instalacja — Linux
+
+1. Pobierz i rozpakuj `Thief-Polski.zip`, **zamknij grę**.
+2. W terminalu, w rozpakowanym folderze:
+   ```bash
+   bash zainstaluj_linux.sh
+   ```
+3. Uruchom grę. Jeśli trzeba: **Ustawienia → Język → Polski** (w angielskiej wersji menu: *Options → Language*).
+
+### Instalacja — Steam Deck
+
+1. Przełącz Decka w **tryb pulpitu** (przycisk Steam → Zasilanie → Przełącz na pulpit).
+2. Pobierz `Thief-Polski.zip` przeglądarką i rozpakuj go (prawy przycisk → *Extract → Extract archive here*).
+3. Otwórz rozpakowany folder w menedżerze plików Dolphin, kliknij prawym przyciskiem w puste miejsce
+   → **Open Terminal Here** i wpisz:
+   ```bash
+   bash zainstaluj_linux.sh
+   ```
+4. Wróć do trybu gry i uruchom Thiefa.
+
+### Gra w innym folderze
+
+Instalator sam szuka gry we wszystkich bibliotekach Steama. Jeśli jej nie znajdzie, zapyta o folder
+(w Windows pokaże okno wyboru folderu) — wskaż folder, w którym jest plik `base.kpf`.
+Folder można też podać od razu:
+
+```bash
+bash zainstaluj_linux.sh "/ścieżka/do/Thief The Dark Project Remastered"
+```
+
+W Windows można przeciągnąć folder gry na plik `ZAINSTALUJ.bat`.
+
+### Po aktualizacji gry
+
+Aktualizacja gry w Steamie albo **„Sprawdź spójność plików”** przywraca oryginalne pliki i usuwa
+tłumaczenie. Wystarczy ponownie uruchomić instalator. Ponowne uruchomienie jest zawsze bezpieczne —
+jeśli wszystko jest aktualne, instalator niczego nie zmienia.
+
+### Odinstalowanie
+
+- Windows: **`PRZYWROC.bat`**
+- Linux / Steam Deck: `bash przywroc_linux.sh`
+
+Przywraca oryginalne pliki i poprzedni język gry. Można też w Steamie:
+**Właściwości gry → Zainstalowane pliki → Sprawdź spójność plików**.
+
+### Rozwiązywanie problemów
+
+| Problem | Rozwiązanie |
+| --- | --- |
+| „Najpierw zamknij grę” | Zamknij grę całkowicie (także w Steamie) i uruchom instalator ponownie. |
+| „Za mało miejsca na dysku” | Zwolnij ok. 650 MB na dysku, na którym jest gra. |
+| Brak dostępu / *Access denied* (Windows) | Kliknij `ZAINSTALUJ.bat` prawym przyciskiem → **Uruchom jako administrator**. |
+| Gra jest dalej po angielsku | **Ustawienia → Język → Polski** (w angielskiej wersji menu: *Options → Language*). |
+| Brak napisów w filmach lub dialogach | W ustawieniach włącz **„Napisy w przerywnikach”** i **„Napisy do dialogów”**. |
+| Antywirus blokuje plik `.bat` | Plik tylko uruchamia skrypt `patcher/patch.ps1`, który można przeczytać w Notatniku. |
+| Po aktualizacji gry znów jest angielski | Uruchom instalator ponownie. |
+
+### Dlaczego w menu „Polski” zastępuje portugalski?
+
+Gra ma na stałe wpisaną listę dziewięciu języków i nie da się dodać nowego. Tłumaczenie zajmuje więc
+miejsce języka portugalskiego (Brazylia). Dopóki łatka jest zainstalowana, portugalski nie jest dostępny.
+
+### Co dokładnie robi instalator
+
+- podmienia tekst języka portugalskiego w pliku `base.kpf` i dodaje 7 czcionek do książek z polskimi literami,
+- podmienia 27 plików napisów `*_pt.srt` w folderze `movies`,
+- ustawia język gry na Polski,
+- **oryginały zapisuje** w folderze `polski_kopia_zapasowa` w folderze gry
+  (instalator dla Windows i dla Linuksa używa tego samego folderu, więc każdy z nich może cofnąć zmiany drugiego).
+
+Instalator nie zawiera żadnych plików gry i niczego nie pobiera z internetu.
+
+### Jak pomóc
+
+Najbardziej przydadzą się uwagi do tłumaczenia od osób, które grają po polsku:
+
+1. Pobierz **[`review/arkusz_recenzji.csv`](review/arkusz_recenzji.csv)** i otwórz go w Excelu albo LibreOffice Calc
+   (separator: średnik, kodowanie UTF-8).
+2. Arkusz zawiera ok. 220 przykładowych zdań ze wszystkich części gry, z oryginałem angielskim.
+   Dla każdego wpisz **ocenę 1–5**, a jeśli coś brzmi źle — **lepszą wersję** i ewentualne uwagi.
+3. Odeślij plik w zgłoszeniu (*Issue*) albo jako *Pull Request*.
+
+Błąd zauważony w grze? Załóż **[Issue](../../issues)** i podaj: zdanie z gry (najlepiej zrzut ekranu),
+misję lub miejsce oraz propozycję poprawki.
+
+Szczegóły dla tłumaczy i programistów są w części [For translators and developers](#for-translators-and-developers) poniżej.
+
+### Licencja i zastrzeżenia
+
+Narzędzia, instalatory i tłumaczenia wykonane w tym projekcie są udostępnione na licencji [MIT](LICENSE).
+Licencja nie obejmuje samej gry, jej oryginalnych tekstów ani pliku `translations/base_pl.txt`.
+
+Projekt fanowski, niezwiązany z Nightdive Studios, Square Enix ani Eidos. Do gry potrzebna jest legalna kopia gry.
+Wszystkie znaki towarowe należą do ich właścicieli.
+
+---
+
+## English
+
+### What is translated
+
+| Part of the game | Status |
+| --- | --- |
+| Menus, options, achievements, hints | ✅ done |
+| Voice subtitles (4,253 lines) | ✅ done |
+| Books, letters, scrolls, objectives, item names | ✅ done, including missions 21–24 |
+| Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* |
+| Polish letters in book fonts | ✅ done |
+| Voices | ❌ stay English |
+
+### Requirements
+
+- Thief: The Dark Project Remastered on Steam (Windows, Linux via Proton, or Steam Deck).
+- About 650 MB of free space on the game's drive during installation.
+- Linux / Steam Deck: `python3` (included in practically every distribution and on the Steam Deck).
+
+### Installing — Windows
+
+1. Download `Thief-Polski.zip` from **[Releases](../../releases/latest)**.
+2. **Close the game.**
+3. Extract the zip anywhere.
+4. Double-click **`ZAINSTALUJ.bat`** ("install").
+   If Windows SmartScreen appears, click **"More info"** → **"Run anyway"**.
+5. Start the game. The language switches automatically; otherwise **Options → Language → Polski**.
+
+### Installing — Linux
+
+Close the game, extract the zip, and in a terminal in that folder run:
+
+```bash
+bash zainstaluj_linux.sh
+```
+
+### Installing — Steam Deck
+
+Switch to **Desktop Mode**, download and extract the zip, open the folder in Dolphin,
+right-click → **Open Terminal Here**, run `bash zainstaluj_linux.sh`, then go back to Game Mode.
+
+### Game in a custom folder
+
+The installer searches every Steam library. If it can't find the game it asks for the folder
+(the one containing `base.kpf`); on Windows it shows a folder picker. You can also pass it directly:
+`bash zainstaluj_linux.sh "/path/to/Thief The Dark Project Remastered"`, or on Windows drag the game folder onto `ZAINSTALUJ.bat`.
+
+### After a game update
+
+A Steam update or **Verify integrity of game files** restores the original files and removes the translation.
+Run the installer again. Running it repeatedly is safe; if everything is current it changes nothing.
+
+### Uninstalling
+
+`PRZYWROC.bat` ("restore") on Windows, `bash przywroc_linux.sh` on Linux. This restores the original files and
+the previous language. Steam's **Verify integrity of game files** also works.
+
+### Troubleshooting
+
+| Problem | Fix |
+| --- | --- |
+| "Close the game first" | Quit the game fully and run the installer again. |
+| "Not enough disk space" | Free about 650 MB on the game's drive. |
+| Access denied (Windows) | Right-click `ZAINSTALUJ.bat` → **Run as administrator**. |
+| Game still in English | **Options → Language → Polski**. |
+| No subtitles in cutscenes or dialogue | In the options enable cutscene subtitles and dialogue subtitles. |
+| Antivirus flags the `.bat` | It only runs `patcher/patch.ps1`, a plain-text script you can read. |
+
+### Why does "Polski" replace Portuguese?
+
+The game has a fixed list of nine languages and new ones can't be added, so the translation uses the
+Portuguese (Brazil) slot. Portuguese is unavailable while the patch is installed.
+
+### What the installer changes
+
+- Replaces the Portuguese text inside `base.kpf` and adds 7 book-font definitions with Polish letters.
+- Replaces the 27 `movies/*_pt.srt` subtitle files.
+- Sets the game language to Polski.
+- **Backs up the originals** to `polski_kopia_zapasowa` in the game folder. Both installers share this folder,
+  so either one can undo the other.
+
+The package contains no game files and downloads nothing.
+
+---
+
+## For translators and developers
+
+### Reviewing the translation
+
+[`review/arkusz_recenzji.csv`](review/arkusz_recenzji.csv) is a review sheet with ~220 sample lines from every
+area (menus, books and objectives, missions 21–24, voice subtitles by speaker, cutscenes), each with the English
+original. Reviewers fill in **Ocena 1-5 / Rating**, **Lepsza wersja / Better version** and **Uwagi / Notes**.
+
+```bash
+python3 -I review_sheet.py make                             # regenerate the sheet (new random sample)
+python3 -I review_sheet.py apply review/arkusz_recenzji.csv # import the "Better version" column
+./build.sh                                                  # rebuild text, subtitles and the installer zip
+```
+
+`apply` writes game-text fixes to `translations/review_fixes_pl.txt` (applied last, so it wins; a fix is also
+applied to repeated lines with the same English and the same old Polish) and cutscene fixes to `srt_work/done/`.
+
+### Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `translations/base_pl.txt` | Full base Polish language file (original-campaign books, objectives, items, interface) |
+| `translations/menus_pl.txt` | Remaster menus, options, achievements, hints, speaker names |
+| `translations/fixes_pl.txt` | Small corrections to the base text |
+| `translations/subs_pl.txt` | All voice subtitles (generated from `subs_work/done/` by `subs_tool.py merge`) |
+| `translations/books_pl.txt` | Missions 21–24 books and objectives, other added books |
+| `translations/review_fixes_pl.txt` | Corrections imported from the review sheet (created on first `apply`) |
+| `subs_work/done/*.tsv` | Subtitle translations per speaker (`KEY<TAB>Polish`) |
+| `srt_work/done/*.tsv` | Cutscene subtitles per video (`cue<TAB>Polish`, ` \| ` = line break) |
+| `books_work/done/*.tsv` | Book and objective translations for missions 21–24 |
+| `dist/Thief-Polski/` | The installer: `.bat`/`.sh` launchers, `patcher/patch.ps1` (Windows), `patcher/patch.py` (Linux), `dane/books/` fonts |
+| `build.sh`, `build_dist.sh` | Build everything / pack the zip |
+| `apply_overrides.py` | Layers override files onto the base file, checks `{}` / `%d` placeholders |
+| `subs_tool.py`, `srt_tool.py` | Export/merge work files for subtitles and cutscenes |
+| `check_subs.py`, `review_sheet.py` | Quality checks, review sheet |
+
+### Building
+
+Requires the game installed, `python3` and `7z`. The English reference text and cutscene timings are read
+from **your own game install**; no game files are stored in this repository.
+
+```bash
+./build.sh                                   # default Steam path
+THIEF_DIR="/path/to/game" ./build.sh         # elsewhere
+```
+
+Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `dist/Thief-Polski.zip`.
+
+### How it works
+
+- The engine's language list is hardcoded (english, french, italian, german, spanish, brazport, japanese,
+  chinese_hans, chinese_hant), so Polish uses the `pt` slot, renamed **Polski** (`weight = "600"`).
+- Text must live inside `base.kpf`: `mods/` and loose files are mounted after localization is loaded.
+- Book fonts: `books/<style>/pt/TEXTFONT.FON` (VFONT text pointing at `EBGaramond-Bold.ttf`).
+- Cutscene subtitles are loose `movies/<name>_pt.srt` files (UTF-8 with BOM, CRLF); timings come from the
+  English file, or the French one where no English file exists.
+- Selected language: `seta g_language "pt"` in `kexengine.cfg` (`Saved Games/Nightdive Studios/Thief Remastered`).
+
+### Translation conventions
+
+- Speaker gender sets verb forms. Female: servant SV2, Christine (OP2), the Duchess, the Fishwoman, Viktoria;
+  cultist CL2 is gender-neutral.
+- Hammerites speak archaic Polish; ape-men and the Trickster speak broken or twisted Polish.
+- Constantine addresses Garrett formally (*panie Garrett*).
+- Polish quotation marks „…”; inside loc files only `"` and newlines are escaped (`\"`, `\n`).
+- `check_subs.py` checks gender forms, leftover English, punctuation and glossary terms.
+
+| English | Polish |
+| --- | --- |
+| Hammerites | Młotodzierżcy / Młoty |
+| Keepers | Strażnicy |
+| Trickster | Szachraj |
+| Cutty | Kusy |
+| burrick | bełkotliwiec |
+| Constantine / Felix | Konstantyn / Feliks |
+| Guildmaster | Mistrz Gildii |
+| City Wardens | Zarządcy Miasta |
+| Lost City / Precursors | Zaginione Miasto / Prekursorzy |
+| Downwinders | Zawietrznicy |
+| Hand Brotherhood | Bractwo Dłoni |
+| Overlord's Fancy | Kaprys Suwerena |
+| Cragscleft | Rozpadliny |
+| The Tarnished Mirror | Zmatowiałe Zwierciadło |
+| Guard (speaker label) | WARTOWNIK |
+
+### License and disclaimer
+
+The tools, installers and translations made in this project are released under the [MIT License](LICENSE).
+The license does not cover the game, its original text, or `translations/base_pl.txt`.
+
+Fan project, not affiliated with Nightdive Studios, Square Enix or Eidos. You need a legitimate copy of the game.
+All trademarks belong to their owners.

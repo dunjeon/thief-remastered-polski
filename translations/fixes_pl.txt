@@ -1,0 +1,2 @@
+# Corrections to the base Polish text
+[intrface/main] $intro = "Wstęp"

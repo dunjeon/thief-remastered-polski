@@ -1,0 +1,346 @@
+﻿"Nr";"Obszar / Area";"Postać / Speaker";"Klucz / Key";"Angielski / English";"Polski / Polish";"Ocena 1-5 / Rating";"Lepsza wersja / Better version";"Uwagi / Notes"
+"1";"Menu i opcje / Menus";"";"[rmlui/dialogRestart] $restart";"Restart";"Zacznij od nowa";"";"";""
+"2";"Menu i opcje / Menus";"";"[rmlui/ach_main] $ttdpr_lights_out_desc";"Doused 100 torches with Water Arrows in a single playthrough (The Dark Project)";"Zgaś strzałami wodnymi 100 pochodni w trakcie jednej rozgrywki (The Dark Project)";"";"";""
+"3";"Menu i opcje / Menus";"";"[rmlui/multi] $titleJoinCode";"Enter Room Code";"Wpisz kod pokoju";"";"";""
+"4";"Menu i opcje / Menus";"";"[subtitles/names] $name_VOICE";"VOICE";"GŁOS";"";"";""
+"5";"Menu i opcje / Menus";"";"[intrface/context] $unload";"Unload";"Rozładuj";"";"";""
+"6";"Menu i opcje / Menus";"";"[intrface/netplay] $join_too_many";"Join Failed: The game is already full.";"Nie udało się dołączyć: gra jest już pełna.";"";"";""
+"7";"Menu i opcje / Menus";"";"[rmlui/stats] $campaignLoot";"Campaign Loot";"Łup w kampanii";"";"";""
+"8";"Menu i opcje / Menus";"";"[rmlui] $continue";"Continue";"Dalej";"";"";""
+"9";"Menu i opcje / Menus";"";"[rmlui/mods] $disable";"Disable";"Wyłącz";"";"";""
+"10";"Menu i opcje / Menus";"";"[strings/objnames] $Name_TTM_BastCapKey";"Bastille Gate Key";"Klucz do bramy Bastylii";"";"";""
+"11";"Menu i opcje / Menus";"";"[intrface/netmain] $intro";"Intro";"Wstęp";"";"";""
+"12";"Menu i opcje / Menus";"";"[rmlui/player] $viewProfile";"View Profile";"Pokaż profil";"";"";""
+"13";"Menu i opcje / Menus";"";"[rmlui/bind] $drop_item";"Drop Item";"Upuść przedmiot";"";"";""
+"14";"Menu i opcje / Menus";"";"[intrface/context] $shootBackwards";"Shoot Backwards";"Strzelaj do tyłu";"";"";""
+"15";"Menu i opcje / Menus";"";"[intrface/options] $volume_1";"Positional Sound Bias";"Balans dźwięku przestrzennego";"";"";""
+"16";"Menu i opcje / Menus";"";"[rmlui/options] $enableSubNonVerbal";"Enable Closed Captions";"Napisy dla niesłyszących";"";"";""
+"17";"Menu i opcje / Menus";"";"[rmlui/options] $bowZoom";"Bow Zoom";"Zbliżenie celu z łuku";"";"";""
+"18";"Menu i opcje / Menus";"";"[intrface/netplay] $hostaddr_init_msg";"Enter the requested information,
+then click 'Next' to join the game.";"Wpisz wymagane informacje,
+a następnie kliknij „Dalej”, aby dołączyć do gry.";"";"";""
+"19";"Menu i opcje / Menus";"";"[rmlui/bind] $impulse_righttab";"MFD Cycle Tab Next";"MFD: następna karta";"";"";""
+"20";"Menu i opcje / Menus";"";"[rmlui] $cancel";"Cancel";"Anuluj";"";"";""
+"21";"Menu i opcje / Menus";"";"[rmlui/stats] $statHeader";"Statistic";"Statystyka";"";"";""
+"22";"Menu i opcje / Menus";"";"[rmlui/options] $deadZoneLeft";"Left Stick Dead Zone";"Martwa strefa lewej gałki";"";"";""
+"23";"Menu i opcje / Menus";"";"[intrface/netmain] $load_game";"Load Game";"Wczytaj grę";"";"";""
+"24";"Menu i opcje / Menus";"";"[rmlui/video_mode] $primaryMonitor";"Primary Monitor";"Monitor główny";"";"";""
+"25";"Menu i opcje / Menus";"";"[rmlui/ach_main] $ttdpr_all_torc_name";"He was all Torc";"Obręcz to podstawa";"";"";""
+"26";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m22gilbert] $page_1";"and I saw him depart with a blade he had not brought. It was hard to see, but it bore the Thyellas crest on its shaft. I do not believe Gilbert Thyellas is aware of the discovery.
+
+We are fortunate that he does not head the family. Despite the carnage we know she has overseen, it seems the Duchess' brother is more dangerous still.
+
+If you have news from the Exchange regarding my transfer home, please inform me in your reply.
+
+                  -- your faithful Rogier";"i widziałem, jak odchodzi z ostrzem, którego nie przyniósł. Trudno było dojrzeć, ale na trzonie widniał herb Thyellasów. Nie sądzę, by Gilbert Thyellas wiedział o tym odkryciu.
+
+Mamy szczęście, że to nie on stoi na czele rodu. Mimo rzezi, którą jak wiemy nadzorowała, wydaje się, że brat Księżnej jest jeszcze groźniejszy.
+
+Jeśli masz wieści z Giełdy w sprawie mojego przeniesienia do domu, proszę, przekaż mi je w odpowiedzi.
+
+                  -- twój wierny Rogier";"";"";""
+"27";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss24/goals] $fiction_5";"After you've recovered the handmirror, exit the family tomb.";"Po odzyskaniu lusterka opuść rodzinny grobowiec.";"";"";""
+"28";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss24/goals] $fiction_4";"With this headdress as a consolation prize, Gervaisius will reconsider turning your reward into a bounty for your ribs.";"Z tym nakryciem głowy jako nagrodą pocieszenia Gervaisius jeszcze się zastanowi, zanim zamieni twoją nagrodę w nagrodę za twoje żebra.";"";"";""
+"29";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss23/goals] $text_0";"Find a way into Thyellas Castle.";"Znajdź drogę do Zamku Thyellasów.";"";"";""
+"30";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m21astro] $page_0";"Most Esteemed Colleague, 
+
+
+I have no idea what you are up to these days, but kindly make it clear to your future 'assistants' where to go and whom to address, as I am sick and tired of receiving letters from strangers regarding every whim of yours. What is all this about experiments using explosives? 
+
+By the Builder, if this is what I think it is, I shall have to personally remind you why you were expelled from our Circle!";"Najszanowniejszy Kolego,
+
+
+Nie mam pojęcia, czym się teraz zajmujesz, ale bądź łaskaw jasno powiedzieć swoim przyszłym „asystentom”, dokąd mają się udać i do kogo zwracać, bo mam serdecznie dość listów od obcych w sprawie każdego Twojego kaprysu. Cóż to za eksperymenty z materiałami wybuchowymi?
+
+Na Budowniczego, jeśli to jest to, o czym myślę, będę musiał osobiście Ci przypomnieć, dlaczego wydalono Cię z naszego Kręgu!";"";"";""
+"31";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss23/goals] $fiction_7";"Once you've got the mirror, exit the castle grounds and return to the cliff path.";"Gdy zdobędziesz lusterko, opuść teren zamku i wróć na ścieżkę na klifie.";"";"";""
+"32";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m24soldiers] $page_0";"      EMERIS Vyx,
+
+Your chastisment of the martial caste discurs them. Your duties undertook on behalf of ARCHTURXH -He Who Beholds-, musant envigor their fires toward the water of MER. Attime now the cobrademons fester in the temple of MER below: Prophess Gllyn portends a fire greater still from them. We oughtant encor the samesuch flame from our own defenders attime this peril.
+
+
+        --MEYSR Rollan
+               Adminatra For -He Who Beholds-";"      EMERISIE Vyx,
+
+Twe karcenie kasty wojowniczej odbiera im ducha. Twe obowiązki pełnione w imieniu ARCHTURXHA -Tego, Który Spogląda- winny rozniecać ich żar ku wodzie MER. Właśnie teraz kobrodemony ropieją w świątyni MER w dole: Prorokini Gllyn wieszczy, że ich ogień będzie jeszcze większy. Nie przystoi nam gasić tegoż płomienia w naszych własnych obrońcach w czas tej groźby.
+
+
+        --MEYSR Rollan
+               Zarządca Dla -Tego, Który Spogląda-";"";"";""
+"33";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m16ttdprdonal] $page_0";"Donal's turf - stay out!";"Teren Donala - wstęp wzbroniony!";"";"";""
+"34";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m22gilbert] $page_0";"Sir,
+
+
+I have obtained new information regarding Gilbert Thyellas, the Duchess' brother.
+
+There have been persistent rumours about the demise of the Duchess' husband, Ambrose. Both men were out hunting when fate struck. I have confirmed that their butler, that mute creep Niels, has uncovered evidence that Gilbert Thyellas murdered Ambrose.
+
+Niels has been inspecting the site for years, searching for something. Only now has he stopped,";"Panie,
+
+
+Zdobyłem nowe informacje na temat Gilberta Thyellasa, brata Księżnej.
+
+Od dawna krążą uporczywe plotki o śmierci męża Księżnej, Ambrose'a. Obaj mężczyźni byli na polowaniu, gdy dopadł ich los. Potwierdziłem, że ich kamerdyner, ten niemy dziwak Niels, odkrył dowody na to, że Gilbert Thyellas zamordował Ambrose'a.
+
+Niels od lat przeszukiwał to miejsce, czegoś szukając. Dopiero teraz przestał,";"";"";""
+"35";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m16ttdprbracelet] $page_0";"The Randall job went smoothly, but why is it always the bosses who reap everything?  I hear Thom has Lord Randall's bracelet tucked in his quarters, the bastard.";"Robota u Randalla poszła gładko, ale czemu to zawsze szefowie zgarniają wszystko? Słyszałem, że Thom trzyma bransoletę Lorda Randalla schowaną w swojej kwaterze, drań.";"";"";""
+"36";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss23/goals] $fiction_2";"Lord Gervaisius won't be pleased when you return without the handmirror. You might have a chance to buy your way out... if you scrape together 800 worth of valuables.";"Lord Gervaisius nie będzie zadowolony, gdy wrócisz bez lusterka. Może zdołasz się wykupić... jeśli uzbierasz łupy o wartości 800.";"";"";""
+"37";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m21menu] $page_0";"      -=+ THE DROWNED FISHERMAN +=-
+
+                   MENU
+              -- Beverages --
+Bohnian stout - 2
+Cider - 3
+Throvian red - 15
+
+                -- Food --
+Burrick steak - 12
+Deer leg - 4
+Oysters - 18
+Trout with bread - 5
+
+               Service at the bar
+                 NO CREDIT";"   -=+ POD UTOPIONYM RYBAKIEM +=-
+
+                   KARTA
+              -- Napoje --
+Stout bohnijski - 2
+Cydr - 3
+Czerwone throwiańskie - 15
+
+                -- Jedzenie --
+Stek z bełkotliwca - 12
+Udziec jeleni - 4
+Ostrygi - 18
+Pstrąg z chlebem - 5
+
+            Obsługa przy barze
+               NIE DAJEMY NA KRESKĘ";"";"";""
+"38";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m23captainletter] $page_0";"Captain Sandro,
+     I am not oblivious to the men's desires. You know full well my passion for conquest and revulsion at filth, and so a double purpose is served, how true, in ejecting these mercantile impudents who intrude on Thyellas soil. 
+
+     But my prerogative is secondary, you see? My sister is the head of the family, and Worthy of Mermetra. It is not, to my knowledge, Her will to assault the wretches - perhaps a perpetuity of screams and shipwrecks is more to Her delight, hmmm?";"Kapitanie Sandro,
+     Nie jestem ślepy na pragnienia ludzi. Dobrze wiesz o mej pasji do podbojów i odrazie do brudu, zatem wypędzenie tych kupieckich bezczelników, którzy wdzierają się na ziemię Thyellasów, służyłoby, zaiste, podwójnemu celowi. 
+
+     Lecz moje prawo jest drugorzędne, rozumiesz? Moja siostra jest głową rodu i jest Godna Mermetry. O ile wiem, nie jest Jej wolą atakować tych nędzników - być może wieczność wrzasków i rozbitych statków bardziej Ją raduje, hmmm?";"";"";""
+"39";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/quotes] $page_10";"
+Tim: ""It all came down to sheep.""
+
+
+Tim (to Kate): ""I revoke your brain!""
+
+
+Kate: ""Your arm's only physical when you're thinking about it.""
+
+
+Tim: ""There are no 'licking' attacks in this game.""
+";"
+Tim: „Wszystko sprowadziło się do owiec.”
+
+
+Tim (do Kate): „Odbieram ci mózg!”
+
+
+Kate: „Twoja ręka jest fizyczna tylko wtedy, gdy o niej myślisz.”
+
+
+Tim: „W tej grze nie ma ataków »liźnięciem«.”
+";"";"";""
+"40";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m21salty] $page_0";"Meredith, my dear,
+
+Madness has taken hold of The City, and I cannot stand it anymore.
+
+The lovely seashore where I met you is no more, they've replaced it with gargantuan metal walls drenched in oil. They cover the elegant wood details and stone carvings of our houses with distasteful and unpolished metal panels. They erect new chimneys everyday, always larger than the last, always grotesquely filling the air with soot. These accursed fans and pipes protruding from every corner are desecrating the beauty of our once beloved streets.";"Meredith, moja droga,
+
+Miasto ogarnęło szaleństwo i nie mogę już tego znieść.
+
+Piękny brzeg morza, gdzie Cię poznałem, już nie istnieje, zastąpili go gigantycznymi metalowymi murami ociekającymi olejem. Eleganckie drewniane zdobienia i kamienne rzeźby naszych domów zakrywają niesmacznymi, nieokrzesanymi blachami. Codziennie stawiają nowe kominy, każdy większy od poprzedniego, każdy groteskowo wypełniający powietrze sadzą. Te przeklęte wentylatory i rury sterczące z każdego kąta bezczeszczą piękno naszych niegdyś ukochanych ulic.";"";"";""
+"41";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss22/goals] $fiction_7";"This Guildmaster runs the shipping here... and a spy network. Send him the signal, and he'll be waiting for you at his cliffside manor.";"Ten Mistrz Gildii zarządza tutejszą żeglugą... i siecią szpiegów. Wyślij mu sygnał, a będzie na ciebie czekał w swoim dworze na klifie.";"";"";""
+"42";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m21ledger] $page_0";"3/35
+
+-60 - chair replacements after last week's brawl with the police.
+-45 - physician expenses for Thomas' broken arm.
+-32 - new bouncer to replace Thomas; a good lad from Newmarket.
+-140 - new batch of booze. (exorbitant price)
+-1,000 - monthly payment to Webster.
++379 - drinks and food.
++410 - rent.
+
+--------------------------------------------------
+Expenses: 1,277
+Benefits: 789";"3/35
+
+-60 - nowe krzesła po zeszłotygodniowej bijatyce z policją.
+-45 - medyk za złamaną rękę Thomasa.
+-32 - nowy wykidajło na miejsce Thomasa; porządny chłopak z Nowego Targu.
+-140 - nowa partia gorzały. (zdzierska cena)
+-1000 - miesięczna opłata dla Webstera.
++379 - napitki i jedzenie.
++410 - czynsz.
+
+--------------------------------------------------
+Wydatki: 1277
+Zyski: 789";"";"";""
+"43";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss23/goals] $fiction_6";"Who knows what sort of chaos you'll unleash by spilling blood here? Avoid it.";"Kto wie, jaki chaos rozpętasz, przelewając tu krew? Unikaj tego.";"";"";""
+"44";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[books/m23duchess] $page_1";"I'll entrust the key to the family tomb with the children, and traverse the Upper Threshold tonight. The mirror has not passed below since the cobras took charge... their bloodthirst and conniving only worsens as centuries ebb and flow. If my fears come to pass, they cannot learn of the tomb entrance.
+
+     The depth of Mermetra's bounty to Thyellas has been fathomless, and so too my devotion in return. The island is awash with Her presence, moreso even than those First Days of Bloodwater. My regret is profound... but my service has been fruitful. 
+
+She cannot rebuff me.";"Powierzę dzieciom klucz do rodzinnego grobowca, a dziś w nocy przejdę przez Górny Próg. Zwierciadło nie przechodziło na dół, odkąd władzę przejęły kobry... ich żądza krwi i knowania tylko się nasilają w miarę, jak przypływają i odpływają stulecia. Jeśli moje obawy się spełnią, nie mogą się dowiedzieć o wejściu do grobowca.
+
+     Szczodrość Mermetry wobec Thyellasów była bezdenna, i tak samo moje oddanie w zamian. Wyspa jest przepełniona Jej obecnością, bardziej nawet niż w owych Pierwszych Dniach Krwawej Wody. Mój żal jest głęboki... lecz moja służba była owocna. 
+
+Nie może mnie odtrącić.";"";"";""
+"45";"Misje 21-24 i inne książki / Missions 21-24, books";"";"[intrface/miss23/goals] $fiction_3";"Lord Gervaisius won't be pleased when you return without the handmirror. You might have a chance to buy your way out... if you scrape together 1300 worth of valuables.";"Lord Gervaisius nie będzie zadowolony, gdy wrócisz bez lusterka. Może zdołasz się wykupić... jeśli uzbierasz łupy o wartości 1300.";"";"";""
+"46";"Napisy do dialogów / Voice subtitles";"Małpolud 1 (łamana mowa)";"[subtitles] $AB1SEC_4";"Looksie this! Someone's break in!";"Patrzsio na to! Ktoś się włamuje!";"";"";""
+"47";"Napisy do dialogów / Voice subtitles";"Małpolud 1 (łamana mowa)";"[subtitles] $AB1RMIS3";"The thief's come to steals us away!";"Złodziej przyszedł nas okraść!";"";"";""
+"48";"Napisy do dialogów / Voice subtitles";"Małpolud 1 (łamana mowa)";"[subtitles] $AB1AMBW1";"Aaagh! A lurksie assassin hits me!";"Aaagh! Czajasiowy zabójca mnie trafia!";"";"";""
+"49";"Napisy do dialogów / Voice subtitles";"Małpolud 1 (łamana mowa)";"[subtitles] $AB1A2__4";"Who's creepsie around there?";"Kto tam się skradasio?";"";"";""
+"50";"Napisy do dialogów / Voice subtitles";"Małpolud 2 (łamana mowa)";"[subtitles] $AB2LOS_5";"Run, mousie! I still catches you!";"Uciekaj, myszko! I tak cię złapię!";"";"";""
+"51";"Napisy do dialogów / Voice subtitles";"Małpolud 2 (łamana mowa)";"[subtitles] $AB2LOS_1";"Shadow-sneaker! On your trail!";"Cieniowy skradacz! Jestem na tropie!";"";"";""
+"52";"Napisy do dialogów / Voice subtitles";"Konstantyn / Szachraj";"[subtitles] $CONSEE3";"Come calls your death now!";"Przyjdź, woła cię twoja śmierć!";"";"";""
+"53";"Napisy do dialogów / Voice subtitles";"Konstantyn / Szachraj";"[subtitles] $CONPOM2";"Storm, black and blow, Swirly gust, rain winds flow, Pushing dust, storm clouds grow, darksie clouds, lightning throw, misty shrouds, freezie snow! Call the storm, call the grey! Bringsie forth world's old way!";"Burzo, czerń i dmij, wir porywa, deszcz i wiatr, kurz podrywa, chmury rosną, ciemne chmurzyska, piorun ciska, mgła całunem, mroźny śnieżek! Wołaj burzę, wołaj szarość! Niechaj wróci świata starość!";"";"";""
+"54";"Napisy do dialogów / Voice subtitles";"Kusy";"[subtitles] $CUTC0105";"The Hammers' got 'em and put 'em in their...'evidence box'.";"Młoty je zabrały i wsadziły do swojej... „skrzynki z dowodami”.";"";"";""
+"55";"Napisy do dialogów / Voice subtitles";"Kusy";"[subtitles] $CUTC0102";"Heh heh heh. 'Fraid you're going to be disappointed.";"He he he. Obawiam się, że się rozczarujesz.";"";"";""
+"56";"Napisy do dialogów / Voice subtitles";"Oko";"[subtitles] $EYE09";"Master, beware! Something's amiss. Master!";"Panie, strzeż się! Coś jest nie tak. Panie!";"";"";""
+"57";"Napisy do dialogów / Voice subtitles";"Oko";"[subtitles] $EYE02";"So... you have returned with the Talismans, you clever man. I did not think it likely that you would succeed.";"A więc... wróciłeś z Talizmanami, sprytny człowieku. Nie sądziłem, że ci się uda.";"";"";""
+"58";"Napisy do dialogów / Voice subtitles";"Garrett";"[subtitles] $GARM1106";"Looks like this doesn't work anymore.";"Wygląda na to, że to już nie działa.";"";"";""
+"59";"Napisy do dialogów / Voice subtitles";"Garrett";"[subtitles] $GAR019";"Too many for me to take all at once.";"Za dużo ich, żeby załatwić wszystkich naraz.";"";"";""
+"60";"Napisy do dialogów / Voice subtitles";"Garrett";"[subtitles] $GARM1409";"Let's just disable that portal and give the Hammers a fighting chance.";"Zablokujmy ten portal i dajmy Młotom szansę.";"";"";""
+"61";"Napisy do dialogów / Voice subtitles";"Garrett";"[subtitles] $GAR10102";"Looks like Captain Regalio's been holding out on the mages. Good thing he can't hold out on me.";"Wygląda na to, że kapitan Regalio coś ukrywa przed magami. Dobrze, że przede mną nic nie ukryje.";"";"";""
+"62";"Napisy do dialogów / Voice subtitles";"Wartownik 1";"[subtitles] $SG1RINT4";"There's a stranger causing trouble. Keep your eyes peeled.";"Jakiś obcy narobił kłopotów. Miej oczy szeroko otwarte.";"";"";""
+"63";"Napisy do dialogów / Voice subtitles";"Wartownik 1";"[subtitles] $SG1ROTH3";"I'm pretty sure there's someone in the building.";"Jestem prawie pewien, że ktoś jest w budynku.";"";"";""
+"64";"Napisy do dialogów / Voice subtitles";"Wartownik 1";"[subtitles] $SG1M0504";"Thought I heard someone back there.";"Chyba słyszałem kogoś z tyłu.";"";"";""
+"65";"Napisy do dialogów / Voice subtitles";"Wartownik 1";"[subtitles] $SG1C1405";"Heh heh heh heh! That'd teach ‘em!";"He he he he! To ich nauczy!";"";"";""
+"66";"Napisy do dialogów / Voice subtitles";"Wartownik 2";"[subtitles] $SG2C1101";"Hey, go down to the well and... get us some water.";"Hej, zejdź do studni i... przynieś nam wody.";"";"";""
+"67";"Napisy do dialogów / Voice subtitles";"Wartownik 2";"[subtitles] $SG2CHGA1";"That was your last chance!";"To była twoja ostatnia szansa!";"";"";""
+"68";"Napisy do dialogów / Voice subtitles";"Wartownik 3";"[subtitles] $SG3SMA_1";"Hey, this isn't supposed to look this way!";"Hej, to nie powinno tak wyglądać!";"";"";""
+"69";"Napisy do dialogów / Voice subtitles";"Wartownik 3";"[subtitles] $SG3C0103";"What? You soft-belly! The bears have got these new muzzles with underslung cheek spikes. Last time I was there, there was a real eye-gouging!";"Co? Ty mięczaku! Niedźwiedzie mają nowe kagańce z kolcami pod pyskiem. Jak ostatnio byłem, to ktoś komuś naprawdę wyłupił oko!";"";"";""
+"70";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 1 (archaiczny)";"[subtitles] $HM1C0801";"Hast thought upon who is likely to succeed our master?";"Rozmyślałeś, kto może zostać następcą naszego mistrza?";"";"";""
+"71";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 1 (archaiczny)";"[subtitles] $HM1C0321";"Rather to buttress our defenses.";"Raczej po to, by umocnić naszą obronę.";"";"";""
+"72";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 1 (archaiczny)";"[subtitles] $HM1BAK_8";"Hmm, I do wonder what it was... but it seems gone now.";"Hmm, ciekawym, cóż to było... lecz zdaje się, że już przepadło.";"";"";""
+"73";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 1 (archaiczny)";"[subtitles] $HM1AMB_3";"Come out of thy shadows and face my steel!";"Wyjdź z cienia i zmierz się z mą stalą!";"";"";""
+"74";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 2 (archaiczny)";"[subtitles] $HM2LAR_2";"A broken beam may be reforged, but a twisted soul must be uprooted.";"Złamaną belkę można przekuć, lecz wypaczoną duszę trzeba wyrwać z korzeniami.";"";"";""
+"75";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 2 (archaiczny)";"[subtitles] $HM2M1010";"Present thy credentials, lad.";"Okaż listy uwierzytelniające, chłopcze.";"";"";""
+"76";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 3 (archaiczny)";"[subtitles] $HM3A3SE4";"Cease thy hiding and die like a man!";"Przestań się chować i zgiń jak mężczyzna!";"";"";""
+"77";"Napisy do dialogów / Voice subtitles";"Młotodzierżca 3 (archaiczny)";"[subtitles] $HM3A1H_1";"Who goes there? Who said that?";"Kto idzie? Kto to rzekł?";"";"";""
+"78";"Napisy do dialogów / Voice subtitles";"Upiór";"[subtitles] $HH1A1__6";"...Join us, join us, join us now!";"...Dołącz do nas, dołącz do nas, dołącz teraz!";"";"";""
+"79";"Napisy do dialogów / Voice subtitles";"Upiór";"[subtitles] $HH1A1__4";"... Flames around you, flames, nothing but flames, burning your flesh...";"...Płomienie wokół ciebie, płomienie, nic tylko płomienie, palące twe ciało...";"";"";""
+"80";"Napisy do dialogów / Voice subtitles";"Pustelnik";"[subtitles] $HMTA1V_1";"Hmm... Do mine eyes deceive?";"Hmm... Czyżby wzrok mnie mylił?";"";"";""
+"81";"Napisy do dialogów / Voice subtitles";"Pustelnik";"[subtitles] $HMTA0HU1";"(Humming) ...Oh yes, that is very good isn't it? Yes hahaha yes...
+";"(Nuci) ...O tak, to bardzo dobre, prawda? Tak, hahaha, tak...
+";"";"";""
+"82";"Napisy do dialogów / Voice subtitles";"Strażnik (Keeper) 1";"[subtitles] $KE1M0132";"Now you will learn new movement skills.";"Teraz nauczysz się nowych sposobów poruszania się.";"";"";""
+"83";"Napisy do dialogów / Voice subtitles";"Strażnik (Keeper) 1";"[subtitles] $KE1M0121";"Good job. You're ready for a live opponent. To practice against your partner, enter the cobbled sparring area.";"Dobra robota. Jesteś gotów na prawdziwego przeciwnika. Aby poćwiczyć z partnerem, wejdź na wybrukowany plac do sparingu.";"";"";""
+"84";"Napisy do dialogów / Voice subtitles";"Strażnik (Keeper) 2";"[subtitles] $KE2M0102";"Well done. I did not see you approach.";"Brawo. Nie widziałem, jak podchodzisz.";"";"";""
+"85";"Napisy do dialogów / Voice subtitles";"Strażnik (Keeper) 2";"[subtitles] $KE2M0104";"Very good. I did not hear you traverse the room.";"Bardzo dobrze. Nie słyszałem, jak przechodzisz przez salę.";"";"";""
+"86";"Napisy do dialogów / Voice subtitles";"Mag 1";"[subtitles] $MG1TELR2";"Gather round, mages, to end this threat!";"Zbierzcie się, magowie, by położyć kres temu zagrożeniu!";"";"";""
+"87";"Napisy do dialogów / Voice subtitles";"Mag 1";"[subtitles] $MG1RINT2";"The thief lurks in the darkness. I have seen him.";"Złodziej czai się w ciemności. Widziałem go.";"";"";""
+"88";"Napisy do dialogów / Voice subtitles";"Mag 2";"[subtitles] $MG2A3B_1";"You have returned my brother to the Eternal Fire. I shall do the same to you!";"Odesłałeś mego brata do Wiecznego Ognia. Uczynię z tobą to samo!";"";"";""
+"89";"Napisy do dialogów / Voice subtitles";"Mag 2";"[subtitles] $MG2HITW1";"Soon he will cross our paths no more!";"Wkrótce nie będzie już krzyżował naszych ścieżek!";"";"";""
+"90";"Napisy do dialogów / Voice subtitles";"Różne głosy";"[subtitles] $RENTHANK";"I do not know who thou art, but by thy hand I can finally depart this earth and go to The Builder's Home. It is only fitting that I reward thee. In the winter tunnels beneath the cloister seek thee a room with a mural on one of the walls. In the upper right-hand corner of this mural, spy out a hidden button. Press that button. Thou hast what thy will find there and my full thanks. Farewell.";"Nie wiem, kim jesteś, lecz twoją ręką mogę wreszcie opuścić ten świat i udać się do Domu Budowniczego. Słuszna to rzecz, bym cię wynagrodził. W zimowych tunelach pod krużgankami szukaj komnaty z malowidłem na jednej ze ścian. W prawym górnym rogu malowidła wypatrz ukryty przycisk. Naciśnij go. To, co tam znajdziesz, jest twoje, wraz z mą pełną wdzięcznością. Bywaj.";"";"";""
+"91";"Napisy do dialogów / Voice subtitles";"Różne głosy";"[subtitles] $STATUEME";"Greed shall be your undoing, poor Garrett.";"Chciwość będzie twoją zgubą, biedny Garrecie.";"";"";""
+"92";"Napisy do dialogów / Voice subtitles";"Murus";"[subtitles] $MURRIT3";"Read The Prayer of Consecration.";"Odczytaj Modlitwę konsekracyjną.";"";"";""
+"93";"Napisy do dialogów / Voice subtitles";"Murus";"[subtitles] $MURA0MU3";"Hmm... I-I wonder what that looter's up to.";"Hmm... C-ciekawym, co ten szabrownik knuje.";"";"";""
+"94";"Napisy do dialogów / Voice subtitles";"Śpiewak (M)";"[subtitles] $OP112504";"For once, I agree with you, Christine. Scrapping the lower-class would certainly clean things up around here. Hah, but what will you do for food and shelter when they kick you out? Ha ha ha ha!";"Choć raz się z tobą zgadzam, Christine. Pozbycie się pospólstwa z pewnością zrobiłoby tu porządek. Ha, ale co zrobisz z jedzeniem i dachem nad głową, kiedy cię wyrzucą? Ha ha ha ha!";"";"";""
+"95";"Napisy do dialogów / Voice subtitles";"Śpiewak (M)";"[subtitles] $OP1BOD_1";"(Gasps) A body! Help! Help!";"(Wzdycha) Ciało! Pomocy! Pomocy!";"";"";""
+"96";"Napisy do dialogów / Voice subtitles";"Christine, śpiewaczka (K)";"[subtitles] $OP2A0SI5";"Seven salty sailors sweetly sang some sad sea songs. Seven sadly swiller-- Oh, goodness me!";"Siedmiu słonych szyprów słodko śpiewało smutne szanty. Siedmiu smutnych szy... Ojej, mój Boże!";"";"";""
+"97";"Napisy do dialogów / Voice subtitles";"Christine, śpiewaczka (K)";"[subtitles] $OP2ROTH1";"Someone is lurking in the halls of the opera house that should not be.";"Ktoś czai się w korytarzach opery, kogo nie powinno tu być.";"";"";""
+"98";"Napisy do dialogów / Voice subtitles";"Więzień";"[subtitles] $PR1A3__3";"Hey! Can you get me outta here?";"Hej! Wyciągniesz mnie stąd?";"";"";""
+"99";"Napisy do dialogów / Voice subtitles";"Więzień";"[subtitles] $PR2A3__2";"Kill them! Kill them all!";"Zabić ich! Zabić ich wszystkich!";"";"";""
+"100";"Napisy do dialogów / Voice subtitles";"Ramirez";"[subtitles] $RMZSMA_1";"Hey... What's going on here?";"Hej... Co tu się dzieje?";"";"";""
+"101";"Napisy do dialogów / Voice subtitles";"Ramirez";"[subtitles] $RMZCHG_1";"So it's you, is it then? I'll finish you myself, you thieving jackal!";"A więc to ty, tak? Sam cię wykończę, ty złodziejski szakalu!";"";"";""
+"102";"Napisy do dialogów / Voice subtitles";"Służący (M)";"[subtitles] $SV1RUN_1";"Help! Save me! There's someone here!";"Pomocy! Ratunku! Ktoś tu jest!";"";"";""
+"103";"Napisy do dialogów / Voice subtitles";"Służący (M)";"[subtitles] $SV1C0705";"No, I ran! I don't want them turning eyes on me. They took forever to circle round.";"Nie, uciekłem! Nie chcę, żeby na mnie zwrócili oczy. Strasznie długo się zbierali dookoła.";"";"";""
+"104";"Napisy do dialogów / Voice subtitles";"Służąca (K)";"[subtitles] $SV2A1V_1";"Who was that there? I saw something.";"Kto to tam był? Coś widziałam.";"";"";""
+"105";"Napisy do dialogów / Voice subtitles";"Służąca (K)";"[subtitles] $SV2RUN_3";"I see him! Help! Over here!";"Widzę go! Pomocy! Tutaj!";"";"";""
+"106";"Napisy do dialogów / Voice subtitles";"Złodziej 1";"[subtitles] $TH106812";"Don't know and I don't care. Got nothin' to do with me anyway!";"Nie wiem i mało mnie to obchodzi. I tak nie mam z tym nic wspólnego!";"";"";""
+"107";"Napisy do dialogów / Voice subtitles";"Złodziej 1";"[subtitles] $TH1A2__2";"Uh somethin's wrong here.";"Eee, coś tu jest nie tak.";"";"";""
+"108";"Napisy do dialogów / Voice subtitles";"Złodziej 1";"[subtitles] $TH1BLK_2";"Looks like you need some practice, Garrett!";"Chyba potrzebujesz trochę praktyki, Garrett!";"";"";""
+"109";"Napisy do dialogów / Voice subtitles";"Złodziej 1";"[subtitles] $TH1TELR1";"Hey, I got an intruder here!";"Hej, mam tu intruza!";"";"";""
+"110";"Napisy do dialogów / Voice subtitles";"Złodziej 2";"[subtitles] $TH2LAR_2";"Problems like this, we don't need.";"Takich problemów nam nie trzeba.";"";"";""
+"111";"Napisy do dialogów / Voice subtitles";"Złodziej 2";"[subtitles] $TH206807";"Haha haha! You mean to tell me this taffer went through all the trouble breaking into Lord Baffords' manor, only in order to steal a scepter that had already been stolen?";"Haha haha! Chcesz mi powiedzieć, że ten taffer zadał sobie tyle trudu, żeby włamać się do posiadłości Lorda Bafforda, tylko po to, żeby ukraść berło, które już ktoś ukradł?";"";"";""
+"112";"Napisy do dialogów / Voice subtitles";"Kultysta 1";"[subtitles] $CL1A0__4";"Tricks and fastens, clicks, ticks, picks picks picks...";"Sztuczki i zatrzaski, klik, tik, wytrych wytrych wytrych...";"";"";""
+"113";"Napisy do dialogów / Voice subtitles";"Kultysta 1";"[subtitles] $CL1LOS_2";"No, no no no no NO, it was MINE!";"Nie, nie nie nie nie NIE, to było MOJE!";"";"";""
+"114";"Napisy do dialogów / Voice subtitles";"Kultysta 2 (bez płci)";"[subtitles] $CL2M23C01D";"My trust in her is unending. The mirror has returned to us. Her disquiet of mind is surely an apprehension of its arrival.";"Moje zaufanie do niej nie ma końca. Zwierciadło do nas wróciło. Jej niepokój ducha to zapewne obawa przed jego przybyciem.";"";"";""
+"115";"Napisy do dialogów / Voice subtitles";"Kultysta 2 (bez płci)";"[subtitles] $CL2A2V_1";"And drawn again, eyes drawn further and further toward...";"I znów przyciąga, oczy przyciągane coraz dalej i dalej ku...";"";"";""
+"116";"Napisy do dialogów / Voice subtitles";"Doker 1";"[subtitles] $DC1LOS_3";"Knew I was gonna pull his tongue out I reckon...";"Wiedział chyba, że mu wyrwę jęzor...";"";"";""
+"117";"Napisy do dialogów / Voice subtitles";"Doker 1";"[subtitles] $DC1DET_1";"That's right, try and stop me!";"No właśnie, spróbuj mnie zatrzymać!";"";"";""
+"118";"Napisy do dialogów / Voice subtitles";"Doker 2 (prostoduszny)";"[subtitles] $DC2HND_2";"Head's too strong for that!";"Za twardą mam głowę!";"";"";""
+"119";"Napisy do dialogów / Voice subtitles";"Doker 2 (prostoduszny)";"[subtitles] $DC2A3B_1";"Big sack of potat- oh, uh oh...";"Duży worek kartof... o, ojoj...";"";"";""
+"120";"Napisy do dialogów / Voice subtitles";"Księżna (K)";"[subtitles] $DUCLOS_1";"An agile one, I'll admit... I relish his return.";"Zwinny, przyznaję... z rozkoszą czekam na jego powrót.";"";"";""
+"121";"Napisy do dialogów / Voice subtitles";"Księżna (K)";"[subtitles] $DUCA3NA2";"Straighten up, immediately.";"Wyprostuj się, natychmiast.";"";"";""
+"122";"Napisy do dialogów / Voice subtitles";"Księżna (K)";"[subtitles] $DUCDET_3";"Scramble through my halls, search for some dark crack of sanctuary!";"Przemykaj przez moje sale, szukaj jakiejś mrocznej szczeliny schronienia!";"";"";""
+"123";"Napisy do dialogów / Voice subtitles";"Księżna (K)";"[subtitles] $DUCA2__3";"Never before has a shade exhibited such clumsiness...";"Nigdy jeszcze cień nie wykazał się taką niezdarnością...";"";"";""
+"124";"Napisy do dialogów / Voice subtitles";"Rybi człowiek (M)";"[subtitles] $MF1A0__1";"My head... a-sure to split in two...";"Moja głowa... na pewno pęknie na dwoje...";"";"";""
+"125";"Napisy do dialogów / Voice subtitles";"Rybi człowiek (M)";"[subtitles] $MF1A2__2";"A thing, again the thing!";"Coś, znowu to coś!";"";"";""
+"126";"Napisy do dialogów / Voice subtitles";"Rybia kobieta (K)";"[subtitles] $FF1A2SE3";"No time, I have no time- time for hide-and-seek!";"Nie mam czasu, nie mam czasu... czasu na zabawę w chowanego!";"";"";""
+"127";"Napisy do dialogów / Voice subtitles";"Rybia kobieta (K)";"[subtitles] $FF1A0__6";"The many knows I knew once, and know no more... where they went, I wish I knew, I wish I knew a-new.";"Wiele rzeczy, które kiedyś wiedziałam, a już nie wiem... dokąd odeszły, chciałabym wiedzieć, chciałabym wiedzieć na nowo.";"";"";""
+"128";"Napisy do dialogów / Voice subtitles";"Garrett (TTM)";"[subtitles] $GARM2405";"What's that in the water...?";"Co to jest w wodzie...?";"";"";""
+"129";"Napisy do dialogów / Voice subtitles";"Garrett (TTM)";"[subtitles] $GARM2110";"How do I get up there... and how do I get down?";"Jak się tam dostać... i jak potem zejść?";"";"";""
+"130";"Napisy do dialogów / Voice subtitles";"Gilbert";"[subtitles] $GILSMA_2";"A firm taste of gauntlet ought to stop this happening again.";"Solidny posmak rękawicy powinien zapobiec powtórce.";"";"";""
+"131";"Napisy do dialogów / Voice subtitles";"Gilbert";"[subtitles] $GILA1H_1";"Clumsiness amidst Her legion, a disgrace...";"Niezdarność w Jej legionie, hańba...";"";"";""
+"132";"Napisy do dialogów / Voice subtitles";"Wartownik (TTM)";"[subtitles] $SG1M21C02B";"None of your business. Aren't you supposed to be in bed?";"Nie twoja sprawa. Nie powinieneś być w łóżku?";"";"";""
+"133";"Napisy do dialogów / Voice subtitles";"Wartownik (TTM)";"[subtitles] $SG1M23C04E";"Well, we were lucky this Duchess invited us into her abode. She is a most accommodating host, all things considered, despite her... peculiar staff.";"Cóż, mieliśmy szczęście, że ta Księżna zaprosiła nas do swej siedziby. Jest nader uprzejmą gospodynią, biorąc wszystko pod uwagę, mimo jej... osobliwej służby.";"";"";""
+"134";"Napisy do dialogów / Voice subtitles";"Wartownik 3 (TTM)";"[subtitles] $SG3M21C02A";"Hey! What's that thing you're reading?";"Hej! Co to takiego czytasz?";"";"";""
+"135";"Napisy do dialogów / Voice subtitles";"Wartownik 3 (TTM)";"[subtitles] $SG3M21C01D";"How come YOU always act like I'm some kinda stupid? You got all those brains, and WE both got the same job!";"Czemu TY zawsze się zachowujesz, jakbym był jakiś głupi? Masz tyle rozumu, a OBAJ mamy tę samą robotę!";"";"";""
+"136";"Napisy do dialogów / Voice subtitles";"Mistrz Gildii";"[subtitles] $GLDHND_1";"And HALF a man, it seems!";"A w tobie, jak widać, POŁOWA mężczyzny!";"";"";""
+"137";"Napisy do dialogów / Voice subtitles";"Mistrz Gildii";"[subtitles] $GLDA2SE1";"You're not a guard, and not one of the staff... who exactly are you?";"Nie jesteś strażnikiem ani nikim z obsługi... kim właściwie jesteś?";"";"";""
+"138";"Napisy do dialogów / Voice subtitles";"Członek gildii 1";"[subtitles] $GL1A3B_2";"Killer! He's slashed one of the boys!";"Zabójca! Pociął jednego z chłopaków!";"";"";""
+"139";"Napisy do dialogów / Voice subtitles";"Członek gildii 1";"[subtitles] $GL1ATB_3";"Back to the shadows! Get out!";"Wracaj w cienie! Wynoś się!";"";"";""
+"140";"Napisy do dialogów / Voice subtitles";"Członek gildii 2";"[subtitles] $GL2A0__6";"I'm gonna see this through, this rock won't be the end of my story. Take the journey back west and see the Falling Broil again... gah, the way it shimmered in the moonlight... there's more to life than this...";"Wytrwam do końca, ta skała nie będzie końcem mojej historii. Wrócę na zachód i znów zobaczę Spadający Wrzątek... ach, jak lśnił w świetle księżyca... życie to coś więcej niż to...";"";"";""
+"141";"Napisy do dialogów / Voice subtitles";"Członek gildii 2";"[subtitles] $GL2A1V_1";"Hmmm, the way the fog swirls there...";"Hmmm, jak ta mgła się tam kłębi...";"";"";""
+"142";"Napisy do dialogów / Voice subtitles";"Służący (TTM)";"[subtitles] $SV1M23C04D";"Forgive me, milord, but I would hardly call a hundred dead a miracle. A half-dozen alone survive!";"Wybacz, panie, ale trudno mi nazwać cudem setkę zmarłych. Ocalało ledwie pół tuzina!";"";"";""
+"143";"Napisy do dialogów / Voice subtitles";"Służący (TTM)";"[subtitles] $SV1M23C04F";"I'm afeared, milord. These masked men, they scare me.";"Boję się, panie. Ci zamaskowani ludzie mnie przerażają.";"";"";""
+"144";"Napisy do dialogów / Voice subtitles";"Wartownik z mieczem";"[subtitles] $SS1BKD_2";"Try and block the next one!";"Spróbuj zablokować następny!";"";"";""
+"145";"Napisy do dialogów / Voice subtitles";"Wartownik z mieczem";"[subtitles] $SS1A2__1";"Is that you? Wait, who's that?";"To ty? Czekaj, kto to?";"";"";""
+"146";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b01 #17";"and we will show you a different way.";"a pokażemy ci inną drogę.";"";"";""
+"147";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b01 #21";"It was the beginning of a very long education...";"Był to początek bardzo długiej nauki...";"";"";""
+"148";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b02 #9";"But Cutty tells me there's a better way in.";"Ale Kusy mówi, że jest lepsze wejście.";"";"";""
+"149";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b02 #19";"I have Cutty's old sketches of the place and";"Mam stare szkice tego miejsca od Kusego, a";"";"";""
+"150";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b03 #13";"The mines break the surface of a hill south of the quarry.";"Kopalnie wychodzą na powierzchnię na wzgórzu na południe od kamieniołomu.";"";"";""
+"151";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b03 #15";"The Hammers don't venture into these lower mine levels because they're reputed to be haunted.";"Młoty nie zapuszczają się na niższe poziomy kopalni, bo podobno straszy tam.";"";"";""
+"152";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b04 #7";"Too bad it's not as clear about where the horn is.";"Szkoda, że nie jest tak jasna co do tego, gdzie jest róg.";"";"";""
+"153";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b04 #12";"Think I'll go make some inquiries about where a heretic like me can get some Holy Water.";"Chyba popytam, gdzie taki heretyk jak ja może zdobyć trochę święconej wody.";"";"";""
+"154";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b05 #3";"Farkus is one of the few merchants willing to risk selling to an independent like me";"Farkus to jeden z niewielu kupców, którzy ryzykują sprzedawanie niezależnym takim jak ja,";"";"";""
+"155";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b05 #4";"and his prices are steep...";"a jego ceny są wysokie...";"";"";""
+"156";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b06 #3";"and now wants me to steal something for him.";"a teraz chce, żebym coś dla niego ukradł.";"";"";""
+"157";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b06 #7";"Mostly keeps to himself...";"Przeważnie trzyma się na uboczu...";"";"";""
+"158";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b07 #3";"I've heard stories of the incident but most are wild rumours about hordes of zombies and raging fires.";"Słyszałem opowieści o tym zdarzeniu, ale to głównie dzikie plotki o hordach zombi i szalejących pożarach.";"";"";""
+"159";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b07 #4";"Now that part of the city is walled off and no one's allowed to go in.";"Teraz ta część miasta jest odgrodzona murem i nikomu nie wolno tam wchodzić.";"";"";""
+"160";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b09 #6";"It shows the city... or at least how it was back then.";"Pokazuje miasto... a przynajmniej to, jakie było wtedy.";"";"";""
+"161";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b10 #1";"Getting the Talisman of Air will be an interesting challenge but I'll need it if I want to get The Eye for Constantine.";"Zdobycie Talizmanu Powietrza będzie ciekawym wyzwaniem, ale potrzebuję go, jeśli chcę zdobyć Oko dla Konstantyna.";"";"";""
+"162";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b10 #4";"Well they say that the best place
+to hide a letter is on the mantelpiece.";"Cóż, mówią, że najlepiej
+ukryć list na kominku.";"";"";""
+"163";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b11 #8";"The sooner this ordeal is over with, the better.";"Im szybciej ta męka się skończy, tym lepiej.";"";"";""
+"164";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b12 #6";"Now you must aim this remarkable momentum.";"Teraz musisz nadać kierunek temu niezwykłemu pędowi.";"";"";""
+"165";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b13 #5";"Those crazy Hammers. You know, it wouldn't hurt";"Te szalone Młoty. Wiecie, nie zaszkodziłoby";"";"";""
+"166";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b14 #3";"The Hammers have built me a
+booby-trapped counterfeit Eye.";"Młoty zrobiły dla mnie
+fałszywe Oko z pułapką.";"";"";""
+"167";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b15 #1";"I was going to pay Lord Randall and his vase collection a visit but the Downwind Thieves Guild beat me to the score.";"Zamierzałem złożyć wizytę Lordowi Randallowi i jego kolekcji waz, ale Gildia Złodziei Zawietrzników mnie uprzedziła.";"";"";""
+"168";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b15 #3";"Apparently their leaders, Donal and Reuben, are arguing over the prized sapphire vase.";"Najwyraźniej ich przywódcy, Donal i Rueben, kłócą się o cenną szafirową wazę.";"";"";""
+"169";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b16 #7";"I bribed some servants to get me a map of the common grounds.";"Przekupiłem paru służących, żeby załatwili mi mapę wspólnych terenów.";"";"";""
+"170";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b16 #9";"I'll enter the courtyard just outside the central keep entrance.";"Wejdę na dziedziniec tuż przed wejściem do centralnej twierdzy.";"";"";""
+"171";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b17 #6";"Heh, sounds like Keeper talk for";"He, brzmi jak mowa Strażników, która znaczy:";"";"";""
+"172";"Filmy i odprawy / Cutscenes, briefings";"";"srt:b17 #10";"He should know these caverns
+better than anyone so I'll pay him a visit";"Powinien znać te jaskinie
+lepiej niż ktokolwiek, więc go odwiedzę";"";"";""
+"173";"Filmy i odprawy / Cutscenes, briefings";"???";"srt:cs06 #10";"???: My apologies. I've been watching you Mr. Garrett.";"???: Proszę wybaczyć. Obserwowałem pana, panie Garrett.";"";"";""
+"174";"Filmy i odprawy / Cutscenes, briefings";"Konstantyn";"srt:cs06 #24";"Constantine: I am a collector Mr. Garrett.";"Konstantyn: Jestem kolekcjonerem, panie Garrett.";"";"";""
+"175";"Filmy i odprawy / Cutscenes, briefings";"";"srt:cs11 #22";"If you be thirsty, flesh thing, drink of me!";"Jeśli cię pragnienie, cielesny stworze, pij ze mnie!";"";"";""
+"176";"Filmy i odprawy / Cutscenes, briefings";"";"srt:cs11 #28";"Mine lilacs and mine thistleaids must feeds, and I?";"Moje bzy i moje osty muszą się nakarmić, a ja?";"";"";""
+"177";"Filmy i odprawy / Cutscenes, briefings";"";"srt:cs14 #20";"Listen. There is a book that you were not made aware of.";"Posłuchaj. Jest księga, o której ci nie powiedziano.";"";"";""
+"178";"Filmy i odprawy / Cutscenes, briefings";"";"srt:cs14 #21";"I'm here to tell you that it would be wise for you to read it now, if you can still read hieroglyphs.";"Przyszedłem ci powiedzieć, że mądrze byłoby, gdybyś ją teraz przeczytał, jeśli wciąż umiesz czytać hieroglify.";"";"";""
+"179";"Filmy i odprawy / Cutscenes, briefings";"";"srt:intro #7";"malheur à celui qui défie l'arbre, car il sera jeté dehors, dans le monde, à travers les voiles de douleur et de feu";"biada temu, kto rzuca wyzwanie drzewu, albowiem zostanie wygnany w świat przez zasłony bólu i ognia";"";"";""
+"180";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b21 #2";"but this one's paid off before.";"ale ten już raz zapłacił.";"";"";""
+"181";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b21 #15";"my best bet is to cross the bridge overlooking the shipyard instead.";"najlepiej przejść przez most z widokiem na stocznię.";"";"";""
+"182";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b22 #9";"Seems like she's got them all excited about ""a prize"".";"Wygląda na to, że wszystkich podekscytowała jakąś „nagrodą”.";"";"";""
+"183";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b22 #11";"but I'm about to find out...";"ale zaraz się przekonam...";"";"";""
+"184";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b23 #13";"The Duchess' chambers are of particular interest...";"Szczególnie interesujące są komnaty Księżnej...";"";"";""
+"185";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b23 #18";"sounds like the perfect patron to fund my hiatus.";"brzmi jak idealny mecenas, żeby sfinansować mi przerwę.";"";"";""
+"186";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/b24 #4";"Hey, I know what that's like.";"Hej, znam to uczucie.";"";"";""
+"187";"Filmy i odprawy / Cutscenes, briefings";"Mistrz Gildii";"srt:thief-ttm/cs24 #5";"Guildmaster: Lost its shine, eh?";"Mistrz Gildii: Straciło blask, co?";"";"";""
+"188";"Filmy i odprawy / Cutscenes, briefings";"Garrett";"srt:thief-ttm/cs24 #14";"Garrett: What exactly do you think this mirror does?";"Garrett: Jak właściwie myślisz, co robi to lustro?";"";"";""
+"189";"Filmy i odprawy / Cutscenes, briefings";"";"srt:thief-ttm/intro #4";"Périodique de Grimworth et de Perrin";"Periodyk Grimwortha i Perrina";"";"";""

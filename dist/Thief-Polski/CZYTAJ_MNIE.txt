@@ -1,0 +1,69 @@
+THIEF: THE DARK PROJECT REMASTERED - POLSKA WERSJA JĘZYKOWA (napisy)
+=====================================================================
+(English below)
+
+Co zawiera
+----------
+- menu i opcje, napisy do dialogów, książki, listy, zadania misji, nazwy przedmiotów,
+- napisy w filmach i odprawach (także kampania „Zmatowiałe Zwierciadło”),
+- czcionki do książek z polskimi literami.
+Głosy pozostają angielskie.
+
+Gra ma na stałe wpisaną listę języków, więc polski zajmuje miejsce języka
+portugalskiego. W menu będzie widoczny jako „Polski”.
+
+Instalacja - Windows
+--------------------
+1. Zamknij grę.
+2. Rozpakuj cały folder w dowolne miejsce.
+3. Kliknij dwukrotnie ZAINSTALUJ.bat.
+   (Jeśli Windows wyświetli ostrzeżenie: „Więcej informacji” > „Uruchom mimo to”.)
+4. Uruchom grę. Język ustawia się automatycznie; jeśli nie:
+   Ustawienia (Options) > Język (Language) > Polski.
+
+Instalacja - Linux / Steam Deck (tryb pulpitu)
+-----------------------------------------------
+1. Zamknij grę.
+2. Otwórz terminal w tym folderze i wpisz:   ./zainstaluj_linux.sh
+   (potrzebny python3 - jest w praktycznie każdej dystrybucji i na Steam Decku)
+
+Jeśli instalator nie znajdzie gry, zapyta o folder - wskaż ten, w którym jest plik
+base.kpf. Można też podać go od razu:   ./zainstaluj_linux.sh "/ścieżka/do/gry"
+albo w Windows przeciągnąć folder gry na ZAINSTALUJ.bat.
+
+Po aktualizacji gry
+-------------------
+Aktualizacja w Steam (lub „Sprawdź spójność plików”) usuwa tłumaczenie.
+Wystarczy uruchomić instalator ponownie.
+
+Odinstalowanie
+--------------
+PRZYWROC.bat (Windows) lub ./przywroc_linux.sh (Linux).
+Można też w Steam: Właściwości gry > Zainstalowane pliki > Sprawdź spójność plików.
+
+Uwagi
+-----
+- Instalator zmienia plik base.kpf w folderze gry (potrzeba ok. 650 MB wolnego miejsca)
+  i pliki napisów *_pt.srt w folderze movies. Oryginały zapisuje w folderze
+  „polski_kopia_zapasowa” w folderze gry.
+- Napisy portugalskie przestaną być dostępne, dopóki łatka jest zainstalowana.
+- Błędy w tłumaczeniu? Zapisz zdanie i miejsce w grze, gdzie się pojawiło.
+- Projekt fanowski, niezwiązany z Nightdive Studios. Narzędzia i tłumaczenia: licencja MIT.
+
+
+ENGLISH
+=======
+Polish text translation for Thief: The Dark Project Remastered (menus, subtitles,
+books, objectives, cutscene subtitles, book fonts with Polish letters). Voices stay English.
+The game has a fixed language list, so Polish replaces the Portuguese slot ("Polski" in the menu).
+
+Windows:  close the game, unzip, double-click ZAINSTALUJ.bat.
+Linux / Steam Deck desktop mode:  close the game, run ./zainstaluj_linux.sh in a terminal (needs python3).
+If the game is not found you'll be asked for its folder (the one containing base.kpf).
+Language is selected automatically; otherwise Options > Language > Polski.
+
+After a Steam update or "Verify integrity" the translation is removed - just run the installer again.
+Uninstall: PRZYWROC.bat / ./przywroc_linux.sh, or Steam "Verify integrity of game files".
+The installer edits base.kpf (needs ~650 MB free disk space) and movies/*_pt.srt, keeping the
+originals in the "polski_kopia_zapasowa" folder inside the game folder.
+Fan project, not affiliated with Nightdive Studios. Tools and translations: MIT License.
