@@ -25,15 +25,34 @@ with an installer for Windows and Linux / Steam Deck.
 | Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” |
 | Polskie litery w czcionkach książek | ✅ gotowe |
 | Głosy | ❌ pozostają angielskie |
+| Odręczne napisy na mapach (część obrazka) | ❌ pozostają angielskie |
+
+#### Jak to wygląda w grze
 
 <table>
   <tr>
-    <td><img src="docs/screenshots/ekwipunek.jpg" alt="Wybór broni i strzał po polsku"></td>
-    <td><img src="docs/screenshots/napisy_film.jpg" alt="Polskie napisy w filmie wprowadzającym"></td>
+    <td width="50%"><img src="docs/screenshots/zadania.jpg" alt="Zadania misji po polsku"></td>
+    <td width="50%"><img src="docs/screenshots/ekwipunek.jpg" alt="Wybór broni i strzał po polsku"></td>
   </tr>
   <tr>
-    <td align="center"><em>Nazwy broni i strzał</em></td>
-    <td align="center"><em>Napisy w filmach</em></td>
+    <td align="center">✅ <em>Zadania misji i menu</em></td>
+    <td align="center">✅ <em>Nazwy broni i strzał</em></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/list_cedryk.jpg" alt="List w grze po polsku, z polskimi literami"></td>
+    <td><img src="docs/screenshots/list_bafford.jpg" alt="Drugi list w grze po polsku"></td>
+  </tr>
+  <tr>
+    <td align="center">✅ <em>Listy i książki, z polskimi literami w czcionce</em></td>
+    <td align="center">✅ <em>Listy i książki</em></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/napisy_film.jpg" alt="Polskie napisy w filmie wprowadzającym"></td>
+    <td><img src="docs/screenshots/mapa.jpg" alt="Mapa misji: polskie menu, angielskie napisy na rysunku mapy"></td>
+  </tr>
+  <tr>
+    <td align="center">✅ <em>Napisy w filmach</em> (głos pozostaje angielski)</td>
+    <td align="center">✅ <em>Menu mapy</em> · ❌ <em>odręczne napisy na mapie pozostają po angielsku</em></td>
   </tr>
 </table>
 
@@ -170,15 +189,34 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 | Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* |
 | Polish letters in book fonts | ✅ done |
 | Voices | ❌ stay English |
+| Handwriting on mission maps (part of the image) | ❌ stays English |
+
+#### What it looks like in game
 
 <table>
   <tr>
-    <td><img src="docs/screenshots/ekwipunek.jpg" alt="Weapon and arrow selection in Polish"></td>
-    <td><img src="docs/screenshots/napisy_film.jpg" alt="Polish subtitles in the intro cutscene"></td>
+    <td width="50%"><img src="docs/screenshots/zadania.jpg" alt="Mission objectives in Polish"></td>
+    <td width="50%"><img src="docs/screenshots/ekwipunek.jpg" alt="Weapon and arrow selection in Polish"></td>
   </tr>
   <tr>
-    <td align="center"><em>Weapon and arrow names</em></td>
-    <td align="center"><em>Cutscene subtitles</em></td>
+    <td align="center">✅ <em>Objectives and menus</em></td>
+    <td align="center">✅ <em>Weapon and arrow names</em></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/list_cedryk.jpg" alt="An in-game letter in Polish, with Polish letters"></td>
+    <td><img src="docs/screenshots/list_bafford.jpg" alt="Another in-game letter in Polish"></td>
+  </tr>
+  <tr>
+    <td align="center">✅ <em>Letters and books, with Polish characters in the font</em></td>
+    <td align="center">✅ <em>Letters and books</em></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/napisy_film.jpg" alt="Polish subtitles in the intro cutscene"></td>
+    <td><img src="docs/screenshots/mapa.jpg" alt="Mission map: Polish menu, English handwriting on the map"></td>
+  </tr>
+  <tr>
+    <td align="center">✅ <em>Cutscene subtitles</em> (voice stays English)</td>
+    <td align="center">✅ <em>Map menu</em> · ❌ <em>handwriting on the map art stays English</em></td>
   </tr>
 </table>
 
