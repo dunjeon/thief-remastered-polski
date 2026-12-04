@@ -1,2 +1,5 @@
 # Corrections to the base Polish text
 [intrface/main] $intro = "Wstęp"
+[strings/playhint] $MantellInstruct = "Przytrzymaj przycisk skoku, żeby się wspinać"
+[intrface/netplay] $gamename_prompt = "Wybierz nazwę dla swoich zapisanych gier:"
+[intrface/netplay] $charname_prompt = "Nazwij swoją postać:"
