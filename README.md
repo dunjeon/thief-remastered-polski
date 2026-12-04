@@ -126,7 +126,7 @@ Najbardziej przydadzą się uwagi do tłumaczenia od osób, które grają po pol
 Błąd zauważony w grze? Załóż **[Issue](../../issues)** i podaj: zdanie z gry (najlepiej zrzut ekranu),
 misję lub miejsce oraz propozycję poprawki.
 
-Szczegóły dla tłumaczy i programistów są w części [For translators and developers](#for-translators-and-developers) poniżej.
+Szczegóły dla tłumaczy i programistów są w części [For translators and developers](#for-translators-and-developers) poniżej, a pełny opis projektu w [docs/DESIGN.md](docs/DESIGN.md).
 
 ### Licencja i zastrzeżenia
 
@@ -224,6 +224,8 @@ The package contains no game files and downloads nothing.
 ---
 
 ## For translators and developers
+
+The full design doc — engine findings, approaches tried, pipeline, installer, risks — is in [docs/DESIGN.md](docs/DESIGN.md).
 
 ### Reviewing the translation
 
