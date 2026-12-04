@@ -363,6 +363,7 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
   cultist CL2 is gender-neutral.
 - Hammerites speak archaic Polish; ape-men and the Trickster speak broken or twisted Polish.
 - Constantine addresses Garrett formally (*panie Garrett*).
+- Vocative of Garrett: *Garretcie*.
 - Polish quotation marks „…”; inside loc files only `"` and newlines are escaped (`\"`, `\n`).
 - `check_subs.py` checks gender forms, leftover English, punctuation and glossary terms.
 
@@ -382,6 +383,8 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
 | Hand Brotherhood | Bractwo Dłoni |
 | Overlord's Fancy | Kaprys Suwerena |
 | Cragscleft | Rozpadliny |
+| Dayport | Dzienny Port |
+| Shalebridge | Przedmoście |
 | The Tarnished Mirror | Zmatowiałe Zwierciadło |
 | Guard (speaker label) | WARTOWNIK |
 
