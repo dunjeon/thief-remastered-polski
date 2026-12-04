@@ -118,6 +118,11 @@ Przywraca oryginalne pliki i poprzedni język gry. Można też w Steamie:
 Gra ma na stałe wpisaną listę dziewięciu języków i nie da się dodać nowego. Tłumaczenie zajmuje więc
 miejsce języka portugalskiego (Brazylia). Dopóki łatka jest zainstalowana, portugalski nie jest dostępny.
 
+<p align="center">
+  <img src="docs/screenshots/wybor_jezyka.jpg" alt="Lista języków w ustawieniach gry z pozycją Polski" width="640"><br>
+  <em>„Polski” na liście języków (tu w angielskiej wersji menu: Options → Language)</em>
+</p>
+
 ### Co dokładnie robi instalator
 
 - podmienia tekst języka portugalskiego w pliku `base.kpf` i dodaje 7 czcionek do książek z polskimi literami,
@@ -236,6 +241,11 @@ the previous language. Steam's **Verify integrity of game files** also works.
 
 The game has a fixed list of nine languages and new ones can't be added, so the translation uses the
 Portuguese (Brazil) slot. Portuguese is unavailable while the patch is installed.
+
+<p align="center">
+  <img src="docs/screenshots/wybor_jezyka.jpg" alt="The game's language list showing Polski" width="640"><br>
+  <em>"Polski" in the language list (Options → Language)</em>
+</p>
 
 ### What the installer changes
 
