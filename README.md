@@ -7,6 +7,10 @@ z instalatorem dla Windows i Linuksa / Steam Decka.
 Unofficial Polish text translation of *Thief: The Dark Project Remastered* (Nightdive Studios),
 with an installer for Windows and Linux / Steam Deck.
 
+<p align="center">
+  <img src="docs/screenshots/menu_glowne.jpg" alt="Menu główne gry po polsku / Main menu in Polish" width="800">
+</p>
+
 ---
 
 ## Polski
@@ -21,6 +25,17 @@ with an installer for Windows and Linux / Steam Deck.
 | Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” |
 | Polskie litery w czcionkach książek | ✅ gotowe |
 | Głosy | ❌ pozostają angielskie |
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/ekwipunek.jpg" alt="Wybór broni i strzał po polsku"></td>
+    <td><img src="docs/screenshots/napisy_film.jpg" alt="Polskie napisy w filmie wprowadzającym"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Nazwy broni i strzał</em></td>
+    <td align="center"><em>Napisy w filmach</em></td>
+  </tr>
+</table>
 
 Tłumaczenie nie zostało jeszcze w całości sprawdzone przez wielu graczy — [pomóż je poprawić](#jak-pomóc).
 
@@ -150,6 +165,17 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 | Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* |
 | Polish letters in book fonts | ✅ done |
 | Voices | ❌ stay English |
+
+<table>
+  <tr>
+    <td><img src="docs/screenshots/ekwipunek.jpg" alt="Weapon and arrow selection in Polish"></td>
+    <td><img src="docs/screenshots/napisy_film.jpg" alt="Polish subtitles in the intro cutscene"></td>
+  </tr>
+  <tr>
+    <td align="center"><em>Weapon and arrow names</em></td>
+    <td align="center"><em>Cutscene subtitles</em></td>
+  </tr>
+</table>
 
 ### Requirements
 
