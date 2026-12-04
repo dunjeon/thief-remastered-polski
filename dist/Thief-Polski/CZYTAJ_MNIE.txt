@@ -47,6 +47,8 @@ Uwagi
   i pliki napisów *_pt.srt w folderze movies. Oryginały zapisuje w folderze
   „polski_kopia_zapasowa” w folderze gry.
 - Napisy portugalskie przestaną być dostępne, dopóki łatka jest zainstalowana.
+- Polskie mapy misji (autor: raven4444, licencja MIT) trafiają do folderu „res” w folderze gry.
+  Sprawdzenie spójności plików w Steam ich nie usuwa; usuwa je PRZYWROC.bat / przywroc_linux.sh.
 - Błędy w tłumaczeniu? Zapisz zdanie i miejsce w grze, gdzie się pojawiło.
 - Projekt fanowski, niezwiązany z Nightdive Studios. Narzędzia i tłumaczenia: licencja MIT.
 
@@ -66,4 +68,6 @@ After a Steam update or "Verify integrity" the translation is removed - just run
 Uninstall: PRZYWROC.bat / ./przywroc_linux.sh, or Steam "Verify integrity of game files".
 The installer edits base.kpf (needs ~650 MB free disk space) and movies/*_pt.srt, keeping the
 originals in the "polski_kopia_zapasowa" folder inside the game folder.
+Polish mission maps (by raven4444, MIT License) go into the game's "res" folder; Steam's
+"Verify integrity" does not remove them, the uninstaller does.
 Fan project, not affiliated with Nightdive Studios. Tools and translations: MIT License.

@@ -33,3 +33,7 @@ review/subtitle_checks.txt
 
 # Base Polish language file - not distributed in this repository
 translations/base_pl.txt
+
+# Downloaded third-party files (maps) - fetched by build_dist.sh
+cache/
+dist/Thief-Polski/dane/res/

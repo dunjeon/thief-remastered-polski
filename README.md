@@ -25,7 +25,7 @@ with an installer for Windows and Linux / Steam Deck.
 | Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” |
 | Polskie litery w czcionkach książek | ✅ gotowe |
 | Głosy | ❌ pozostają angielskie |
-| Odręczne napisy na mapach (część obrazka) | ❌ pozostają angielskie |
+| Napisy na mapach misji | ✅ polskie mapy od [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (misje 1–7, 10–13, 15–18; mapy misji 8, 9 i 14 nie mają napisów) |
 
 #### Jak to wygląda w grze
 
@@ -52,7 +52,7 @@ with an installer for Windows and Linux / Steam Deck.
   </tr>
   <tr>
     <td align="center">✅ <em>Napisy w filmach</em> (głos pozostaje angielski)</td>
-    <td align="center">✅ <em>Menu mapy</em> · ❌ <em>odręczne napisy na mapie pozostają po angielsku</em></td>
+    <td align="center">✅ <em>Menu mapy</em> · <em>zrzut sprzed dodania polskich map, dziś napisy na mapie też są po polsku</em></td>
   </tr>
 </table>
 
@@ -118,7 +118,8 @@ jeśli wszystko jest aktualne, instalator niczego nie zmienia.
 - Linux / Steam Deck: `bash przywroc_linux.sh`
 
 Przywraca oryginalne pliki i poprzedni język gry. Można też w Steamie:
-**Właściwości gry → Zainstalowane pliki → Sprawdź spójność plików**.
+**Właściwości gry → Zainstalowane pliki → Sprawdź spójność plików**,
+ale wtedy polskie mapy zostają w folderze `res` w folderze gry (można go po prostu usunąć).
 
 ### Rozwiązywanie problemów
 
@@ -172,6 +173,8 @@ Szczegóły dla tłumaczy i programistów są w części [For translators and de
 Narzędzia, instalatory i tłumaczenia wykonane w tym projekcie są udostępnione na licencji [MIT](LICENSE).
 Licencja nie obejmuje samej gry ani jej oryginalnych tekstów.
 
+Polskie mapy misji pochodzą z projektu [thief-tdp-remastered-pl](https://github.com/raven4444/thief-tdp-remastered-pl) autorstwa raven4444 (licencja MIT). Dziękujemy!
+
 Projekt fanowski, niezwiązany z Nightdive Studios, Square Enix ani Eidos. Do gry potrzebna jest legalna kopia gry.
 Wszystkie znaki towarowe należą do ich właścicieli.
 
@@ -189,7 +192,7 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 | Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* |
 | Polish letters in book fonts | ✅ done |
 | Voices | ❌ stay English |
-| Handwriting on mission maps (part of the image) | ❌ stays English |
+| Lettering on mission maps | ✅ Polish maps by [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (missions 1–7, 10–13, 15–18; the maps of missions 8, 9 and 14 have no lettering) |
 
 #### What it looks like in game
 
@@ -216,7 +219,7 @@ Wszystkie znaki towarowe należą do ich właścicieli.
   </tr>
   <tr>
     <td align="center">✅ <em>Cutscene subtitles</em> (voice stays English)</td>
-    <td align="center">✅ <em>Map menu</em> · ❌ <em>handwriting on the map art stays English</em></td>
+    <td align="center">✅ <em>Map menu</em> · <em>screenshot taken before the Polish maps were added; the map lettering is now Polish too</em></td>
   </tr>
 </table>
 
@@ -262,7 +265,8 @@ Run the installer again. Running it repeatedly is safe; if everything is current
 ### Uninstalling
 
 `PRZYWROC.bat` ("restore") on Windows, `bash przywroc_linux.sh` on Linux. This restores the original files and
-the previous language. Steam's **Verify integrity of game files** also works.
+the previous language. Steam's **Verify integrity of game files** also works, but it leaves the Polish maps in
+the game's `res` folder (you can simply delete that folder).
 
 ### Troubleshooting
 
@@ -393,6 +397,8 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
 
 The tools, installers and translations made in this project are released under the [MIT License](LICENSE).
 The license does not cover the game or its original text.
+
+The Polish mission maps come from raven4444's [thief-tdp-remastered-pl](https://github.com/raven4444/thief-tdp-remastered-pl) (MIT License). Thank you!
 
 Fan project, not affiliated with Nightdive Studios, Square Enix or Eidos. You need a legitimate copy of the game.
 All trademarks belong to their owners.

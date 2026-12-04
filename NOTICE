@@ -3,3 +3,7 @@ Thief Polski
 The MIT License in LICENSE covers the tools, installers and the translations created
 in this project. It does not cover the game or its original text; rights to those
 remain with their respective owners.
+
+The Polish mission maps (installed to <game>/res) are taken unchanged from
+https://github.com/raven4444/thief-tdp-remastered-pl, Copyright (c) 2026 raven4444,
+MIT License. build_dist.sh downloads them from that project's v1.1 release.
