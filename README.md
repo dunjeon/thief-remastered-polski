@@ -32,7 +32,7 @@ Tłumaczenie nie zostało jeszcze w całości sprawdzone przez wielu graczy — 
 
 ### Instalacja — Windows
 
-1. Pobierz `Thief-Polski.zip` z zakładki **[Releases](../../releases/latest)**.
+1. Zdobądź paczkę `Thief-Polski.zip` (nie jest publikowana w tym repozytorium — patrz [Budowanie](#building)).
 2. **Zamknij grę.**
 3. Rozpakuj archiwum w dowolne miejsce (np. na Pulpit).
 4. Kliknij dwukrotnie **`ZAINSTALUJ.bat`**.
@@ -159,7 +159,7 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 
 ### Installing — Windows
 
-1. Download `Thief-Polski.zip` from **[Releases](../../releases/latest)**.
+1. Get `Thief-Polski.zip` (not published in this repository — see [Building](#building)).
 2. **Close the game.**
 3. Extract the zip anywhere.
 4. Double-click **`ZAINSTALUJ.bat`** ("install").
