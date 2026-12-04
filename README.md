@@ -131,7 +131,7 @@ Szczegóły dla tłumaczy i programistów są w części [For translators and de
 ### Licencja i zastrzeżenia
 
 Narzędzia, instalatory i tłumaczenia wykonane w tym projekcie są udostępnione na licencji [MIT](LICENSE).
-Licencja nie obejmuje samej gry, jej oryginalnych tekstów ani pliku `translations/base_pl.txt`.
+Licencja nie obejmuje samej gry ani jej oryginalnych tekstów.
 
 Projekt fanowski, niezwiązany z Nightdive Studios, Square Enix ani Eidos. Do gry potrzebna jest legalna kopia gry.
 Wszystkie znaki towarowe należą do ich właścicieli.
@@ -244,7 +244,7 @@ applied to repeated lines with the same English and the same old Polish) and cut
 
 | Path | Contents |
 | --- | --- |
-| `translations/base_pl.txt` | Full base Polish language file (original-campaign books, objectives, items, interface) |
+| `translations/base_pl.txt` | Base Polish language file (original-campaign books, objectives, items, interface). **Not included in this repository**; required for building. |
 | `translations/menus_pl.txt` | Remaster menus, options, achievements, hints, speaker names |
 | `translations/fixes_pl.txt` | Small corrections to the base text |
 | `translations/subs_pl.txt` | All voice subtitles (generated from `subs_work/done/` by `subs_tool.py merge`) |
@@ -261,7 +261,7 @@ applied to repeated lines with the same English and the same old Polish) and cut
 
 ### Building
 
-Requires the game installed, `python3` and `7z`. The English reference text and cutscene timings are read
+Requires the game installed, `python3`, `7z` and the base language file `translations/base_pl.txt`, which is not distributed here. The English reference text and cutscene timings are read
 from **your own game install**; no game files are stored in this repository.
 
 ```bash
@@ -311,7 +311,7 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
 ### License and disclaimer
 
 The tools, installers and translations made in this project are released under the [MIT License](LICENSE).
-The license does not cover the game, its original text, or `translations/base_pl.txt`.
+The license does not cover the game or its original text.
 
 Fan project, not affiliated with Nightdive Studios, Square Enix or Eidos. You need a legitimate copy of the game.
 All trademarks belong to their owners.

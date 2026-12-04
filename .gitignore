@@ -30,3 +30,6 @@ __pycache__/
 # Generated reports containing game English text
 report.txt
 review/subtitle_checks.txt
+
+# Base Polish language file - not distributed in this repository
+translations/base_pl.txt
