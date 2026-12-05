@@ -155,11 +155,12 @@ miejsce języka portugalskiego (Brazylia). Dopóki łatka jest zainstalowana, po
 - podmienia w `base.kpf` portugalski ekran ostrzeżenia wyświetlany przy starcie gry na polski,
 - podmienia opisy Skarbca na końcu pliku `t1vault.kpf` (zmieniany jest tylko ok. 0,5 MB na końcu pliku; Skarbiec ma jedną wersję językową, więc po instalacji jest po polsku niezależnie od wybranego języka),
 - podmienia 27 plików napisów `*_pt.srt` w folderze `movies`,
+- kopiuje polskie mapy misji do folderu `res` w folderze gry (mapy kampanii podstawowej od raven4444 i nasze mapy misji 21–24),
 - ustawia język gry na Polski,
 - **oryginały zapisuje** w folderze `polski_kopia_zapasowa` w folderze gry
   (instalator dla Windows i dla Linuksa używa tego samego folderu, więc każdy z nich może cofnąć zmiany drugiego).
 
-Instalator nie zawiera żadnych plików gry i niczego nie pobiera z internetu.
+Instalator niczego nie pobiera z internetu. Z plików gry zawiera tylko ich przerobione wersje: dwie czcionki książek z dodanymi polskimi literami i mapy misji z polskimi napisami.
 
 ### Jak pomóc
 
@@ -311,11 +312,12 @@ Portuguese (Brazil) slot. Portuguese is unavailable while the patch is installed
 - Replaces the Vault descriptions at the end of `t1vault.kpf` (only about 0.5 MB at the end of the file is rewritten;
   the Vault has a single language, so it is Polish whatever language is selected).
 - Replaces the 27 `movies/*_pt.srt` subtitle files.
+- Copies the Polish mission maps into `res` in the game folder (raven4444's for the main campaign, ours for missions 21–24).
 - Sets the game language to Polski.
 - **Backs up the originals** to `polski_kopia_zapasowa` in the game folder. Both installers share this folder,
   so either one can undo the other.
 
-The package contains no game files and downloads nothing.
+The package downloads nothing. The only game-derived files in it are modified ones: the two book fonts with Polish letters added and the mission maps with Polish lettering.
 
 ---
 
@@ -356,20 +358,27 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `build.sh`, `build_dist.sh` | Build everything / pack the zip |
 | `apply_overrides.py` | Layers override files onto the base file, checks `{}` / `%d` placeholders |
 | `subs_tool.py`, `srt_tool.py` | Export/merge work files for subtitles and cutscenes |
+| `translations/vault_pl.tsv`, `vault_tool.py` | The Vault (in-game museum) texts and the tool that builds its Polish JSON |
+| `warn_tool.py`, `bc7.py` | Polish start-up warning screen (BC7 texture) |
 | `check_subs.py`, `review_sheet.py` | Quality checks, review sheet |
 | `font_tool.py`, `map_tool.py` | Polish book fonts; Polish Tarnished Mirror maps (both built from your own game files) |
 
 ### Building
 
-Requires the game installed, `python3`, `7z` and the base language file `translations/base_pl.txt`, which is not distributed here. The English reference text and cutscene timings are read
-from **your own game install**; no game files are stored in this repository.
+Requires the game installed (with the *Tarnished Mirror* HD maps, `mods/ttm_hd.kpf`, for the map step), `python3` with
+`numpy`, `Pillow` and `fontTools` (installed system-wide or in a virtual environment: the tools run with `python3 -I`,
+which ignores `pip install --user`), `7z`, `curl`, and the base language file `translations/base_pl.txt`, which is not
+distributed here. The English text, cutscene timings, Vault, fonts and maps are read from **your own game install**;
+no game files are stored in this repository. `build_dist.sh` downloads raven4444's map release once (checked by SHA-256).
 
 ```bash
 ./build.sh                                   # default Steam path
 THIEF_DIR="/path/to/game" ./build.sh         # elsewhere
 ```
 
-Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `dist/Thief-Polski.zip`.
+Output in `patch/`: `localization/loc_portuguese.txt`, `movies/*_pt.srt`, `vault/*.json`, `gfx/warn_brazport_*.dds`,
+`fonts/` (2 fonts) and `res/` (Tarnished Mirror maps); then `dist/Thief-Polski.zip`. The map step alone takes about
+6 minutes.
 
 ### How it works
 
