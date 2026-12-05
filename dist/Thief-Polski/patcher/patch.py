@@ -258,11 +258,20 @@ def install(game):
     new_loc = open(os.path.join(DATA, LOC), 'rb').read()
     fonts = {name: open(p, 'rb').read() for name, p in data_files('books')}
     fonts.update({name: open(p, 'rb').read() for name, p in data_files('gfx')})   # warning screen
+    fonts.update({name: open(p, 'rb').read() for name, p in data_files('fonts')})   # Polish book fonts
 
     # back up the original Portuguese text (only if the archive is not already patched)
     if b'name = "Polski"' not in cur:
         open(os.path.join(bdir, 'loc_portuguese.txt'), 'wb').write(cur)
         open(os.path.join(bdir, 'fonty_dodane.txt'), 'w').write('\n'.join(n for n in fonts if n not in existing))
+    else:
+        # upgrading an earlier install: files this version adds for the first time must be
+        # recorded too, so that restoring removes them
+        af = os.path.join(bdir, 'fonty_dodane.txt')
+        known = [l for l in open(af).read().split('\n') if l] if os.path.isfile(af) else []
+        new = [n for n in fonts if n not in existing and n not in known]
+        if new:
+            open(af, 'w').write('\n'.join(known + new))
     with zipfile.ZipFile(kpf) as z:
         # original Portuguese warning screen (added in a later version: backed up on its own)
         for n in WARN:

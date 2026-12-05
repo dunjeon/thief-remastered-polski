@@ -25,10 +25,10 @@ with an installer for Windows and Linux / Steam Deck.
 | Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” i cytaty wyświetlane na początku odpraw |
 | Skarbiec (muzeum w menu: opisy grafik, nagrań i filmów) | ✅ gotowe |
 | Ekran ostrzeżenia o nadwrażliwości na światło (przy starcie gry) | ✅ gotowe |
-| Polskie litery w czcionkach książek | ✅ gotowe |
+| Polskie litery w czcionkach książek | ✅ gotowe: oryginalne czcionki gry (pismo odręczne i kaligrafia) uzupełnione o polskie litery |
 | Głosy | ❌ pozostają angielskie |
 | Napisy wtopione w obraz filmów (np. nazwy miejsc na mapach w odprawach) | ❌ pozostają angielskie (są częścią nagrania wideo) |
-| Napisy na mapach misji | ✅ polskie mapy od [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (misje 1–7, 10–13, 15–18; mapy misji 8, 9 i 14 nie mają napisów) |
+| Napisy na mapach misji | ✅ polskie mapy od [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (misje 1–7, 10–13, 15–18; mapy misji 8, 9 i 14 nie mają napisów) oraz nasze mapy kampanii „Zmatowiałe Zwierciadło” (misje 21–24, robione skryptem `map_tool.py`) |
 
 #### Jak to wygląda w grze
 
@@ -151,7 +151,7 @@ miejsce języka portugalskiego (Brazylia). Dopóki łatka jest zainstalowana, po
 
 ### Co dokładnie robi instalator
 
-- podmienia tekst języka portugalskiego w pliku `base.kpf` i dodaje 7 czcionek do książek z polskimi literami,
+- podmienia tekst języka portugalskiego w pliku `base.kpf` i dodaje do niego czcionki książek z polskimi literami (2 czcionki i 7 plików ustawień),
 - podmienia w `base.kpf` portugalski ekran ostrzeżenia wyświetlany przy starcie gry na polski,
 - podmienia opisy Skarbca na końcu pliku `t1vault.kpf` (zmieniany jest tylko ok. 0,5 MB na końcu pliku; Skarbiec ma jedną wersję językową, więc po instalacji jest po polsku niezależnie od wybranego języka),
 - podmienia 27 plików napisów `*_pt.srt` w folderze `movies`,
@@ -182,6 +182,7 @@ Narzędzia, instalatory i tłumaczenia wykonane w tym projekcie są udostępnion
 Licencja nie obejmuje samej gry ani jej oryginalnych tekstów.
 
 Polskie mapy misji pochodzą z projektu [thief-tdp-remastered-pl](https://github.com/raven4444/thief-tdp-remastered-pl) autorstwa raven4444 (licencja MIT). Dziękujemy!
+Mapy misji 21–24 robimy sami (`map_tool.py`, `translations/maps_pl.txt`) – korzystajcie śmiało, tak jak my skorzystaliśmy z pracy innych.
 
 Projekt fanowski, niezwiązany z Nightdive Studios, Square Enix ani Eidos. Do gry potrzebna jest legalna kopia gry.
 Wszystkie znaki towarowe należą do ich właścicieli.
@@ -200,10 +201,10 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 | Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* and the quotes shown at the start of briefings |
 | The Vault (museum in the menu: descriptions of art, recordings and videos) | ✅ done |
 | Photosensitivity warning screen (at game start) | ✅ done |
-| Polish letters in book fonts | ✅ done |
+| Polish letters in book fonts | ✅ done: the game's own book fonts (handwriting and calligraphy) with Polish letters added |
 | Voices | ❌ stay English |
 | Text drawn into the videos (e.g. place names on briefing maps) | ❌ stays English (part of the video itself) |
-| Lettering on mission maps | ✅ Polish maps by [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (missions 1–7, 10–13, 15–18; the maps of missions 8, 9 and 14 have no lettering) |
+| Lettering on mission maps | ✅ Polish maps by [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (missions 1–7, 10–13, 15–18; the maps of missions 8, 9 and 14 have no lettering), plus our own maps for *The Tarnished Mirror* (missions 21–24, made by `map_tool.py`) |
 
 #### What it looks like in game
 
@@ -305,7 +306,7 @@ Portuguese (Brazil) slot. Portuguese is unavailable while the patch is installed
 
 ### What the installer changes
 
-- Replaces the Portuguese text inside `base.kpf` and adds 7 book-font definitions with Polish letters.
+- Replaces the Portuguese text inside `base.kpf` and adds the book fonts with Polish letters (2 fonts, 7 font definitions).
 - Replaces the Portuguese start-up warning screen inside `base.kpf` with a Polish one.
 - Replaces the Vault descriptions at the end of `t1vault.kpf` (only about 0.5 MB at the end of the file is rewritten;
   the Vault has a single language, so it is Polish whatever language is selected).
@@ -346,15 +347,17 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `translations/fixes_pl.txt` | Small corrections to the base text |
 | `translations/subs_pl.txt` | All voice subtitles (generated from `subs_work/done/` by `subs_tool.py merge`) |
 | `translations/books_pl.txt` | Missions 21–24 books and objectives, other added books |
+| `translations/maps_pl.txt` | Polish lettering for the Tarnished Mirror maps: per page, boxes to erase and text to draw (`map_tool.py`) |
 | `translations/review_fixes_pl.txt` | Corrections imported from the review sheet (created on first `apply`) |
 | `subs_work/done/*.tsv` | Subtitle translations per speaker (`KEY<TAB>Polish`) |
 | `srt_work/done/*.tsv` | Cutscene subtitles per video (`cue<TAB>Polish`, ` \| ` = line break) |
 | `books_work/done/*.tsv` | Book and objective translations for missions 21–24 |
-| `dist/Thief-Polski/` | The installer: `.bat`/`.sh` launchers, `patcher/patch.ps1` (Windows), `patcher/patch.py` (Linux), `dane/books/` fonts |
+| `dist/Thief-Polski/` | The installer: `.bat`/`.sh` launchers, `patcher/patch.ps1` (Windows), `patcher/patch.py` (Linux), `dane/books/` font definitions |
 | `build.sh`, `build_dist.sh` | Build everything / pack the zip |
 | `apply_overrides.py` | Layers override files onto the base file, checks `{}` / `%d` placeholders |
 | `subs_tool.py`, `srt_tool.py` | Export/merge work files for subtitles and cutscenes |
 | `check_subs.py`, `review_sheet.py` | Quality checks, review sheet |
+| `font_tool.py`, `map_tool.py` | Polish book fonts; Polish Tarnished Mirror maps (both built from your own game files) |
 
 ### Building
 
@@ -373,7 +376,13 @@ Output: `patch/localization/loc_portuguese.txt`, `patch/movies/*_pt.srt` and `di
 - The engine's language list is hardcoded (english, french, italian, german, spanish, brazport, japanese,
   chinese_hans, chinese_hant), so Polish uses the `pt` slot, renamed **Polski** (`weight = "600"`).
 - Text must live inside `base.kpf`: `mods/` and loose files are mounted after localization is loaded.
-- Book fonts: `books/<style>/pt/TEXTFONT.FON` (VFONT text pointing at `EBGaramond-Bold.ttf`).
+- Book fonts: `books/<style>/pt/TEXTFONT.FON` (VFONT text) point at `fonts/jd-polski.ttf` and
+  `fonts/Delphin-Two-polski.otf`, the game's English book fonts with Polish letters added by `font_tool.py`
+  from marks each font already has. The build reads the fonts from your game; the repository holds no font files.
+- Tarnished Mirror maps (missions 21–24): `map_tool.py` takes the game's HD maps (`mods/ttm_hd.kpf`), removes the
+  English lettering, writes the Polish from `translations/maps_pl.txt` in matching game fonts (Caveat, and the two
+  Polish book fonts) and saves DXT1 files with the original names, which the installer puts in `<game>/res`.
+  Every label is one line of the spec (box to erase, font, size, position, angle, text), so others can fix or reuse it.
 - Cutscene subtitles are loose `movies/<name>_pt.srt` files (UTF-8 with BOM, CRLF); timings come from the
   English file, or the French one where no English file exists.
 - Selected language: `seta g_language "pt"` in `kexengine.cfg` (`Saved Games/Nightdive Studios/Thief Remastered`).
@@ -416,6 +425,7 @@ The tools, installers and translations made in this project are released under t
 The license does not cover the game or its original text.
 
 The Polish mission maps come from raven4444's [thief-tdp-remastered-pl](https://github.com/raven4444/thief-tdp-remastered-pl) (MIT License). Thank you!
+The maps of missions 21–24 are our own (`map_tool.py`, `translations/maps_pl.txt`); feel free to build on them, as we built on others' work.
 
 Fan project, not affiliated with Nightdive Studios, Square Enix or Eidos. You need a legitimate copy of the game.
 All trademarks belong to their owners.

@@ -136,7 +136,9 @@ function Has-Polish([byte[]]$b) {
 # The Vault JSON files are the last entries of t1vault.kpf, so only the end of the archive is
 # rewritten in place (same method as patch.py): the original bytes from the first JSON entry on
 # (~0.5 MB) are backed up, the entries after that point and the central directory are written anew.
-Add-Type -ReferencedAssemblies 'System.IO.Compression', 'System.IO.Compression.FileSystem' -TypeDefinition @"
+$KpfRefs = @('System.IO.Compression', 'System.IO.Compression.FileSystem')
+if ($PSVersionTable.PSEdition -eq 'Core') { $KpfRefs += @('System.Collections', 'System.Runtime', 'System.IO.Compression.ZipFile') }   # PowerShell 7 keeps List<> and ZipFile in separate assemblies
+Add-Type -ReferencedAssemblies $KpfRefs -TypeDefinition @"
 using System; using System.IO; using System.IO.Compression; using System.Text;
 using System.Collections; using System.Collections.Generic;
 public static class KpfTail {
@@ -314,6 +316,7 @@ function Install([string]$game) {
     $fonts = @{}
     foreach ($f in Get-DataFiles 'books') { $fonts[$f.Rel] = [IO.File]::ReadAllBytes($f.Path) }
     foreach ($f in Get-DataFiles 'gfx') { $fonts[$f.Rel] = [IO.File]::ReadAllBytes($f.Path) }   # warning screen
+    foreach ($f in Get-DataFiles 'fonts') { $fonts[$f.Rel] = [IO.File]::ReadAllBytes($f.Path) }   # Polish book fonts
 
     $zip = [System.IO.Compression.ZipFile]::OpenRead($kpf)
     try {
@@ -341,6 +344,18 @@ function Install([string]$game) {
     if ($curText -notmatch 'name = "Polski"') {
         [IO.File]::WriteAllBytes((Join-Path $bdir 'loc_portuguese.txt'), $cur)
         [IO.File]::WriteAllText((Join-Path $bdir 'fonty_dodane.txt'), ($missingFonts -join "`n"), $Utf8)
+    } else {
+        # upgrading an earlier install: files this version adds for the first time must be
+        # recorded too, so that restoring removes them
+        $af = Join-Path $bdir 'fonty_dodane.txt'
+        $known = @()
+        if (Test-Path -LiteralPath $af) {
+            $known = @([IO.File]::ReadAllText($af) -split "`n" | Where-Object { $_ -ne '' })
+        }
+        $new = @($missingFonts | Where-Object { $known -notcontains $_ })
+        if ($new.Count -gt 0) {
+            [IO.File]::WriteAllText($af, (($known + $new) -join "`n"), $Utf8)
+        }
     }
     if ($same) {
         Say 'base.kpf jest już aktualny.' 'base.kpf is already up to date.'

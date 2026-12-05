@@ -5,9 +5,11 @@
 #   ./build.sh                 # game in the default Steam folder
 #   THIEF_DIR=/path ./build.sh # game elsewhere
 #
-# Needs: python3 with numpy and Pillow, 7z, and an unmodified copy of the game's English text,
+# Needs: python3 with numpy, Pillow and fontTools, 7z, curl, and an unmodified copy of the game's English text,
 # cutscene subtitles and Vault
 # (read from your own game install; nothing from the game is stored in this repository).
+# The tools run with python3 -I, which ignores user site-packages (pip install --user):
+# install the Python packages system-wide or in a virtual environment.
 set -e
 cd "$(dirname "$0")"
 G="${THIEF_DIR:-$HOME/.local/share/Steam/steamapps/common/Thief The Dark Project Remastered}"
@@ -41,5 +43,18 @@ python3 -I vault_tool.py build "$G/t1vault.kpf" patch/localization/loc_portugues
 # 5. Start-up photosensitivity warning screen (gfx/warn_brazport_*.dds, built from the game's own)
 [ -f patch/gfx/warn_brazport_2160.dds ] || python3 -I warn_tool.py "$G/base.kpf" patch
 
-# 6. Installer package
+# 6. Book fonts: Polish versions of the game's two English book fonts (j.d, Delphin-Two),
+#    built from the game's own copies -> patch/fonts/
+python3 -I font_tool.py "$G/base.kpf" patch/fonts
+
+# 7. Tarnished Mirror mission maps (missions 21-24): the game's HD maps with Polish lettering
+#    (translations/maps_pl.txt) -> patch/res/intrface/miss2N/english/*.dds
+rm -rf patch/res
+if [ -f "$G/mods/ttm_hd.kpf" ]; then
+  python3 -I map_tool.py build "$G" patch/fonts translations/maps_pl.txt patch/res
+else
+  echo "mods/ttm_hd.kpf not found: Tarnished Mirror maps skipped"
+fi
+
+# 8. Installer package
 bash build_dist.sh

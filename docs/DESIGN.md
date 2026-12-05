@@ -12,7 +12,7 @@ Thief: The Dark Project Remastered runs fully in Polish text, installed by a one
 | Voice subtitles (4,253 lines) | Done, quality-checked |
 | Books, scrolls, objectives, item names | Done, including missions 21–24 |
 | Cutscene and briefing subtitles (27 files, 397 cues) | Done |
-| Polish letters in book fonts | Done, in-game check pending |
+| Polish letters in book fonts | Done: the English book fonts with Polish letters added; in-game check pending |
 | Installer (Windows + Linux) | Done, sandbox-tested; real Windows run pending |
 
 In the game the language appears as **Polski**, in the slot that normally holds Portuguese (Brazil).
@@ -27,7 +27,7 @@ The KEX engine supports a fixed list of nine languages, so a new language can on
 | Text files | `base.kpf` (a zip, 613 entries, ~596 MB, mostly stored) holds `localization/loc_<lang>.txt`, one per language, with a `[!meta]` header (id, name, weight). |
 | Mount order | `base`, `thief`, `thiefee`, `t1vault` kpf mount at ~0.02 s and localization is read then; `mods/` mount ~6 s later, too late to change text. Loose files in the game folder are also ignored. |
 | Selected language | `seta g_language "pt"` in `kexengine.cfg` (`Saved Games\Nightdive Studios\Thief Remastered`). Voice language is a separate setting. |
-| Book fonts | `books/<style>/<lang>/TEXTFONT.FON` are small VFONT text files pointing at `EBGaramond-Bold.ttf`, which has Polish letters. Without a `pt` font folder, books fall back to a font without them. |
+| Book fonts | `books/<style>/<lang>/TEXTFONT.FON` are small VFONT text files naming a font in `base.kpf` `fonts/` and its size. English uses `j.d.ttf` (handwriting: `ledger`, `parch`, `parch2`, `pbook2`) and `Delphin-Two.otf` (calligraphy: `ledger2`, `parch3`, `PBOOK`); neither has Polish letters, so official German uses FuzzyBubbles and Spanish Quintessential instead. Without a `pt` font folder, books fall back to a font without Polish letters. |
 | Cutscene subtitles | Loose `movies/<name>_<lang>.srt` files (UTF-8 with BOM, CRLF), read at playback, so they can be replaced directly. English files have no suffix; the intro and mission-complete clips exist only in other languages. |
 | Menu names | The options menu is **Ustawienia**; subtitles have separate switches for cutscenes and dialogue. |
 
@@ -105,7 +105,24 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
 6. `warn_tool.py` builds `patch/gfx/warn_brazport_{720,2160}.dds`: the background is the per-pixel minimum of the nine
    official warning screens (which removes their text), the Polish text is set in the game's MarcellusSC font, and
    `bc7.py` encodes it as BC7 with the original header and mip chain.
-7. `build_dist.sh` copies everything into the installer's `dane/` folder and packs `dist/Thief-Polski.zip`.
+7. `font_tool.py` makes `patch/fonts/jd-polski.ttf` and `patch/fonts/Delphin-Two-polski.otf`: the game's two English book
+   fonts with the 18 missing Polish letters added. Each letter is built from marks the font already has, so it matches
+   the pen: the acute of ó/Ó (ć ń ś ź), the dot of i (ż), the cedilla of ç turned 180° (Delphin) or the comma mirrored
+   (j.d) as the ogonek (ą ę), and the hyphen shortened and tilted as the stroke (ł). The fonts are read from the
+   player's `base.kpf`, so the repository holds no font files; the installer zip does. The 7 `pt` `TEXTFONT.FON` files
+   use them at the English sizes (17 and 23); Polish text in them is no wider than with the earlier substitutes.
+8. `map_tool.py build` makes `patch/res/intrface/miss2N/english/*.dds`: Polish lettering for the *Tarnished Mirror*
+   maps (missions 21–24, 17 pages and their 86 region overlays, read from the game's `mods/ttm_hd.kpf`). Per page,
+   `translations/maps_pl.txt` lists boxes to erase and Polish text to draw. Erasing finds ink (darker or redder than the
+   local paper) inside the box, keeps shapes that cross the box edge (walls, arrows) unless the entry says `all`, and
+   fills from the surrounding paper plus grain from a clean nearby patch. Lettering uses the fonts that match each
+   hand: Caveat Bold, slanted and thickened (missions 21–22 marker), Delphin-Two-polski (mission 23 book hand and
+   titles), jd-polski (mission 24 and the mission 22 overview). Every overlay of a page gets the same changes, so the
+   highlights stay. Output is DXT1 with the original header, names and 12 mips; the installers copy it to `<game>/res`
+   like the other maps. Place names follow the translation (Dzienny Port, Urząd Celny, Mistrz Gildii, Zamek
+   Thyellasów, Pod Utopionym Rybakiem, Wieża Gościnna, Ten, Który Spogląda). `map_tool.py preview` and `grid` help
+   check a page and read coordinates. A full build takes about 6 minutes.
+9. `build_dist.sh` copies everything into the installer's `dane/` folder and packs `dist/Thief-Polski.zip`.
 
 The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 
@@ -115,6 +132,8 @@ The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 | `srt_tool.py` | Export cutscene cues to work files, build `.srt` files |
 | `vault_tool.py` | Export untranslated Vault strings, build the Polish Vault JSON |
 | `warn_tool.py`, `bc7.py` | Build the Polish warning screen as BC7 DDS |
+| `font_tool.py` | Add Polish letters to the game's two English book fonts |
+| `map_tool.py` | Reletter the Tarnished Mirror maps from `translations/maps_pl.txt` (`build`, `preview`, `grid`) |
 | `check_subs.py` | Automated subtitle checks |
 | `review_sheet.py` | Make the reviewer sheet, import reviewers' corrections |
 
@@ -133,7 +152,8 @@ Two installers with identical behaviour share one backup folder, so either can u
 
 1. Refuse if the game is running or there is less than ~650 MB free.
 2. Back up the original Portuguese text, subtitles and config into `<game>/polski_kopia_zapasowa`. This happens only while the archive is still unpatched, so the backup always holds true originals.
-3. Write the Polish text, 7 book fonts and the Polish warning screen into `base.kpf` (replacing `warn_brazport_*`;
+3. Write the Polish text, the 7 book-font definitions, the 2 Polish book fonts (`fonts/jd-polski.ttf`,
+   `fonts/Delphin-Two-polski.otf`) and the Polish warning screen into `base.kpf` (replacing `warn_brazport_*`;
    the Portuguese originals are backed up separately, so upgrading from an older patch version also backs them up).
 4. Copy the 27 subtitle files.
 5. Translate the Vault: its JSON entries are the last ones in the ~2 GB `t1vault.kpf`, so the installer backs up the
@@ -142,11 +162,18 @@ Two installers with identical behaviour share one backup folder, so either can u
    original English nor ours, another mod changed the Vault and it is left alone.
 6. Set the language to Polski.
 
-Running it again changes nothing. All messages are shown in Polish with an English line under each.
+Files the patch adds to `base.kpf` are listed in `fonty_dodane.txt` in the backup folder. Upgrading an earlier install adds
+any newly added files to that list, so restoring removes them too. Running it again changes nothing. All messages are shown in Polish with an English line under each.
 
 **Restore:** put back the original text and warning screen, remove the added fonts, write the original tail back into `t1vault.kpf` (byte-identical), restore the subtitles and the previous language, then delete the backup folder.
 
 **Testing:** in a sandbox copy, install, repeat install, restore to a byte-identical archive, and cross-restores both ways all passed. The Windows script was run under PowerShell 7 on Linux; it has not yet run on a real Windows PC. The Vault and warning-screen changes were tested with the Linux installer (install, repeat, upgrade from the previous version, restore: `t1vault.kpf` byte-identical, `base.kpf` same entries and contents); the Windows Vault code (C# compiled by `Add-Type`) was compiled with the .NET SDK at C# 5 and writes the same bytes as the Python installer, but the PowerShell script as a whole has not been rerun.
+
+**Testing (2026-12-05, Tarnished Mirror maps):** the Linux installer on a copy of the game with the previous version installed added the 103 map files, a repeat install changed nothing, and restore removed them all. Overlays were checked against the originals: highlights unchanged apart from the lettering. Not yet checked in game: that `<game>/res` takes priority over `mods/ttm_hd.kpf` for missions 21–24 (it does for the main campaign's maps).
+The book-font upgrade (2026-12-05) was tested with both scripts on a copy of an installed game: upgrade from the
+previous version, repeat install (no change), restore (all 613 `base.kpf` entries identical to the original, the two
+fonts removed). PowerShell 7 needed extra assembly references for the Vault code (`System.Collections`, `System.Runtime`,
+`System.IO.Compression.ZipFile`); they are added only under PowerShell 7, so Windows PowerShell 5.1 runs the code unchanged.
 
 ## Quality checks and review
 

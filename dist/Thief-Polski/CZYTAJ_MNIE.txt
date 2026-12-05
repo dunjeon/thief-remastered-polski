@@ -7,7 +7,7 @@ Co zawiera
 - menu i opcje, napisy do dialogów, książki, listy, zadania misji, nazwy przedmiotów,
 - napisy w filmach i odprawach (także kampania „Zmatowiałe Zwierciadło”),
 - Skarbiec (muzeum w menu) i ekran ostrzeżenia przy starcie gry,
-- czcionki do książek z polskimi literami.
+- oryginalne czcionki książek (pismo odręczne i kaligrafia) z dodanymi polskimi literami.
 Głosy pozostają angielskie.
 
 Gra ma na stałe wpisaną listę języków, więc polski zajmuje miejsce języka
@@ -48,7 +48,8 @@ Uwagi
   i t1vault.kpf (Skarbiec) oraz pliki napisów *_pt.srt w folderze movies. Oryginały zapisuje w folderze
   „polski_kopia_zapasowa” w folderze gry.
 - Napisy portugalskie przestaną być dostępne, dopóki łatka jest zainstalowana.
-- Polskie mapy misji (autor: raven4444, licencja MIT) trafiają do folderu „res” w folderze gry.
+- Polskie mapy misji (autor: raven4444, licencja MIT, oraz nasze mapy misji 21–24
+  „Zmatowiałego Zwierciadła”) trafiają do folderu „res” w folderze gry.
   Sprawdzenie spójności plików w Steam ich nie usuwa; usuwa je PRZYWROC.bat / przywroc_linux.sh.
 - Błędy w tłumaczeniu? Zapisz zdanie i miejsce w grze, gdzie się pojawiło.
 - Projekt fanowski, niezwiązany z Nightdive Studios. Narzędzia i tłumaczenia: licencja MIT.
@@ -57,8 +58,8 @@ Uwagi
 ENGLISH
 =======
 Polish text translation for Thief: The Dark Project Remastered (menus, subtitles,
-books, objectives, cutscene subtitles, the Vault, the start-up warning screen, book fonts with
-Polish letters). Voices stay English.
+books, objectives, cutscene subtitles, the Vault, the start-up warning screen, the game's own book fonts with
+Polish letters added). Voices stay English.
 The game has a fixed language list, so Polish replaces the Portuguese slot ("Polski" in the menu).
 
 Windows:  close the game, unzip, double-click ZAINSTALUJ.bat.
@@ -70,6 +71,7 @@ After a Steam update or "Verify integrity" the translation is removed - just run
 Uninstall: PRZYWROC.bat / ./przywroc_linux.sh, or Steam "Verify integrity of game files".
 The installer edits base.kpf (needs ~650 MB free disk space), the end of t1vault.kpf (the Vault)
 and movies/*_pt.srt, keeping the originals in the "polski_kopia_zapasowa" folder inside the game folder.
-Polish mission maps (by raven4444, MIT License) go into the game's "res" folder; Steam's
+Polish mission maps (by raven4444, MIT License, plus our own maps of missions 21-24,
+The Tarnished Mirror) go into the game's "res" folder; Steam's
 "Verify integrity" does not remove them, the uninstaller does.
 Fan project, not affiliated with Nightdive Studios. Tools and translations: MIT License.

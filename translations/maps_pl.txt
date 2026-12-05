@@ -1,0 +1,229 @@
+# Polish lettering for the Tarnished Mirror mission maps (missions 21-24), used by map_tool.py.
+#
+# [missNN/PAGEnnn ...]   map pages; their region overlays (PnnnRxxx) get the same changes.
+#     A page may appear in several sections (e.g. a title shared by four pages).
+#
+# erase x0 y0 x1 y1 [keep=x0,y0,x1,y1 ...] [thr=N] [all]
+#     remove the lettering inside the box (pixel coordinates on the 2208x1440 map): ink shapes
+#     that lie wholly inside; shapes crossing the box edge (walls, arrows) stay, unless `all`.
+#     keep= boxes are left alone; thr = how much darker than the paper counts as ink
+#
+# text FONT SIZE CX CY [angle=DEG] [ink=black|red] [align=center|left|right] [spacing=F] [width=F] [slant=F] [bold=F] [fit=W] | Polish
+#     FONT: marker (missions 21-22), calli (mission 23), hand (mission 24); SIZE in px;
+#     CX CY = centre of the text; angle in degrees, counter-clockwise; \n starts a new line;
+#     fit = the widest line may be at most W px wide (the size shrinks to fit)
+#     a comment after the text is ' # ...' (spaces around '#'); '#5' stays part of the text
+#
+# Names follow the rest of the translation (Dzienny Port, Urząd Celny, Mistrz Gildii,
+# Zamek Thyellasów, Pod Utopionym Rybakiem, Wieża Gościnna, -Ten, Który Spogląda-).
+# To find coordinates:  python3 map_tool.py grid <ttm_hd.kpf> missNN/PAGEnnn x0 y0 x1 y1 out.png
+
+# ---------------- Notes page (the same in all four missions) ----------------
+[miss21/PAGE000 miss22/page000 miss23/page000 miss24/page000]
+erase 830 90 1220 270                      # Notes
+text marker 150 1024 180 angle=4 | Notatki
+
+# ---------------- Mission 21: Dayport ----------------
+[miss21/PAGE001]
+erase 860 40 1312 205                      # to Streets
+text marker 160 1085 118 angle=7 | na ulice
+erase 860 500 1036 842                     # BRIDGE
+text marker 220 946 672 angle=68 width=0.85 | MOST
+erase 1324 566 1660 732 all keep=1590,660,1700,700                # BOAT! (touches the red ring)
+text marker 150 1468 662 angle=12 ink=red width=0.85 fit=250 | ŁÓDŹ!
+erase 1735 1118 2165 1395                  # DAYPORT DOCKS
+text marker 150 1918 1262 angle=16 width=0.82 spacing=0.9 fit=440 | DZIENNY PORT\nDOKI
+
+[miss21/page002]
+erase 70 40 604 422                        # DAYPORT STREETS
+text marker 160 335 232 angle=20 width=0.82 spacing=0.9 fit=560 | DZIENNY PORT\nULICE
+erase 760 405 992 592                      # The Drowned Fisherman
+text marker 70 876 498 angle=24 fit=270 | Pod Utopionym\nRybakiem
+erase 1565 445 1842 612                    # Hammerite Foundry
+text marker 70 1702 528 angle=-15 fit=290 | Odlewnia\nMłotodzierżców
+erase 1360 888 1492 964                    # Offices
+text marker 70 1424 926 angle=10 | Biura
+erase 1480 1160 1808 1340                  # to Docks (right)
+text marker 140 1640 1258 angle=15 fit=290 | do doków
+erase 478 1300 716 1394                    # to Docks (left)
+text marker 96 597 1348 angle=8 | do doków
+erase 975 1330 1200 1404 all keep=955,1290,1000,1352  # to Bridge
+text marker 92 1112 1370 angle=8 | do mostu
+
+# ---------------- Mission 22: island overview ----------------
+[miss22/PAGE001]
+erase 150 128 512 216                      # Village Gates
+text hand 80 330 172 angle=-2 fit=350 | Bramy wioski
+erase 1560 44 1796 182                     # Customs House
+text hand 78 1680 114 spacing=0.95 | Urząd\nCelny
+erase 410 1150 746 1274 all keep=540,1120,600,1162  # Guildmaster's Manor
+text hand 70 578 1208 spacing=0.95 fit=330 | Dwór\nMistrza Gildii
+erase 424 1274 676 1362 all                # Access to the well through the mine
+text hand 36 550 1316 angle=-2 fit=250 | Dostęp do studni\nprzez kopalnię
+erase 845 1084 1016 1156                   # Elevator
+text hand 64 930 1120 angle=7 | Winda
+erase 1895 1218 2132 1310                  # Prison
+text hand 80 2012 1264 fit=235 | Więzienie
+# "Ocean" is the same in Polish; N on the compass stays (północ)
+
+# ---------------- Mission 22: Guildmaster's Manor, first floor ----------------
+[miss22/PAGE003]
+erase 110 78 384 256                       # North Stairwell
+text marker 90 245 168 angle=8 | Schody\npółnocne
+erase 312 435 579 526                      # Kitchen
+text marker 110 444 480 angle=-5 fit=250 | Kuchnia
+erase 432 694 782 806                      # Dining Room
+text marker 100 606 752 angle=8 fit=330 | Jadalnia
+erase 70 1094 786 1392                     # Guildmaster's Manor
+text marker 165 425 1242 angle=-8 fit=650 | Dwór\nMistrza Gildii
+erase 1625 44 2140 200 all                 # First Floor
+text marker 160 1880 120 angle=-7 | Parter
+erase 1905 410 2152 514                    # Front Gate
+text marker 86 2030 462 angle=10 | Brama
+erase 1396 505 1690 662 all keep=1370,622,1446,700 keep=1620,520,1700,580  # Foyer
+text marker 170 1540 584 angle=-12 | Hol
+erase 1668 840 1884 1012                   # Sitting Room
+text marker 110 1774 928 angle=8 fit=220 | Salonik
+erase 1858 1210 2146 1392 all              # South Stairwell
+text marker 92 1996 1306 angle=6 fit=270 | Schody\npołudniowe
+
+# ---------------- Mission 22: Guildmaster's Manor, second floor ----------------
+[miss22/PAGE004]
+erase 45 50 756 396                        # Guildmaster's Manor
+text marker 165 395 222 angle=9 fit=660 | Dwór\nMistrza Gildii
+erase 752 184 970 318                      # to Dining Room
+text marker 80 860 250 angle=-12 | do\njadalni
+erase 772 1124 1036 1222 all               # Guest Room
+text marker 104 918 1174 angle=10 fit=270 | Pokój gościnny
+erase 92 1236 704 1388                     # Second Floor
+text marker 150 398 1310 angle=-6 fit=600 | Pierwsze piętro
+erase 1525 206 1990 422 all keep=1500,346,1612,425  # Guildmaster's Study (red)
+text marker 105 1795 330 angle=5 ink=red fit=370 | Gabinet\nMistrza Gildii
+erase 1128 824 1376 966                    # Library
+text marker 100 1252 894 angle=18 fit=260 | Biblioteka
+erase 1705 1018 2046 1142 all              # Bedroom
+text marker 120 1875 1084 angle=10 fit=330 | Sypialnia
+
+# ---------------- Mission 22: Guildmaster's Manor, basement ----------------
+[miss22/PAGE002]
+erase 422 78 686 264 all                       # North Stairwell
+text marker 92 540 172 angle=8 | Schody\npółnocne
+erase 1288 52 2104 372 all                     # Guildmaster's Manor
+text marker 150 1700 205 angle=-6 | Dwór\nMistrza Gildii
+erase 894 418 1204 536 all                     # Garden
+text marker 112 1050 478 angle=-4 | Ogród
+erase 612 546 802 692 keep=596,536,690,606 all  # Garden (turned)
+text marker 104 705 622 angle=34 | Ogród
+erase 1814 602 2086 766 all                    # South Stairwell
+text marker 92 1950 688 angle=5 | Schody\npołudniowe
+erase 102 1202 624 1364 all                    # Basement
+text marker 150 362 1283 angle=-5 | Piwnica
+erase 1138 1176 1492 1410 keep=1236,1130,1318,1238 all  # Servants' Quarters
+text marker 100 1305 1314 angle=8 | Kwatery\nsłużby
+
+# ---------------- Mission 23: Thyellas Castle ----------------
+[miss23/PAGE001]
+erase 95 80 645 580 all                    # the letter to Garrett (Polish runs a little lower)
+text calli 92 365 372 angle=4 align=left spacing=1.08 fit=480 | Panie Garrett,\n\nGłówna brama\nnie wchodzi w grę,\nistnieje jednak rzadko\nuczęszczana ścieżka\nprzez jaskinie\nna zachód od zamku.
+erase 985 905 1372 1115                    # THYELLAS CASTLE
+text calli 104 1180 1010 spacing=0.95 bold=0.006 fit=372 | ZAMEK\nTHYELLASÓW
+
+[miss23/PAGE003 miss23/PAGE004 miss23/PAGE005 miss23/PAGE006]
+erase 70 60 545 262 all                    # THYELLAS CASTLE (title)
+text calli 130 300 160 angle=7 spacing=0.88 bold=0.006 fit=480 | ZAMEK\nTHYELLASÓW
+
+[miss23/PAGE002]
+erase 360 95 534 160                       # to Cove
+text calli 65 440 128 fit=210 | do zatoczki
+erase 140 922 384 1010                     # to Barracks
+text calli 65 252 966 angle=-8 fit=210 | do koszar
+erase 120 1118 866 1308 all                # THYELLAS CASTLE / Lower Levels
+text calli 116 495 1178 angle=5 bold=0.006 fit=700 | ZAMEK THYELLASÓW
+text calli 86 485 1262 angle=5 | Podziemia
+erase 1005 664 1226 726                    # to Courtyard
+text calli 62 1118 696 angle=4 fit=215 | na dziedziniec
+erase 1080 938 1246 1062                   # Lower Kitchen
+text calli 73 1162 1000 fit=150 | Dolna\nkuchnia
+erase 1168 408 1344 474                    # to Cove
+text calli 68 1258 440 fit=200 | do zatoczki
+erase 1320 1250 1496 1382                  # to Upper Levels
+text calli 65 1406 1316 angle=-5 fit=165 | na górne\npiętra
+erase 1895 1206 2140 1278 all              # to Seaside Path
+text calli 70 1996 1246 angle=5 fit=200 | na nadmorską\nścieżkę
+
+[miss23/PAGE003]
+erase 205 255 462 335 all                  # Ground floor
+text calli 81 330 290 angle=6 | Parter
+erase 755 352 858 528                      # Barracks
+text calli 65 804 446 angle=64 fit=142 | Koszary
+erase 460 432 626 546                      # to Lower Levels
+text calli 65 545 488 fit=150 | do\npodziemi
+erase 960 594 1219 676 all                 # Courtyard
+text calli 86 1090 634 fit=255 | Dziedziniec
+erase 698 748 838 846 all                  # Machine Room
+text calli 57 766 796 fit=125 | Maszy-\nnownia
+erase 300 776 462 842 all                  # to Gallery
+text calli 65 380 808 fit=160 | do galerii
+erase 960 1260 1126 1382                   # to Lower Kitchen
+text calli 62 1043 1320 angle=-3 fit=165 | do dolnej\nkuchni
+erase 1375 218 1502 300                    # Chapel
+text calli 68 1436 258 angle=15 fit=104 | Kaplica
+erase 1380 564 1664 642                    # Throne Room
+text calli 75 1520 603 fit=275 | Sala tronowa
+erase 1495 816 1670 896 all                # Mess Hall
+text calli 70 1584 856 angle=-5 fit=165 | Kantyna
+erase 1315 1058 1430 1154                  # Upper Kitchen
+text calli 60 1372 1106 fit=108 | Górna\nkuchnia
+erase 1388 1290 1556 1402 all              # to Lower Levels
+text calli 65 1472 1340 angle=-3 fit=160 | do\npodziemi
+
+[miss23/PAGE004]
+erase 205 255 462 335 all                  # Second Floor
+text calli 80 345 290 angle=6 fit=330 | Pierwsze piętro
+erase 452 420 630 540                      # Captain's Quarters
+text calli 68 540 478 fit=165 | Kwatera\nkapitana
+erase 675 760 794 814                      # Gallery
+text calli 57 735 787 fit=108 | Galeria
+erase 352 778 554 856                      # to Library (left)
+text calli 65 452 815 fit=195 | do biblioteki
+erase 946 750 1154 822                     # to Library (right)
+text calli 65 1050 785 angle=3 fit=200 | do biblioteki
+erase 988 1060 1114 1166                   # Dining Room
+text calli 60 1050 1112 fit=115 | Jadalnia
+erase 612 1244 830 1374 all                # Duchess' Quarters (red)
+text calli 78 722 1308 ink=red fit=200 | Komnaty\nKsiężnej
+erase 1575 84 1756 194 all                 # Steward's Quarters
+text calli 65 1664 138 fit=170 | Kwatera\nszafarza
+erase 1420 570 1610 648                    # Garden
+text calli 86 1514 608 fit=170 | Ogród
+erase 1502 878 1636 1002                   # Sitting Room
+text calli 65 1568 940 fit=120 | Salonik
+erase 1322 1058 1436 1166                  # Music Room
+text calli 60 1378 1110 fit=108 | Pokój\nmuzyczny
+
+[miss23/PAGE005]
+erase 205 255 462 335 all                  # Third Floor
+text calli 80 345 290 angle=6 fit=330 | Drugie piętro
+erase 560 378 688 472                      # to Guest Tower
+text calli 57 624 424 fit=125 | do Wieży\nGościnnej
+erase 742 598 894 674                      # Library
+text calli 73 816 636 angle=3 fit=145 | Biblioteka
+erase 946 790 1196 906 all                 # Gilbert Thyellas' Quarters
+text calli 60 1044 846 fit=245 | Komnaty\nGilberta Thyellasa
+erase 1115 404 1278 466                    # to Garden
+text calli 65 1196 436 angle=-3 fit=160 | do ogrodu
+
+[miss23/PAGE006]
+erase 205 255 462 335 all                  # Guest Tower
+text calli 80 345 290 angle=6 fit=330 | Wieża Gościnna
+
+# ---------------- Mission 24: under the island ----------------
+[miss24/PAGE001]
+erase 52 304 396 442                       # SHRYKE, Those Of Water
+text hand 60 222 372 angle=5 fit=330 | SHRYKE, Ci\nz Wody
+erase 620 238 976 368                      # Path of Silver and Gold
+text hand 60 796 302 angle=-2 fit=345 | Ścieżka Srebra\ni Złota
+erase 120 898 371 1028                     # The Falling Waters
+text hand 60 245 962 angle=5 fit=245 | Spadające\nWody
+erase 1520 864 1916 1002                   # PALACE OF -He Who Beholds-
+text hand 60 1718 932 angle=-3 fit=385 | PAŁAC -Tego,\nKtóry Spogląda-

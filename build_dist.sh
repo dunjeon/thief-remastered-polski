@@ -11,6 +11,7 @@ cp patch/movies/thief-ttm/*_pt.srt "$D/movies/thief-ttm/"
 rm -rf "$D/vault" "$D/gfx"
 cp -r patch/vault "$D/vault"                                     # Polish Vault text (t1vault.kpf)
 mkdir -p "$D/gfx" && cp patch/gfx/warn_brazport_*.dds "$D/gfx/"   # Polish warning screen
+rm -rf "$D/fonts" && mkdir -p "$D/fonts" && cp patch/fonts/* "$D/fonts/"   # Polish book fonts
 
 # Polish-lettered mission maps by raven4444 (MIT, github.com/raven4444/thief-tdp-remastered-pl).
 # Pinned to their v1.1 release; the installers copy them to <game>/res, which the game
@@ -28,6 +29,8 @@ T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
 unzip -q "$MAPS_ZIP" mods/thief_pl_mod.kpf -d "$T"
 mkdir -p "$D/res"
 unzip -q "$T/mods/thief_pl_mod.kpf" 'intrface/*' -d "$D/res"
+# Our own Polish Tarnished Mirror maps (missions 21-24, made by map_tool.py in build.sh)
+[ -d patch/res ] && cp -r patch/res/. "$D/res/"
 echo "maps: $(find "$D/res" -type f | wc -l) files"
 
 rm -f dist/Thief-Polski.zip
