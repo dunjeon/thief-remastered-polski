@@ -41,17 +41,17 @@ python3 -I vault_tool.py build "$G/t1vault.kpf" patch/localization/loc_portugues
     subs_work/loc_english_ref.txt translations/vault_pl.tsv patch
 
 # 5. Start-up photosensitivity warning screen (gfx/warn_brazport_*.dds, built from the game's own)
-[ -f patch/gfx/warn_brazport_2160.dds ] || python3 -I warn_tool.py "$G/base.kpf" patch
+[ -f patch/gfx/warn_brazport_2160.dds ] || python3 -I tools/warn_tool.py "$G/base.kpf" patch
 
 # 6. Book fonts: Polish versions of the game's two English book fonts (j.d, Delphin-Two),
 #    built from the game's own copies -> patch/fonts/
-python3 -I font_tool.py "$G/base.kpf" patch/fonts
+python3 -I tools/font_tool.py "$G/base.kpf" patch/fonts
 
 # 7. Tarnished Mirror mission maps (missions 21-24): the game's HD maps with Polish lettering
 #    (translations/maps_pl.txt) -> patch/res/intrface/miss2N/english/*.dds
 rm -rf patch/res
 if [ -f "$G/mods/ttm_hd.kpf" ]; then
-  python3 -I map_tool.py build "$G" patch/fonts translations/maps_pl.txt patch/res
+  python3 -I tools/map_tool.py build "$G" patch/fonts translations/maps_pl.txt patch/res
 else
   echo "mods/ttm_hd.kpf not found: Tarnished Mirror maps skipped"
 fi

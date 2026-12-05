@@ -14,7 +14,7 @@ only from marks the fonts already contain, so the new letters use the same pen:
 The fonts are read from the player's own game (base.kpf) at build time, so this repository
 contains no font files.
 
-    python3 font_tool.py <base.kpf> <outdir>
+    python3 tools/font_tool.py <base.kpf> <outdir>
 writes <outdir>/jd-polski.ttf and <outdir>/Delphin-Two-polski.otf
 """
 import io

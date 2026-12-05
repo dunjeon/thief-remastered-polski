@@ -8,10 +8,10 @@ The Polish mission maps (installed to <game>/res) are taken unchanged from
 https://github.com/raven4444/thief-tdp-remastered-pl, Copyright (c) 2026 raven4444,
 MIT License. build_dist.sh downloads them from that project's v1.1 release.
 
-The installer contains two book fonts made by font_tool.py from the game's own j.d.ttf and
+The installer contains two book fonts made by tools/font_tool.py from the game's own j.d.ttf and
 Delphin-Two.otf, with Polish letters added. They are part of the game, not of this project:
 the MIT License does not cover them. This repository contains only the script, not the fonts.
 
-The Polish maps of missions 21-24 in the installer are made by map_tool.py from the game's own
+The Polish maps of missions 21-24 in the installer are made by tools/map_tool.py from the game's own
 HD maps (mods/ttm_hd.kpf). The maps are part of the game and are not covered by the MIT License;
 the script and the lettering list (translations/maps_pl.txt) are. This repository holds no map images.

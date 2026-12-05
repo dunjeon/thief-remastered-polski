@@ -18,11 +18,11 @@ Nothing from the game is stored in the repository: the maps and fonts are read f
 player's game when building. The output keeps the original file names, sizes and mip
 counts; the installers copy it to <game>/res, which the game reads before the map pack.
 
-    python3 map_tool.py build <game dir> <font_tool output dir> <maps_pl.txt> <outdir>
+    python3 tools/map_tool.py build <game dir> <font_tool output dir> <maps_pl.txt> <outdir>
         -> <outdir>/intrface/missNN/english/*.dds (pages listed in maps_pl.txt + overlays)
-    python3 map_tool.py preview <game dir> <font_tool output dir> <maps_pl.txt> <page> <out.png>
+    python3 tools/map_tool.py preview <game dir> <font_tool output dir> <maps_pl.txt> <page> <out.png>
         -> one page, before and after, for checking
-    python3 map_tool.py grid <game dir> <page> <x0> <y0> <x1> <y1> <out.png>
+    python3 tools/map_tool.py grid <game dir> <page> <x0> <y0> <x1> <y1> <out.png>
         -> a crop with a coordinate grid, for writing boxes in maps_pl.txt
 """
 import io

@@ -28,7 +28,7 @@ with an installer for Windows and Linux / Steam Deck.
 | Polskie litery w czcionkach książek | ✅ gotowe: oryginalne czcionki gry (pismo odręczne i kaligrafia) uzupełnione o polskie litery |
 | Głosy | ❌ pozostają angielskie |
 | Napisy wtopione w obraz filmów (np. nazwy miejsc na mapach w odprawach) | ❌ pozostają angielskie (są częścią nagrania wideo) |
-| Napisy na mapach misji | ✅ polskie mapy od [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (misje 1–7, 10–13, 15–18; mapy misji 8, 9 i 14 nie mają napisów) oraz nasze mapy kampanii „Zmatowiałe Zwierciadło” (misje 21–24, robione skryptem `map_tool.py`) |
+| Napisy na mapach misji | ✅ polskie mapy od [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (misje 1–7, 10–13, 15–18; mapy misji 8, 9 i 14 nie mają napisów) oraz nasze mapy kampanii „Zmatowiałe Zwierciadło” (misje 21–24, robione skryptem `tools/map_tool.py`) |
 
 #### Jak to wygląda w grze
 
@@ -183,7 +183,7 @@ Narzędzia, instalatory i tłumaczenia wykonane w tym projekcie są udostępnion
 Licencja nie obejmuje samej gry ani jej oryginalnych tekstów.
 
 Polskie mapy misji pochodzą z projektu [thief-tdp-remastered-pl](https://github.com/raven4444/thief-tdp-remastered-pl) autorstwa raven4444 (licencja MIT). Dziękujemy!
-Mapy misji 21–24 robimy sami (`map_tool.py`, `translations/maps_pl.txt`) – korzystajcie śmiało, tak jak my skorzystaliśmy z pracy innych.
+Mapy misji 21–24 robimy sami (`tools/map_tool.py`, `translations/maps_pl.txt`) – korzystajcie śmiało, tak jak my skorzystaliśmy z pracy innych.
 
 Projekt fanowski, niezwiązany z Nightdive Studios, Square Enix ani Eidos. Do gry potrzebna jest legalna kopia gry.
 Wszystkie znaki towarowe należą do ich właścicieli.
@@ -205,7 +205,7 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 | Polish letters in book fonts | ✅ done: the game's own book fonts (handwriting and calligraphy) with Polish letters added |
 | Voices | ❌ stay English |
 | Text drawn into the videos (e.g. place names on briefing maps) | ❌ stays English (part of the video itself) |
-| Lettering on mission maps | ✅ Polish maps by [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (missions 1–7, 10–13, 15–18; the maps of missions 8, 9 and 14 have no lettering), plus our own maps for *The Tarnished Mirror* (missions 21–24, made by `map_tool.py`) |
+| Lettering on mission maps | ✅ Polish maps by [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (missions 1–7, 10–13, 15–18; the maps of missions 8, 9 and 14 have no lettering), plus our own maps for *The Tarnished Mirror* (missions 21–24, made by `tools/map_tool.py`) |
 
 #### What it looks like in game
 
@@ -349,7 +349,7 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `translations/fixes_pl.txt` | Small corrections to the base text |
 | `translations/subs_pl.txt` | All voice subtitles (generated from `subs_work/done/` by `subs_tool.py merge`) |
 | `translations/books_pl.txt` | Missions 21–24 books and objectives, other added books |
-| `translations/maps_pl.txt` | Polish lettering for the Tarnished Mirror maps: per page, boxes to erase and text to draw (`map_tool.py`) |
+| `translations/maps_pl.txt` | Polish lettering for the Tarnished Mirror maps: per page, boxes to erase and text to draw (`tools/map_tool.py`) |
 | `translations/review_fixes_pl.txt` | Corrections imported from the review sheet (created on first `apply`) |
 | `subs_work/done/*.tsv` | Subtitle translations per speaker (`KEY<TAB>Polish`) |
 | `srt_work/done/*.tsv` | Cutscene subtitles per video (`cue<TAB>Polish`, ` \| ` = line break) |
@@ -359,9 +359,9 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `apply_overrides.py` | Layers override files onto the base file, checks `{}` / `%d` placeholders |
 | `subs_tool.py`, `srt_tool.py` | Export/merge work files for subtitles and cutscenes |
 | `translations/vault_pl.tsv`, `vault_tool.py` | The Vault (in-game museum) texts and the tool that builds its Polish JSON |
-| `warn_tool.py`, `bc7.py` | Polish start-up warning screen (BC7 texture) |
+| `tools/warn_tool.py`, `tools/bc7.py` | Polish start-up warning screen (BC7 texture) |
 | `check_subs.py`, `review_sheet.py` | Quality checks, review sheet |
-| `font_tool.py`, `map_tool.py` | Polish book fonts; Polish Tarnished Mirror maps (both built from your own game files) |
+| `tools/font_tool.py`, `tools/map_tool.py` | Polish book fonts; Polish Tarnished Mirror maps (both built from your own game files) |
 
 ### Building
 
@@ -386,9 +386,9 @@ Output in `patch/`: `localization/loc_portuguese.txt`, `movies/*_pt.srt`, `vault
   chinese_hans, chinese_hant), so Polish uses the `pt` slot, renamed **Polski** (`weight = "600"`).
 - Text must live inside `base.kpf`: `mods/` and loose files are mounted after localization is loaded.
 - Book fonts: `books/<style>/pt/TEXTFONT.FON` (VFONT text) point at `fonts/jd-polski.ttf` and
-  `fonts/Delphin-Two-polski.otf`, the game's English book fonts with Polish letters added by `font_tool.py`
+  `fonts/Delphin-Two-polski.otf`, the game's English book fonts with Polish letters added by `tools/font_tool.py`
   from marks each font already has. The build reads the fonts from your game; the repository holds no font files.
-- Tarnished Mirror maps (missions 21–24): `map_tool.py` takes the game's HD maps (`mods/ttm_hd.kpf`), removes the
+- Tarnished Mirror maps (missions 21–24): `tools/map_tool.py` takes the game's HD maps (`mods/ttm_hd.kpf`), removes the
   English lettering, writes the Polish from `translations/maps_pl.txt` in matching game fonts (Caveat, and the two
   Polish book fonts) and saves DXT1 files with the original names, which the installer puts in `<game>/res`.
   Every label is one line of the spec (box to erase, font, size, position, angle, text), so others can fix or reuse it.
@@ -434,7 +434,7 @@ The tools, installers and translations made in this project are released under t
 The license does not cover the game or its original text.
 
 The Polish mission maps come from raven4444's [thief-tdp-remastered-pl](https://github.com/raven4444/thief-tdp-remastered-pl) (MIT License). Thank you!
-The maps of missions 21–24 are our own (`map_tool.py`, `translations/maps_pl.txt`); feel free to build on them, as we built on others' work.
+The maps of missions 21–24 are our own (`tools/map_tool.py`, `translations/maps_pl.txt`); feel free to build on them, as we built on others' work.
 
 Fan project, not affiliated with Nightdive Studios, Square Enix or Eidos. You need a legitimate copy of the game.
 All trademarks belong to their owners.

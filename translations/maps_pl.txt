@@ -16,7 +16,7 @@
 #
 # Names follow the rest of the translation (Dzienny Port, Urząd Celny, Mistrz Gildii,
 # Zamek Thyellasów, Pod Utopionym Rybakiem, Wieża Gościnna, -Ten, Który Spogląda-).
-# To find coordinates:  python3 map_tool.py grid <ttm_hd.kpf> missNN/PAGEnnn x0 y0 x1 y1 out.png
+# To find coordinates:  python3 tools/map_tool.py grid <game dir> missNN/PAGEnnn x0 y0 x1 y1 out.png
 
 # ---------------- Notes page (the same in all four missions) ----------------
 [miss21/PAGE000 miss22/page000 miss23/page000 miss24/page000]

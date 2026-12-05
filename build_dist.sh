@@ -29,7 +29,7 @@ T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
 unzip -q "$MAPS_ZIP" mods/thief_pl_mod.kpf -d "$T"
 mkdir -p "$D/res"
 unzip -q "$T/mods/thief_pl_mod.kpf" 'intrface/*' -d "$D/res"
-# Our own Polish Tarnished Mirror maps (missions 21-24, made by map_tool.py in build.sh)
+# Our own Polish Tarnished Mirror maps (missions 21-24, made by tools/map_tool.py in build.sh)
 [ -d patch/res ] && cp -r patch/res/. "$D/res/"
 echo "maps: $(find "$D/res" -type f | wc -l) files"
 

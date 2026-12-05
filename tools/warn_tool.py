@@ -4,7 +4,7 @@ The game picks gfx/warn_<language>_{720,2160}.dds from base.kpf; with the Polish
 Portuguese slot the game would show the Portuguese warning, so the patch replaces
 gfx/warn_brazport_*.dds with a Polish one.
 
-  python3 -I warn_tool.py <base.kpf> <outdir>
+  python3 -I tools/warn_tool.py <base.kpf> <outdir>
 
 Builds the Polish image from the user's own game files: the background is the per-pixel minimum
 of all nine language versions (the text is bright and sits in different places in each, so the

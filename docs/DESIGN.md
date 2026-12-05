@@ -29,7 +29,7 @@ The KEX engine supports a fixed list of nine languages, so a new language can on
 | Mount order | `base`, `thief`, `thiefee`, `t1vault` kpf mount at ~0.02 s and localization is read then; `mods/` mount ~6 s later, too late to change text. Loose files in the game folder are also ignored for text. |
 | Mission maps | `intrface/missNN/english/PAGEnnn.dds` (pages) and `PnnnRxxx.dds` (region overlays: full copies of a page with one area highlighted). The HD packs in `mods/` hold 2208×1440 DXT1 maps. Loose files in `<game>/res` are read first (the engine's `uber_mod_path`), so Polish maps placed there replace the HD ones without the Mods menu. |
 | Selected language | `seta g_language "pt"` in `kexengine.cfg` (`Saved Games\Nightdive Studios\Thief Remastered`). Voice language is a separate setting. |
-| Book fonts | `books/<style>/<lang>/TEXTFONT.FON` are small VFONT text files naming a font in `base.kpf` `fonts/` and its size. English uses `j.d.ttf` (handwriting: `ledger`, `parch`, `parch2`, `pbook2`) and `Delphin-Two.otf` (calligraphy: `ledger2`, `parch3`, `PBOOK`); neither has Polish letters, so official German uses FuzzyBubbles and Spanish Quintessential instead. Without a `pt` font folder, books fall back to a font without Polish letters. This project adds the Polish letters to the two English fonts (`font_tool.py`). |
+| Book fonts | `books/<style>/<lang>/TEXTFONT.FON` are small VFONT text files naming a font in `base.kpf` `fonts/` and its size. English uses `j.d.ttf` (handwriting: `ledger`, `parch`, `parch2`, `pbook2`) and `Delphin-Two.otf` (calligraphy: `ledger2`, `parch3`, `PBOOK`); neither has Polish letters, so official German uses FuzzyBubbles and Spanish Quintessential instead. Without a `pt` font folder, books fall back to a font without Polish letters. This project adds the Polish letters to the two English fonts (`tools/font_tool.py`). |
 | Cutscene subtitles | Loose `movies/<name>_<lang>.srt` files (UTF-8 with BOM, CRLF), read at playback, so they can be replaced directly. English files have no suffix; the intro and mission-complete clips exist only in other languages. |
 | Menu names | The options menu is **Ustawienia**; subtitles have separate switches for cutscenes and dialogue. |
 
@@ -59,7 +59,7 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
 | Remaster menus, options, achievements, hints | 790 entries, ~2,400 words | `translations/menus_pl.txt` |
 | Cutscenes and briefings | 27 files, 499 cues | `srt_work/done/*.tsv` |
 | The Vault (in-game museum) | 1,197 strings | `translations/vault_pl.tsv` |
-| Start-up photosensitivity warning | 1 screen | `warn_tool.py` |
+| Start-up photosensitivity warning | 1 screen | `tools/warn_tool.py` |
 | *Tarnished Mirror* map lettering | 17 pages, 86 labels | `translations/maps_pl.txt` |
 
 **Conventions**
@@ -111,16 +111,16 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
    (`vault_tool.py export … <out.tsv> translations/vault_pl.tsv` lists key, English and Polish side by side). If the
    game is already patched, the English JSON is read from the installer's backup. Numbers are `#` placeholders, so one entry covers "Chapter 1…12"; quoted
    unused-voice lines are taken from the Polish voice subtitles by sound file name.
-6. `warn_tool.py` builds `patch/gfx/warn_brazport_{720,2160}.dds`: the background is the per-pixel minimum of the nine
+6. `tools/warn_tool.py` builds `patch/gfx/warn_brazport_{720,2160}.dds`: the background is the per-pixel minimum of the nine
    official warning screens (which removes their text), the Polish text is set in the game's MarcellusSC font, and
-   `bc7.py` encodes it as BC7 with the original header and mip chain.
-7. `font_tool.py` makes `patch/fonts/jd-polski.ttf` and `patch/fonts/Delphin-Two-polski.otf`: the game's two English book
+   `tools/bc7.py` encodes it as BC7 with the original header and mip chain.
+7. `tools/font_tool.py` makes `patch/fonts/jd-polski.ttf` and `patch/fonts/Delphin-Two-polski.otf`: the game's two English book
    fonts with the 18 missing Polish letters added. Each letter is built from marks the font already has, so it matches
    the pen: the acute of ó/Ó (ć ń ś ź), the dot of i (ż), the cedilla of ç turned 180° (Delphin) or the comma mirrored
    (j.d) as the ogonek (ą ę), and the hyphen shortened and tilted as the stroke (ł). The fonts are read from the
    player's `base.kpf`, so the repository holds no font files; the installer zip does. The 7 `pt` `TEXTFONT.FON` files
    use them at the English sizes (17 and 23); Polish text in them is no wider than with the earlier substitutes.
-8. `map_tool.py build` makes `patch/res/intrface/miss2N/english/*.dds`: Polish lettering for the *Tarnished Mirror*
+8. `tools/map_tool.py build` makes `patch/res/intrface/miss2N/english/*.dds`: Polish lettering for the *Tarnished Mirror*
    maps (missions 21–24, 17 pages and their 86 region overlays, read from the game's `mods/ttm_hd.kpf`). Per page,
    `translations/maps_pl.txt` lists boxes to erase and Polish text to draw. Erasing finds ink (darker or redder than the
    local paper) inside the box, keeps shapes that cross the box edge (walls, arrows) unless the entry says `all`, and
@@ -129,7 +129,7 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
    titles), jd-polski (mission 24 and the mission 22 overview). Every overlay of a page gets the same changes, so the
    highlights stay. Output is DXT1 with the original header, names and 12 mips; the installers copy it to `<game>/res`
    like the other maps. Place names follow the translation (Dzienny Port, Urząd Celny, Mistrz Gildii, Zamek
-   Thyellasów, Pod Utopionym Rybakiem, Wieża Gościnna, Ten, Który Spogląda). `map_tool.py preview` and `grid` help
+   Thyellasów, Pod Utopionym Rybakiem, Wieża Gościnna, Ten, Który Spogląda). `tools/map_tool.py preview` and `grid` help
    check a page and read coordinates. A full build takes about 6 minutes.
 9. `build_dist.sh` copies everything into the installer's `dane/` folder, adds raven4444's Polish maps for the original
    campaign (their v1.1 release, downloaded once into `cache/` and checked against a pinned SHA-256) and packs
@@ -142,9 +142,9 @@ The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 | `subs_tool.py` | Export subtitles per speaker to work files, merge translations back to every matching key |
 | `srt_tool.py` | Export cutscene cues to work files, build `.srt` files |
 | `vault_tool.py` | Export untranslated Vault strings, build the Polish Vault JSON |
-| `warn_tool.py`, `bc7.py` | Build the Polish warning screen as BC7 DDS |
-| `font_tool.py` | Add Polish letters to the game's two English book fonts |
-| `map_tool.py` | Reletter the Tarnished Mirror maps from `translations/maps_pl.txt` (`build`, `preview`, `grid`) |
+| `tools/warn_tool.py`, `tools/bc7.py` | Build the Polish warning screen as BC7 DDS |
+| `tools/font_tool.py` | Add Polish letters to the game's two English book fonts |
+| `tools/map_tool.py` | Reletter the Tarnished Mirror maps from `translations/maps_pl.txt` (`build`, `preview`, `grid`) |
 | `check_subs.py` | Automated subtitle checks |
 | `review_sheet.py` | Make the reviewer sheet, import reviewers' corrections |
 
@@ -188,7 +188,7 @@ any newly added files to that list, so restoring removes them too. Running it ag
 **Testing (2026-12-05, book fonts):** the book-font upgrade was tested with both scripts on a copy of an installed game: upgrade from the
 previous version, repeat install (no change), restore (all 613 `base.kpf` entries identical to the original, the two
 fonts removed). PowerShell 7 needed extra assembly references for the Vault code (`System.Collections`, `System.Runtime`,
-`System.IO.Compression.ZipFile`); they are added only under PowerShell 7, so Windows PowerShell 5.1 runs the code unchanged. A later review found the j.d font's `hdmx` table (per-size widths) still sized for the old glyph count, which gave ł a zero width at small sizes in renderers that use it; `font_tool.py` now drops `hdmx`/`LTSH`/`VDMX` and updates the OS/2 Unicode ranges.
+`System.IO.Compression.ZipFile`); they are added only under PowerShell 7, so Windows PowerShell 5.1 runs the code unchanged. A later review found the j.d font's `hdmx` table (per-size widths) still sized for the old glyph count, which gave ł a zero width at small sizes in renderers that use it; `tools/font_tool.py` now drops `hdmx`/`LTSH`/`VDMX` and updates the OS/2 Unicode ranges.
 
 ## Quality checks and review
 
