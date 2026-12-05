@@ -3,15 +3,15 @@
 The Vault text lives in vault/*.json inside t1vault.kpf, one copy for all languages (the game
 has no per-language Vault text), so the Polish version replaces the English JSON files.
 
-  python3 -I vault_tool.py export <t1vault.kpf> <loc_pl.txt> <loc_en.txt> <todo.tsv>
+  python3 -I tools/vault_tool.py export <t1vault.kpf> <loc_pl.txt> <loc_en.txt> <todo.tsv>
       Writes every title/description that still needs a translation as  EN<TAB>  lines.
-  python3 -I vault_tool.py build  <t1vault.kpf> <loc_pl.txt> <loc_en.txt> <vault_pl.tsv> <outdir>
+  python3 -I tools/vault_tool.py build  <t1vault.kpf> <loc_pl.txt> <loc_en.txt> <vault_pl.tsv> <outdir>
       Writes <outdir>/vault/*.json with the Polish text. Fails if anything is untranslated.
 
 Translation table (translations/vault_pl.tsv):  KEY<TAB>PL, one per line, '# ' comment lines.
 KEY is the first 12 hex digits of the SHA-1 of the English text (after the rules below), so the
 repository holds no English game text; `export` writes the English next to each key for translators.
-  python3 -I vault_tool.py export ... <todo.tsv> [vault_pl.tsv]
+  python3 -I tools/vault_tool.py export ... <todo.tsv> [vault_pl.tsv]
       With the table given, lists everything (translated or not) as  KEY<TAB>EN<TAB>PL.
   - Digit runs are placeholders: "Prima Guide - Chapter #" covers every chapter; the Polish
     side must contain the same number of '#' (or '{-}', which drops that number).

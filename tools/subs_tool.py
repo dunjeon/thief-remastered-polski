@@ -1,9 +1,9 @@
 """Subtitle translation workflow for Thief Remastered Polish.
 
-  python3 -I subs_tool.py export <loc_english.txt> <speakers.json> <workdir>
+  python3 -I tools/subs_tool.py export <loc_english.txt> <speakers.json> <workdir>
       Writes <workdir>/todo/<group>.tsv  (KEY<TAB>English, one row per unique English text per group)
       and <workdir>/todo/_captions.tsv (unique "(...)" sound captions, shared by all groups).
-  python3 -I subs_tool.py merge <loc_english.txt> <speakers.json> <workdir> <out_overrides.txt>
+  python3 -I tools/subs_tool.py merge <loc_english.txt> <speakers.json> <workdir> <out_overrides.txt>
       Reads <workdir>/done/*.tsv (KEY<TAB>Polish, loc-escaped) and expands each translation to every
       subtitle key in the same group with the same English text. Captions expand globally.
 

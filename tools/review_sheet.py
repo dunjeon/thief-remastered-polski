@@ -1,9 +1,9 @@
 """Review sheet for the Polish translation (all areas) + applying reviewers' corrections.
 
-  python3 -I review_sheet.py make
+  python3 -I tools/review_sheet.py make
       -> review/arkusz_recenzji.csv : a sample of lines from every area (menus, base text, voice
          subtitles, new books/objectives, cutscenes) for reviewers to rate and correct.
-  python3 -I review_sheet.py apply review/arkusz_recenzji.csv
+  python3 -I tools/review_sheet.py apply review/arkusz_recenzji.csv
       Reads the "Lepsza wersja / Better version" column and writes the corrections:
         - game text  -> translations/review_fixes_pl.txt (applied last by build.sh, so it wins;
                         a fix is applied to every key with the same English AND the same old Polish)
@@ -15,8 +15,9 @@ CSV: ';' separated, UTF-8 with BOM (opens directly in Excel / LibreOffice).
 import csv, json, os, random, re, sys
 from collections import defaultdict, OrderedDict
 
-D = os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0, D)
+HERE = os.path.dirname(os.path.abspath(__file__))
+D = os.path.dirname(HERE)   # repository root
+sys.path.insert(0, HERE)
 from subs_tool import groups, is_caption
 
 EN_LOC = os.path.join(D, 'subs_work', 'loc_english_ref.txt')

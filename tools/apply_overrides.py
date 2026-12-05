@@ -1,6 +1,6 @@
 """Apply hand-made Polish translations onto a built loc file.
 
-Usage: python3 -I apply_overrides.py <loc_in> <overrides.txt> [more_overrides.txt ...] <loc_out>
+Usage: python3 -I tools/apply_overrides.py <loc_in> <overrides.txt> [more_overrides.txt ...] <loc_out>
 Override lines look like:  [section] $key <variant> = "value"   (value already loc-escaped)
 Checks that {} / {{ }} / %d placeholders match the English original.
 """

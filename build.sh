@@ -27,17 +27,17 @@ mkdir -p patch/localization
 sed -e 's/^id = "pl"/id = "pt"/' -e 's/^weight = "1000"/weight = "600"/' translations/base_pl.txt > "$T/base_pt.txt"
 OVR=(translations/menus_pl.txt translations/fixes_pl.txt translations/subs_pl.txt translations/books_pl.txt)
 [ -f translations/review_fixes_pl.txt ] && OVR+=(translations/review_fixes_pl.txt)
-python3 -I apply_overrides.py "$T/base_pt.txt" "${OVR[@]}" patch/localization/loc_portuguese.txt
+python3 -I tools/apply_overrides.py "$T/base_pt.txt" "${OVR[@]}" patch/localization/loc_portuguese.txt
 
 # 3. Cutscene subtitles (work files with the English cues are regenerated if missing)
-[ -d srt_work/todo ] || python3 -I srt_tool.py export "$G/movies" srt_work >/dev/null
+[ -d srt_work/todo ] || python3 -I tools/srt_tool.py export "$G/movies" srt_work >/dev/null
 #    -> patch/movies/*_pt.srt (timings from the game's English/French files)
-python3 -I srt_tool.py build "$G/movies" srt_work patch/movies | grep -v ' cues -> ' || true
+python3 -I tools/srt_tool.py build "$G/movies" srt_work patch/movies | grep -v ' cues -> ' || true
 
 # 4. The Vault (in-game museum): Polish vault/*.json from the game's English ones
 #    (unused-voice lines reuse the Polish subtitles from step 2)
 rm -rf patch/vault
-python3 -I vault_tool.py build "$G/t1vault.kpf" patch/localization/loc_portuguese.txt \
+python3 -I tools/vault_tool.py build "$G/t1vault.kpf" patch/localization/loc_portuguese.txt \
     subs_work/loc_english_ref.txt translations/vault_pl.tsv patch
 
 # 5. Start-up photosensitivity warning screen (gfx/warn_brazport_*.dds, built from the game's own)

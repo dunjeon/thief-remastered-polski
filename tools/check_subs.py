@@ -1,6 +1,6 @@
 """Quality checks for the Polish voice subtitles.
 
-  python3 -I check_subs.py            -> prints report, writes review/subtitle_checks.txt
+  python3 -I tools/check_subs.py            -> prints report, writes review/subtitle_checks.txt
 (The reviewer sheet for all areas is made by review_sheet.py.)
 """
 import os, re, sys
@@ -9,13 +9,13 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import json
 from subs_tool import load_subs, groups, is_caption
 
-D = os.path.dirname(os.path.abspath(__file__))
+D = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # repository root
 W = os.path.join(D, 'subs_work')
 en = load_subs(os.path.join(W, 'loc_english_ref.txt'))
 spk = json.load(open(os.path.join(W, 'speakers.json')))
 grp = groups(en, spk)
 pl = {}
-for line in open(os.path.join(W, 'subs_pl.txt'), encoding='utf-8'):
+for line in open(os.path.join(D, 'translations', 'subs_pl.txt'), encoding='utf-8'):
     m = re.match(r'\[subtitles\] \$(\S+) = "(.*)"$', line.rstrip('\n'))
     if m:
         pl[m.group(1)] = m.group(2)

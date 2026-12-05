@@ -332,8 +332,8 @@ translated in this project (menus, missions 21–24 books and objectives, voice 
 original. Reviewers fill in **Ocena 1-5 / Rating**, **Lepsza wersja / Better version** and **Uwagi / Notes**.
 
 ```bash
-python3 -I review_sheet.py make                             # regenerate the sheet (new random sample)
-python3 -I review_sheet.py apply review/arkusz_recenzji.csv # import the "Better version" column
+python3 -I tools/review_sheet.py make                             # regenerate the sheet (new random sample)
+python3 -I tools/review_sheet.py apply review/arkusz_recenzji.csv # import the "Better version" column
 ./build.sh                                                  # rebuild text, subtitles and the installer zip
 ```
 
@@ -347,7 +347,7 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `translations/base_pl.txt` | Base Polish language file (original-campaign books, objectives, items, interface). **Not included in this repository**; required for building. |
 | `translations/menus_pl.txt` | Remaster menus, options, achievements, hints, speaker names |
 | `translations/fixes_pl.txt` | Small corrections to the base text |
-| `translations/subs_pl.txt` | All voice subtitles (generated from `subs_work/done/` by `subs_tool.py merge`) |
+| `translations/subs_pl.txt` | All voice subtitles (generated from `subs_work/done/` by `tools/subs_tool.py merge`) |
 | `translations/books_pl.txt` | Missions 21–24 books and objectives, other added books |
 | `translations/maps_pl.txt` | Polish lettering for the Tarnished Mirror maps: per page, boxes to erase and text to draw (`tools/map_tool.py`) |
 | `translations/review_fixes_pl.txt` | Corrections imported from the review sheet (created on first `apply`) |
@@ -356,11 +356,11 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `books_work/done/*.tsv` | Book and objective translations for missions 21–24 |
 | `dist/Thief-Polski/` | The installer: `.bat`/`.sh` launchers, `patcher/patch.ps1` (Windows), `patcher/patch.py` (Linux), `dane/books/` font definitions |
 | `build.sh`, `build_dist.sh` | Build everything / pack the zip |
-| `apply_overrides.py` | Layers override files onto the base file, checks `{}` / `%d` placeholders |
-| `subs_tool.py`, `srt_tool.py` | Export/merge work files for subtitles and cutscenes |
-| `translations/vault_pl.tsv`, `vault_tool.py` | The Vault (in-game museum) texts and the tool that builds its Polish JSON |
+| `tools/apply_overrides.py` | Layers override files onto the base file, checks `{}` / `%d` placeholders |
+| `tools/subs_tool.py`, `tools/srt_tool.py` | Export/merge work files for subtitles and cutscenes |
+| `translations/vault_pl.tsv`, `tools/vault_tool.py` | The Vault (in-game museum) texts and the tool that builds its Polish JSON |
 | `tools/warn_tool.py`, `tools/bc7.py` | Polish start-up warning screen (BC7 texture) |
-| `check_subs.py`, `review_sheet.py` | Quality checks, review sheet |
+| `tools/check_subs.py`, `tools/review_sheet.py` | Quality checks, review sheet |
 | `tools/font_tool.py`, `tools/map_tool.py` | Polish book fonts; Polish Tarnished Mirror maps (both built from your own game files) |
 
 ### Building
@@ -404,7 +404,7 @@ Output in `patch/`: `localization/loc_portuguese.txt`, `movies/*_pt.srt`, `vault
 - Constantine addresses Garrett formally (*panie Garrett*).
 - Vocative of Garrett: *Garretcie*.
 - Polish quotation marks „…”; inside loc files only `"` and newlines are escaped (`\"`, `\n`).
-- `check_subs.py` checks gender forms, leftover English, punctuation and glossary terms.
+- `tools/check_subs.py` checks gender forms, leftover English, punctuation and glossary terms.
 
 | English | Polish |
 | --- | --- |

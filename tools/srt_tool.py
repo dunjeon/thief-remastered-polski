@@ -1,12 +1,12 @@
 """Cutscene subtitle (.srt) translation for the Polish (Portuguese-slot) mod.
 
-  python3 -I srt_tool.py export <movies_dir> <workdir>
+  python3 -I tools/srt_tool.py export <movies_dir> <workdir>
       For every English cutscene .srt (or the French one when no English exists),
       writes <workdir>/todo/<name>.tsv:  N<TAB>text   (multi-line cues joined with ' | ')
       plus  frN<TAB>text  lines for on-screen text (briefing epigraphs): cues that exist
       only in the other languages' files. The English files leave them out because the
       English text is drawn into the video itself.
-  python3 -I srt_tool.py build <movies_dir> <workdir> <outdir>
+  python3 -I tools/srt_tool.py build <movies_dir> <workdir> <outdir>
       Reads <workdir>/done/<name>.tsv and writes <outdir>/<relpath>_pt.srt using the
       source file's cue timings with the Polish text (UTF-8 with BOM, CRLF). On-screen
       text cues (frN) use the French file's timings. A line keyed  @HH:MM:SS,mmm --> HH:MM:SS,mmm

@@ -101,14 +101,14 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
 
 1. Extract the English reference text from the game's `base.kpf` (first run only).
 2. Start from `translations/base_pl.txt`, set id `pt` and weight `600`.
-3. `apply_overrides.py` layers `menus_pl.txt`, `fixes_pl.txt`, `subs_pl.txt`, `books_pl.txt` and, if present, `review_fixes_pl.txt`, in that order. It checks that `{}` and `%d` placeholders match the English. Output: `patch/localization/loc_portuguese.txt` (5,218 overrides).
-4. `srt_tool.py build` turns `srt_work/done/*.tsv` into `patch/movies/*_pt.srt`, using the source cue timings. It fails if any cue is missing.
+3. `tools/apply_overrides.py` layers `menus_pl.txt`, `fixes_pl.txt`, `subs_pl.txt`, `books_pl.txt` and, if present, `review_fixes_pl.txt`, in that order. It checks that `{}` and `%d` placeholders match the English. Output: `patch/localization/loc_portuguese.txt` (5,218 overrides).
+4. `tools/srt_tool.py build` turns `srt_work/done/*.tsv` into `patch/movies/*_pt.srt`, using the source cue timings. It fails if any cue is missing.
    Briefing videos open with a Keeper quote drawn into the picture; the English `.srt` has no cue for it, but the other
    official languages do. These cues are found as French cues that overlap no English cue (`frN` keys in the TSVs), and
    `@start --> end` keys add cues that exist in no language (the *Tarnished Mirror* title card).
-5. `vault_tool.py build` writes `patch/vault/*.json`: the game's English Vault JSON with titles and descriptions
+5. `tools/vault_tool.py build` writes `patch/vault/*.json`: the game's English Vault JSON with titles and descriptions
    from `translations/vault_pl.tsv`, keyed by a SHA-1 of the English text so the repository holds no English game text
-   (`vault_tool.py export … <out.tsv> translations/vault_pl.tsv` lists key, English and Polish side by side). If the
+   (`tools/vault_tool.py export … <out.tsv> translations/vault_pl.tsv` lists key, English and Polish side by side). If the
    game is already patched, the English JSON is read from the installer's backup. Numbers are `#` placeholders, so one entry covers "Chapter 1…12"; quoted
    unused-voice lines are taken from the Polish voice subtitles by sound file name.
 6. `tools/warn_tool.py` builds `patch/gfx/warn_brazport_{720,2160}.dds`: the background is the per-pixel minimum of the nine
@@ -139,14 +139,14 @@ The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 
 | Tool | Job |
 | --- | --- |
-| `subs_tool.py` | Export subtitles per speaker to work files, merge translations back to every matching key |
-| `srt_tool.py` | Export cutscene cues to work files, build `.srt` files |
-| `vault_tool.py` | Export untranslated Vault strings, build the Polish Vault JSON |
+| `tools/subs_tool.py` | Export subtitles per speaker to work files, merge translations back to every matching key |
+| `tools/srt_tool.py` | Export cutscene cues to work files, build `.srt` files |
+| `tools/vault_tool.py` | Export untranslated Vault strings, build the Polish Vault JSON |
 | `tools/warn_tool.py`, `tools/bc7.py` | Build the Polish warning screen as BC7 DDS |
 | `tools/font_tool.py` | Add Polish letters to the game's two English book fonts |
 | `tools/map_tool.py` | Reletter the Tarnished Mirror maps from `translations/maps_pl.txt` (`build`, `preview`, `grid`) |
-| `check_subs.py` | Automated subtitle checks |
-| `review_sheet.py` | Make the reviewer sheet, import reviewers' corrections |
+| `tools/check_subs.py` | Automated subtitle checks |
+| `tools/review_sheet.py` | Make the reviewer sheet, import reviewers' corrections |
 
 ## Installer
 
@@ -194,7 +194,7 @@ fonts removed). PowerShell 7 needed extra assembly references for the Vault code
 
 Automated checks pass; the remaining subtitle flags were reviewed and are false positives or deliberate.
 
-- `check_subs.py` checks every subtitle for missing lines, leftover English, length, punctuation and quote balance, line-break count, stray Cyrillic, speaker-gender verb forms and glossary consistency.
+- `tools/check_subs.py` checks every subtitle for missing lines, leftover English, length, punctuation and quote balance, line-break count, stray Cyrillic, speaker-gender verb forms and glossary consistency.
 - The build rejects mismatched placeholders and missing cutscene cues.
 
 **Human review** runs through `review/arkusz_recenzji.csv`, a 189-line sample from the areas translated in this project, with the English original beside each line.
@@ -206,7 +206,7 @@ Automated checks pass; the remaining subtitle flags were reviewed and are false 
 | Menus and options | 25 |
 | Missions 21–24 and other books | 20 |
 
-Reviewers fill in a 1–5 rating, a better version and notes. `review_sheet.py apply` imports the better versions: text fixes go to `translations/review_fixes_pl.txt`, which is applied last, and cutscene fixes go into `srt_work/done/`. A fix also reaches repeated lines with the same English and the same old Polish.
+Reviewers fill in a 1–5 rating, a better version and notes. `tools/review_sheet.py apply` imports the better versions: text fixes go to `translations/review_fixes_pl.txt`, which is applied last, and cutscene fixes go into `srt_work/done/`. A fix also reaches repeated lines with the same English and the same old Polish.
 
 ## Limits, risks and open items
 
