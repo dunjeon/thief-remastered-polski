@@ -6,6 +6,7 @@ Co zawiera
 ----------
 - menu i opcje, napisy do dialogów, książki, listy, zadania misji, nazwy przedmiotów,
 - napisy w filmach i odprawach (także kampania „Zmatowiałe Zwierciadło”),
+- Skarbiec (muzeum w menu) i ekran ostrzeżenia przy starcie gry,
 - czcionki do książek z polskimi literami.
 Głosy pozostają angielskie.
 
@@ -44,7 +45,7 @@ Można też w Steam: Właściwości gry > Zainstalowane pliki > Sprawdź spójno
 Uwagi
 -----
 - Instalator zmienia plik base.kpf w folderze gry (potrzeba ok. 650 MB wolnego miejsca)
-  i pliki napisów *_pt.srt w folderze movies. Oryginały zapisuje w folderze
+  i t1vault.kpf (Skarbiec) oraz pliki napisów *_pt.srt w folderze movies. Oryginały zapisuje w folderze
   „polski_kopia_zapasowa” w folderze gry.
 - Napisy portugalskie przestaną być dostępne, dopóki łatka jest zainstalowana.
 - Polskie mapy misji (autor: raven4444, licencja MIT) trafiają do folderu „res” w folderze gry.
@@ -56,7 +57,8 @@ Uwagi
 ENGLISH
 =======
 Polish text translation for Thief: The Dark Project Remastered (menus, subtitles,
-books, objectives, cutscene subtitles, book fonts with Polish letters). Voices stay English.
+books, objectives, cutscene subtitles, the Vault, the start-up warning screen, book fonts with
+Polish letters). Voices stay English.
 The game has a fixed language list, so Polish replaces the Portuguese slot ("Polski" in the menu).
 
 Windows:  close the game, unzip, double-click ZAINSTALUJ.bat.
@@ -66,8 +68,8 @@ Language is selected automatically; otherwise Options > Language > Polski.
 
 After a Steam update or "Verify integrity" the translation is removed - just run the installer again.
 Uninstall: PRZYWROC.bat / ./przywroc_linux.sh, or Steam "Verify integrity of game files".
-The installer edits base.kpf (needs ~650 MB free disk space) and movies/*_pt.srt, keeping the
-originals in the "polski_kopia_zapasowa" folder inside the game folder.
+The installer edits base.kpf (needs ~650 MB free disk space), the end of t1vault.kpf (the Vault)
+and movies/*_pt.srt, keeping the originals in the "polski_kopia_zapasowa" folder inside the game folder.
 Polish mission maps (by raven4444, MIT License) go into the game's "res" folder; Steam's
 "Verify integrity" does not remove them, the uninstaller does.
 Fan project, not affiliated with Nightdive Studios. Tools and translations: MIT License.

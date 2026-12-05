@@ -15,6 +15,9 @@ $GameName = 'Thief The Dark Project Remastered'
 $Loc      = 'localization/loc_portuguese.txt'
 $Backup   = 'polski_kopia_zapasowa'
 $MapList  = 'mapy_dodane.txt'          # map files we added under <game>\res
+$Warn     = @('gfx/warn_brazport_720.dds', 'gfx/warn_brazport_2160.dds')   # start-up warning screen
+$VaultTail = 'skarbiec_koniec.bin'      # original end of t1vault.kpf (from the first Vault JSON entry)
+$VaultMeta = 'skarbiec_koniec.txt'      # "<offset> <original size>" of that backup
 $Utf8     = New-Object System.Text.UTF8Encoding($false)
 
 function Say([string]$pl, [string]$en) { Write-Host $pl; Write-Host "  ($en)" -ForegroundColor DarkGray }
@@ -93,11 +96,7 @@ function Read-Entry($zip, [string]$name) {
     return ,$ms.ToArray()
 }
 
-function Same-Bytes($a, $b) {
-    if ($null -eq $a -or $null -eq $b -or $a.Length -ne $b.Length) { return $false }
-    for ($i = 0; $i -lt $a.Length; $i++) { if ($a[$i] -ne $b[$i]) { return $false } }
-    return $true
-}
+function Same-Bytes($a, $b) { return [KpfTail]::Same($a, $b) }   # defined in C# below (fast)
 
 function Update-Kpf([string]$kpf, [hashtable]$replace, [string[]]$remove) {
     # Update mode keeps every untouched entry byte-for-byte (including 'stored' entries).
@@ -133,6 +132,177 @@ function Has-Polish([byte[]]$b) {
     return $false
 }
 
+# ---------- the Vault (t1vault.kpf, ~2 GB) ----------
+# The Vault JSON files are the last entries of t1vault.kpf, so only the end of the archive is
+# rewritten in place (same method as patch.py): the original bytes from the first JSON entry on
+# (~0.5 MB) are backed up, the entries after that point and the central directory are written anew.
+Add-Type -ReferencedAssemblies 'System.IO.Compression', 'System.IO.Compression.FileSystem' -TypeDefinition @"
+using System; using System.IO; using System.IO.Compression; using System.Text;
+using System.Collections; using System.Collections.Generic;
+public static class KpfTail {
+    static uint[] table;
+    static uint Crc(byte[] b) {
+        if (table == null) {
+            table = new uint[256];
+            for (uint i = 0; i < 256; i++) { uint c = i; for (int k = 0; k < 8; k++) c = (c & 1) != 0 ? 0xEDB88320u ^ (c >> 1) : c >> 1; table[i] = c; }
+        }
+        uint r = 0xFFFFFFFFu;
+        foreach (byte x in b) r = table[(r ^ x) & 0xFF] ^ (r >> 8);
+        return r ^ 0xFFFFFFFFu;
+    }
+    class Rec { public string Name; public long Off; public byte[] Raw; }
+    static void ReadAll(Stream s, byte[] b) {
+        int o = 0;
+        while (o < b.Length) { int r = s.Read(b, o, b.Length - o); if (r <= 0) throw new EndOfStreamException(); o += r; }
+    }
+    static List<Rec> Dir(string path) {
+        using (FileStream f = File.OpenRead(path)) {
+            long size = f.Length, start = Math.Max(0, size - 65557);
+            f.Seek(start, SeekOrigin.Begin);
+            byte[] buf = new byte[size - start]; ReadAll(f, buf);
+            int e = -1;
+            for (int p = buf.Length - 22; p >= 0; p--)
+                if (buf[p] == 0x50 && buf[p + 1] == 0x4B && buf[p + 2] == 5 && buf[p + 3] == 6) { e = p; break; }
+            if (e < 0) throw new Exception("not a zip archive");
+            int n = BitConverter.ToUInt16(buf, e + 10);
+            uint cdSize = BitConverter.ToUInt32(buf, e + 12), cdOff = BitConverter.ToUInt32(buf, e + 16);
+            if (n == 0xFFFF || cdOff == 0xFFFFFFFFu) throw new Exception("ZIP64 archives are not supported");
+            f.Seek(cdOff, SeekOrigin.Begin);
+            byte[] cd = new byte[cdSize]; ReadAll(f, cd);
+            List<Rec> recs = new List<Rec>(); int q = 0;
+            while (q < cd.Length) {
+                if (BitConverter.ToUInt32(cd, q) != 0x02014b50u) throw new Exception("damaged central directory");
+                int nl = BitConverter.ToUInt16(cd, q + 28), el = BitConverter.ToUInt16(cd, q + 30), cl = BitConverter.ToUInt16(cd, q + 32);
+                int rl = 46 + nl + el + cl; byte[] raw = new byte[rl]; Array.Copy(cd, q, raw, 0, rl);
+                recs.Add(new Rec { Name = Encoding.UTF8.GetString(cd, q + 46, nl), Off = BitConverter.ToUInt32(cd, q + 42), Raw = raw });
+                q += rl;
+            }
+            return recs;
+        }
+    }
+    public static bool Same(byte[] a, byte[] b) {
+        if (a == null || b == null || a.Length != b.Length) return false;
+        for (int i = 0; i < a.Length; i++) if (a[i] != b[i]) return false;
+        return true;
+    }
+    public static long Cut(string path, string[] names) {
+        Dictionary<string, bool> set = new Dictionary<string, bool>();
+        foreach (string n in names) set[n] = true;
+        long c = long.MaxValue;
+        foreach (Rec r in Dir(path)) if (set.ContainsKey(r.Name) && r.Off < c) c = r.Off;
+        if (c == long.MaxValue) throw new Exception("Vault entries not found");
+        return c;
+    }
+    static byte[] Entry(ZipArchive z, string name) {
+        ZipArchiveEntry e = z.GetEntry(name);
+        using (Stream s = e.Open()) using (MemoryStream ms = new MemoryStream()) { s.CopyTo(ms); return ms.ToArray(); }
+    }
+    static void U16(MemoryStream m, int v) { m.Write(BitConverter.GetBytes((ushort)v), 0, 2); }
+    static void U32(MemoryStream m, long v) { m.Write(BitConverter.GetBytes((uint)v), 0, 4); }
+    // files: entry name -> byte[]; all of them must sit at the end of the archive
+    public static void Write(string path, Hashtable files) {
+        List<string> names = new List<string>(); foreach (object k in files.Keys) names.Add((string)k);
+        List<Rec> recs = Dir(path);
+        long cut = Cut(path, names.ToArray());
+        List<Rec> tail = recs.FindAll(r => r.Off >= cut); tail.Sort((a, b) => a.Off.CompareTo(b.Off));
+        Dictionary<string, byte[]> data = new Dictionary<string, byte[]>();
+        using (ZipArchive z = ZipFile.OpenRead(path))
+            foreach (Rec r in tail) data[r.Name] = files.ContainsKey(r.Name) ? (byte[])files[r.Name] : Entry(z, r.Name);
+        MemoryStream body = new MemoryStream(); Dictionary<string, byte[]> newRec = new Dictionary<string, byte[]>();
+        foreach (Rec r in tail) {
+            byte[] b = data[r.Name], nb = Encoding.UTF8.GetBytes(r.Name);
+            int tm = BitConverter.ToUInt16(r.Raw, 12), dt = BitConverter.ToUInt16(r.Raw, 14);
+            uint ext = BitConverter.ToUInt32(r.Raw, 38), crc = Crc(b);
+            long pos = cut + body.Length;
+            U32(body, 0x04034b50); U16(body, 20); U16(body, 0); U16(body, 0); U16(body, tm); U16(body, dt);
+            U32(body, crc); U32(body, b.Length); U32(body, b.Length); U16(body, nb.Length); U16(body, 0);
+            body.Write(nb, 0, nb.Length); body.Write(b, 0, b.Length);
+            MemoryStream c = new MemoryStream();
+            U32(c, 0x02014b50); U16(c, 20); U16(c, 20); U16(c, 0); U16(c, 0); U16(c, tm); U16(c, dt);
+            U32(c, crc); U32(c, b.Length); U32(c, b.Length); U16(c, nb.Length); U16(c, 0); U16(c, 0); U16(c, 0); U16(c, 0);
+            U32(c, ext); U32(c, pos); c.Write(nb, 0, nb.Length);
+            newRec[r.Name] = c.ToArray();
+        }
+        long cdOff = cut + body.Length;
+        MemoryStream cdm = new MemoryStream();
+        foreach (Rec r in recs) { byte[] x = r.Off >= cut ? newRec[r.Name] : r.Raw; cdm.Write(x, 0, x.Length); }
+        U32(cdm, 0x06054b50); U16(cdm, 0); U16(cdm, 0); U16(cdm, recs.Count); U16(cdm, recs.Count);
+        U32(cdm, cdm.Length - 4 - 2 * 4); U32(cdm, cdOff); U16(cdm, 0);
+        using (FileStream f = new FileStream(path, FileMode.Open, FileAccess.ReadWrite)) {
+            f.Seek(cut, SeekOrigin.Begin);
+            body.WriteTo(f); cdm.WriteTo(f); f.SetLength(f.Position); f.Flush(true);
+        }
+        using (ZipArchive z = ZipFile.OpenRead(path))                 // check what we wrote
+            foreach (string n in names) {
+                if (!Same(Entry(z, n), (byte[])files[n])) throw new Exception("Vault check failed: " + n);
+            }
+    }
+}
+"@
+
+function Get-VaultState([string]$kpf) {
+    $zip = [System.IO.Compression.ZipFile]::OpenRead($kpf)
+    try { $t = [Text.Encoding]::UTF8.GetString((Read-Entry $zip 'vault/defs.json')) } finally { $zip.Dispose() }
+    if ($t.Contains('Concept Art / General Art')) { return 'en' }
+    if ($t.Contains('Szkice koncepcyjne')) { return 'pl' }
+    return 'other'
+}
+
+function Install-Vault([string]$game, [string]$bdir) {
+    $kpf = Join-Path $game 't1vault.kpf'
+    $vdir = Join-Path $Data 'vault'
+    if (-not (Test-Path -LiteralPath $kpf) -or -not (Test-Path -LiteralPath $vdir)) { return }
+    $files = New-Object System.Collections.Hashtable
+    foreach ($f in Get-DataFiles 'vault') { $files[$f.Rel] = [IO.File]::ReadAllBytes($f.Path) }
+    $state = Get-VaultState $kpf
+    if ($state -eq 'other') {
+        Say 'Skarbiec (muzeum) zmienił inny mod – pomijam jego tłumaczenie.' 'The Vault (museum) was changed by another mod - skipping its translation.'
+        return
+    }
+    if ($state -eq 'pl') {
+        $zip = [System.IO.Compression.ZipFile]::OpenRead($kpf)
+        try {
+            $same = $true
+            foreach ($n in $files.Keys) { if (-not (Same-Bytes (Read-Entry $zip $n) $files[$n])) { $same = $false; break } }
+        } finally { $zip.Dispose() }
+        if ($same) { Say 'Skarbiec jest już aktualny.' 'The Vault is already up to date.'; return }
+    }
+    $tailf = Join-Path $bdir $VaultTail; $metaf = Join-Path $bdir $VaultMeta
+    if ($state -eq 'en') {                    # back up the original end of the archive
+        $cut = [KpfTail]::Cut($kpf, [string[]]@($files.Keys))
+        $fs = [IO.File]::OpenRead($kpf)
+        try {
+            $size = $fs.Length; $buf = New-Object byte[] ($size - $cut)
+            [void]$fs.Seek($cut, 'Begin'); $o = 0
+            while ($o -lt $buf.Length) { $r = $fs.Read($buf, $o, $buf.Length - $o); if ($r -le 0) { throw 'read error' }; $o += $r }
+        } finally { $fs.Dispose() }
+        [IO.File]::WriteAllBytes($tailf, $buf)
+        [IO.File]::WriteAllText($metaf, "$cut $size")
+    } elseif (-not (Test-Path -LiteralPath $tailf)) {
+        Fail 'Skarbiec jest już zmieniony, a brak kopii zapasowej. Sprawdź spójność plików w Steam i zainstaluj ponownie.' `
+             'The Vault is already changed and there is no backup. Verify the game files in Steam and install again.'
+    }
+    [KpfTail]::Write($kpf, $files)
+    Say 'Skarbiec (muzeum) przetłumaczony.' 'The Vault (museum) translated.'
+}
+
+function Restore-Vault([string]$game, [string]$bdir) {
+    $kpf = Join-Path $game 't1vault.kpf'
+    $tailf = Join-Path $bdir $VaultTail; $metaf = Join-Path $bdir $VaultMeta
+    if (-not ((Test-Path -LiteralPath $tailf) -and (Test-Path -LiteralPath $metaf) -and (Test-Path -LiteralPath $kpf))) { return }
+    if ((Get-VaultState $kpf) -ne 'pl') { return }       # e.g. Steam already put the original back
+    $m = ([IO.File]::ReadAllText($metaf)).Trim() -split '\s+'
+    $cut = [long]$m[0]; $size = [long]$m[1]
+    $tail = [IO.File]::ReadAllBytes($tailf)
+    if ($cut + $tail.Length -ne $size) { Fail 'Uszkodzona kopia zapasowa Skarbca.' 'The Vault backup is damaged.' }
+    $fs = New-Object IO.FileStream($kpf, [IO.FileMode]::Open, [IO.FileAccess]::ReadWrite)
+    try { [void]$fs.Seek($cut, 'Begin'); $fs.Write($tail, 0, $tail.Length); $fs.SetLength($size); $fs.Flush($true) } finally { $fs.Dispose() }
+    if ((Get-VaultState $kpf) -ne 'en') {
+        Fail 'Nie udało się przywrócić Skarbca. Sprawdź spójność plików w Steam.' 'Could not restore the Vault. Verify the game files in Steam.'
+    }
+    Say 'Przywrócono oryginalny Skarbiec.' 'Original Vault restored.'
+}
+
 # ---------- install ----------
 function Install([string]$game) {
     $kpf = Join-Path $game 'base.kpf'
@@ -143,10 +313,21 @@ function Install([string]$game) {
     $newLoc = [IO.File]::ReadAllBytes((Join-Path $Data ($Loc -replace '/', '\')))
     $fonts = @{}
     foreach ($f in Get-DataFiles 'books') { $fonts[$f.Rel] = [IO.File]::ReadAllBytes($f.Path) }
+    foreach ($f in Get-DataFiles 'gfx') { $fonts[$f.Rel] = [IO.File]::ReadAllBytes($f.Path) }   # warning screen
 
     $zip = [System.IO.Compression.ZipFile]::OpenRead($kpf)
     try {
         $cur = Read-Entry $zip $Loc
+        # original Portuguese warning screen (added in a later version: backed up on its own)
+        foreach ($n in $Warn) {
+            $b = Join-Path $bdir ($n -replace '/', '\')
+            if (-not $fonts.ContainsKey($n) -or (Test-Path -LiteralPath $b)) { continue }
+            $old = Read-Entry $zip $n
+            if ($null -ne $old -and -not (Same-Bytes $old $fonts[$n])) {
+                New-Item -ItemType Directory -Force -Path (Split-Path -Parent $b) | Out-Null
+                [IO.File]::WriteAllBytes($b, $old)
+            }
+        }
         $same = Same-Bytes $cur $newLoc
         $missingFonts = @()
         foreach ($n in $fonts.Keys) {
@@ -214,6 +395,9 @@ function Install([string]$game) {
     [IO.File]::WriteAllText($listf, ((@($added) | Sort-Object) -join "`n"))
     Say "Mapy misji: zaktualizowano $n plików." "Mission maps: $n file(s) updated."
 
+    # the Vault (in-game museum)
+    Install-Vault $game $bdir
+
     foreach ($cfg in Get-ConfigFiles) {
         $t = [IO.File]::ReadAllText($cfg)
         if ($t -match '(?m)^seta g_language "pt"') { continue }
@@ -241,7 +425,13 @@ function Restore([string]$game) {
     $af = Join-Path $bdir 'fonty_dodane.txt'
     if (Test-Path -LiteralPath $af) { $added = @(([IO.File]::ReadAllText($af)) -split "`n" | Where-Object { $_ }) }
     Say 'Przywracam oryginalny base.kpf...' 'Restoring original base.kpf...'
-    Update-Kpf $kpf @{ $Loc = [IO.File]::ReadAllBytes($orig) } $added
+    $putBack = @{ $Loc = [IO.File]::ReadAllBytes($orig) }
+    foreach ($n in $Warn) {                   # original warning screen
+        $b = Join-Path $bdir ($n -replace '/', '\')
+        if (Test-Path -LiteralPath $b) { $putBack[$n] = [IO.File]::ReadAllBytes($b) }
+    }
+    Update-Kpf $kpf $putBack $added
+    Restore-Vault $game $bdir
 
     $n = 0
     $mdir = Join-Path $bdir 'movies'

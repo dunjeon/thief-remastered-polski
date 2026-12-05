@@ -8,6 +8,9 @@ mkdir -p "$D/localization" "$D/movies/thief-ttm"
 cp patch/localization/loc_portuguese.txt "$D/localization/"
 cp patch/movies/*_pt.srt "$D/movies/"
 cp patch/movies/thief-ttm/*_pt.srt "$D/movies/thief-ttm/"
+rm -rf "$D/vault" "$D/gfx"
+cp -r patch/vault "$D/vault"                                     # Polish Vault text (t1vault.kpf)
+mkdir -p "$D/gfx" && cp patch/gfx/warn_brazport_*.dds "$D/gfx/"   # Polish warning screen
 
 # Polish-lettered mission maps by raven4444 (MIT, github.com/raven4444/thief-tdp-remastered-pl).
 # Pinned to their v1.1 release; the installers copy them to <game>/res, which the game

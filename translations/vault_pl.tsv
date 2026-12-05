@@ -1,0 +1,1250 @@
+# Polish Vault text (t1vault.kpf): KEY<TAB>Polish. KEY = SHA-1 of the English text (vault_tool.py),
+# so no English game text is stored here. # = number, {-} = drop that number, {line} = Polish voice line.
+# To see the English: python3 -I vault_tool.py export <t1vault.kpf> <loc_pl> <loc_en> vault_work/all.tsv translations/vault_pl.tsv
+# --- vault/01_concept_art_01_characters.json
+9b58509a641c	Portret Garretta
+9ee69915f69e	Szkic koncepcyjny Garretta autorstwa Robba Watersa.
+d23849a7c80d	Garrett w całej postaci
+778b4556514c	Młotodzierżcy
+68b4b34dee83	Szkic koncepcyjny Młotodzierżców autorstwa Robba Watersa.
+834ac3b47279	Konstantyn i Wiktoria
+f1797d1ec776	Szkic koncepcyjny Konstantyna i Wiktorii autorstwa Robba Watersa.
+7958c81db958	Szachraj
+a77d6ef4e5eb	Szkic koncepcyjny Szachraja autorstwa Robba Watersa.
+937a80da15d9	Szachraj w całej postaci
+105bd2ca28e3	Ogr
+e2d56380cc64	Szkic koncepcyjny niewykorzystanego przeciwnika – ogra – autorstwa Robba Watersa.
+20ec894ede43	Szczuroma, czyli „Demoniczny Strażnik”
+91e230cd57e1	Szkic koncepcyjny szczuromy autorstwa Robba Watersa.
+490b32463c2e	Zombie
+75d682526290	Szkic koncepcyjny zombie autorstwa Robba Watersa.
+992cdfe958fc	Robakostwór
+6f7cbb90ae0a	Szkic koncepcyjny niewykorzystanej wersji robakostwora autorstwa Robba Watersa.
+440d9b1bd8d1	Bełkotliwiec
+48823f11028c	Szkic koncepcyjny bełkotliwca autorstwa Robba Watersa.
+e7f2884468fa	Węgorz kanałowy
+8ebd13fccb8f	Szkic koncepcyjny niewykorzystanego przeciwnika – węgorza – autorstwa Robba Watersa.
+123b6bdb4071	Czarodziejka
+7baeb5baf32c	Szkic koncepcyjny niewykorzystanej przeciwniczki – czarodziejki – autorstwa Robba Watersa.
+1815ec70fb85	Kobrodemon
+ecaa26ca24f3	Szkic koncepcyjny niewykorzystanego przeciwnika – kobrodemona – autorstwa Robba Watersa. (Głowę tego potwora można gdzieś w grze znaleźć)
+cc0757e2f4e2	Pajęczy demon
+78e6bb182772	Szkic koncepcyjny niewykorzystanego człowieka-pająka autorstwa Robba Watersa.
+# --- vault/01_concept_art_02_weapons.json
+3f4682088d58	Pałka
+01e3b7e507a3	Szkic koncepcyjny / ilustracja z instrukcji: pałka.
+3eb1f4c6d2f4	Strzała ogniowa
+eb43aa91b85b	Strzała ogniowa (#)
+d495944062f6	Szkic koncepcyjny / ilustracja z instrukcji: strzała ogniowa.
+ede748579b3a	Strzała gazowa
+ff6972a23bee	Strzała gazowa (#)
+b826e4cc6337	Szkic koncepcyjny / ilustracja z instrukcji: strzała gazowa.
+00b721f0abc4	Strzała mchowa
+b0a27a7032a7	Strzała mchowa (#)
+0b038e092556	Szkic koncepcyjny / ilustracja z instrukcji: strzała mchowa.
+9f5b8a660709	Strzała hałasująca
+d2d27e82bda0	Ilustracja z instrukcji: strzała hałasująca.
+8e271fb921ae	Strzała linowa
+3d1502317dcf	Strzała linowa (#)
+6771be7e8618	Szkic koncepcyjny / ilustracja z instrukcji: strzała linowa.
+132d83ee41e3	Strzała wodna / strzała z wodą święconą
+21f610baeeda	Szkic koncepcyjny / ilustracja z instrukcji: strzała wodna i strzała z wodą święconą.
+125da79b762e	Strzała wodna
+acec037ac8b7	Granat błyskowy
+125cca3cb5db	Szkic koncepcyjny / ilustracja z instrukcji: granat błyskowy.
+d42af7968b5c	Mina
+8c4139006eb0	Szkic koncepcyjny / ilustracja z instrukcji: mina.
+e888d472bfc9	Mina gazowa
+98422306433f	Szkic koncepcyjny / ilustracja z instrukcji: mina gazowa.
+# --- vault/01_concept_art_03_environments_artpieces.json
+5df38d2ffba2	Glif „Szachraja”
+714cf908603d	Glif „Szachraja” (#)
+b9329265c06e	Szkic koncepcyjny glifu Szachraja.
+e26d74901508	Ilustracja glifu Szachraja z instrukcji.
+9c7de879e9e8	„Wieża zegarowa”
+4367926b2250	Szkic Glockenturmu, czyli wieży zegarowej.
+6ff1b0011de5	„Ulica Strażników”
+69ea74758c3e	Obraz autorstwa Daniela Throna.
+4d60b93181f6	„Dom gościnny”
+3a4758c3cc8d	Strzała
+d6309f3ecb95	„Szachraj”
+92322fd1ad86	Wieża Młota
+d539679e22a0	Szkic Wieży Młota.
+0c606e7af851	„Strażnik”
+2537a2ea9a26	Ilustracja przedstawiająca organizację Strażników.
+2f9b71f06937	„Młot”
+8e0c9a37bf54	Ilustracja przedstawiająca Zakon Młota.
+58bdcee08e15	Szkic Szachraja
+e9f4d1f2ddd3	Szkic Szachraja autorstwa Robba Watersa. Udostępnił Petru-Andrei Băleanu.
+# --- vault/02_menus_ui_01_original_ui.json
+affe28d19656	Oryginalne menu główne (#)
+a80db9955d4c	Oryginalne menu główne z roku #.
+e00c41ff50cc	Oryginalny ekran „Nowa gra”
+b2810f6bd6d3	Oryginalny ekran „Nowa gra”.
+27944df27995	Oryginalny ekran „Ekwipunek”
+3648ab074eaf	Oryginalny ekran „Ekwipunek”.
+87b2d2ceecdf	Oryginalny ekran „Wczytaj” i „Zapisz”
+9993b0e721d7	Oryginalne ekrany „Wczytaj” i „Zapisz”. Używane także do wczytywania przypisań klawiszy.
+9626c9979a9b	Testowy ekran „Wybór misji”
+95a16abdf0cb	Testowy ekran „Wybór misji” używany podczas produkcji.
+05288cbdc080	Oryginalny ekran „Ustawienia”
+ed6f75346cc7	Oryginalny ekran „Ustawienia”.
+23eb37b219ea	Oryginalny ekran „Wczytywanie”
+c7992ca73249	Oryginalny ekran „Wczytywanie”. Wyświetlano na nim cele misji.
+87ac6cddcc05	Oryginalny ekran „Pauza”
+0511ccc2761a	Oryginalny ekran „Pauza”.
+acae8f332034	Niewykorzystany ekran „Pauza”
+d1844941f359	Niewykorzystany ekran „Pauza” z większymi przyciskami pośrodku.
+909cd851f610	Oryginalny ekran „Mapa”
+18c0225053b7	W grze nigdy nie widać go w całości bez nałożonej mapy, a gra się zawieszała, gdy wczytano misję bez mapy i gracz próbował obejrzeć nieistniejącą mapę.
+05cc6794c893	Niedokończony ekran „Cele”
+5c8c4bd292a5	Niedopracowany ekran celów, wykonany dwa dni przed ostateczną grafiką.
+6091cc8641bb	Oryginalny ekran „Cele”
+6e93504f788c	Oryginalny ekran „Cele”.
+07b6d2c96392	Niewykorzystane ekrany „Cele”
+2679d88b335b	Niewykorzystany ekran „Cele” #
+03d779a076e5	Ekran „Cele” przeszedł kilka poprawek, a ich wersje zostały w plikach gry.
+8cce11fcd17d	Oryginalny ekran „Odprawa”
+677109f3ec18	Oryginalny ekran „Odprawa”.
+# --- vault/02_menus_ui_02_books_maps_readables.json
+6f9387a54d39	Wczesna tablica talizmanów Strażników
+5d4a9e0a16d5	Wczesna wersja tablicy w opuszczonej bibliotece Strażników, która mówi Garrettowi, gdzie są talizmany. Data: #/#/#.
+1bff36d7fad1	Tablica talizmanów Strażników w wersji „The Dark Project”
+77ae6c85e0d8	Ponieważ Thief Gold rozdzielił talizmany na osobne misje, tę grafikę trzeba było dla Thief Gold przerobić.
+f8a0d73165cb	„Skrawek mapy”
+eec261a65719	Wczesna wersja mapy pokazującej położenie Talizmanu Ognia. Data: #/#/#.
+d1a8518e34c5	Mapa „Szkolenie Strażnika”
+0052f9182274	Oryginalna mapa „Szkolenie Strażnika”.
+367ba31cb08b	Mapa „Posiadłość Lorda Bafforda”
+b85fb0618046	Mapa „Posiadłość Lorda Bafforda” – strona #
+67a6f1eb8e54	Oryginalna mapa „Posiadłość Lorda Bafforda” – strona #
+a1e914d0606d	Mapa „Ucieczka z Więzienia Rozpadlin”
+fe67b6ea1f83	Mapa „Ucieczka z Więzienia Rozpadlin” – strona #
+87056b0a057d	Oryginalna mapa „Ucieczka z Więzienia Rozpadlin” – strona #
+b6103fc2cf4e	Mapa „W głąb Kościeliska”
+76c1d742f02b	Oryginalna mapa „W głąb Kościeliska”.
+89d2908126dd	Mapa „Skrytobójcy”
+84f60347a607	Mapa „Skrytobójcy” – strona #
+e25fb4a1210f	Oryginalna mapa „Skrytobójcy” – strona #
+565698280882	Mapa „Gildia Złodziei”
+0c6e0546e934	Mapa „Gildia Złodziei” – strona #
+921b5c59ed2a	Oryginalna mapa „Gildia Złodziei” – strona #
+e60c5ee0722f	Mapa „Miecz”
+84de71696eac	Oryginalna mapa „Miecz”.
+19a41e46d6b2	Mapa „Nawiedzona Katedra”
+e64376e2b527	Oryginalna mapa „Nawiedzona Katedra”
+75484a3a343c	„Nawiedzona Katedra” – wczesna wersja (#)
+d5a0ecb4327c	Wczesna wersja mapy „Nawiedzona Katedra”
+0a9c18aae323	Mapa „Wieże Magów”
+87d5daf9a87f	Mapa „Wieże Magów” – strona #
+42b360dc66c8	Oryginalna mapa „Wieże Magów” – strona #
+d86e20470c05	Mapa „Zaginione Miasto”
+e9342d7a625c	Oryginalna mapa „Zaginione Miasto”
+036846060608	„Zaginione Miasto” – wczesna wersja (#)
+e377a08f1023	Wczesna wersja mapy „Zaginione Miasto”
+71c7d8ec019c	Mapa „Pieśń jaskiń”
+8bf48208dc2a	Mapa „Pieśń jaskiń” – strona #
+3f1208759438	Oryginalna mapa „Pieśń jaskiń” – strona #
+08e02db49d17	Mapa „W przebraniu”
+e5b25ec17d40	Mapa „W przebraniu” – strona #
+65c6bdf6b485	Oryginalna mapa „W przebraniu” – strona #
+aefa94d4df2c	Mapa „Powrót do Katedry”
+5502103aaf74	Mapa „Powrót do Katedry” – strona #
+45a99347c639	Oryginalna mapa „Powrót do Katedry” – strona #
+2e8080a83f88	Mapa „Niespodziewani sojusznicy”
+13f4eb1e062a	Mapa „Niespodziewani sojusznicy” – strona #
+349a6602d363	Oryginalna mapa „Niespodziewani sojusznicy” – strona #
+e8a26d3fc136	Mapa „W Paszczy Chaosu”
+43518aa2e315	Oryginalna mapa „W Paszczy Chaosu”.
+# --- vault/03_physical_releases_01_USA.json
+745b3efcb630	Pudełko The Dark Project (USA)
+0cd65b21ea75	Pudełko (USA) – przód
+6811f20d5013	Thief: The Dark Project – pudełko (USA), przód
+3899feccb6b8	Pudełko (USA) – tył
+1b4feb7b30e1	Thief: The Dark Project – pudełko (USA), tył
+639841376dc4	Pudełko (USA) – górne skrzydełko
+fc412b8a0d21	Thief: The Dark Project – pudełko (USA), górne skrzydełko
+56204dcf6113	Pudełko (USA) – dolne skrzydełko
+97c69a02547f	Thief: The Dark Project – pudełko (USA), dolne skrzydełko
+3073bc3527e7	Pudełko (USA) – skrzydełka (razem)
+980988597182	Thief: The Dark Project – pudełko (USA), skrzydełka razem
+e3440196204c	Pudełko Thief Gold (USA)
+ebe21711c5a0	Pudełko Gold (USA) – przód
+ab5584c7af69	Thief Gold – pudełko (USA), tył
+d00699fa3f81	Pudełko Gold (USA) – tył
+8ca1bca69101	Thief Gold – pudełko (USA), przód
+7a02b13375e2	Pudełko Gold (USA) – skrzydełko
+5c9c9a76b5c3	Thief Gold – pudełko (USA), skrzydełko
+54b5ed23a4c4	Pudełko Gold (USA) – góra
+746db828c8ec	Thief Gold – pudełko (USA), góra
+dd7d337b0a6e	Pudełko Gold (USA) – bok
+8d5c3b157511	Thief Gold – pudełko (USA), bok
+967ba1f32447	Pudełko Gold (USA) – spód
+f250803d9a4f	Thief Gold – pudełko (USA), spód
+f959f053b978	Instrukcja (USA)
+6331b10e7365	Thief: The Dark Project – instrukcja (USA), okładka
+c22f59bd7415	Thief Gold – instrukcja (USA), okładka
+68cba2ccda20	Thief Gold – instrukcja (USA), strona #
+1031982f7197	Thief Gold – instrukcja (USA), strony # i #
+b94bdf5f2d6d	Płyty CD (USA)
+47e5d8f8a18e	Thief: The Dark Project – płyta CD (USA)
+10898d3264a2	Thief Gold – płyta CD (USA) #
+f584241f08da	Thief Gold – etui na płytę Gold (USA) #
+88c8f985aceb	Thief Gold – etui (USA) #
+a81aa3d738a3	Skrócona instrukcja (USA)
+23a7a4a36b99	Skrócona instrukcja (USA) – przód
+b330c66bad7e	Thief Gold – skrócona instrukcja (USA), przód
+8416ee3cf26d	Skrócona instrukcja (USA) – strony #-#
+0331b36de6bb	Thief Gold – skrócona instrukcja (USA), strony # i #
+4a48d4b103c3	Skrócona instrukcja (USA) – strona #
+c918a3d6c87d	Thief Gold – skrócona instrukcja (USA), strona #
+ee3d2cc77c8f	Karta sterowania (USA)
+317429d0ed4b	Thief – karta sterowania (USA)
+d05b02064039	Karta rejestracyjna Thief Gold
+4ab51d2bf19a	Karta rejestracyjna Thief Gold – przód
+38d173d28cf2	Thief Gold – karta rejestracyjna (USA), przód
+da36dd40a9b2	Karta rejestracyjna Thief Gold – środek
+009cd84db4f3	Thief Gold – karta rejestracyjna (USA), środek
+f03beb0ff201	Karta rejestracyjna Thief Gold – tył
+c10b309a3bd9	Thief Gold – karta rejestracyjna (USA), tył
+74f2f19c0ceb	Kupon rabatowy na Thief II
+59e7d177ac8f	Kupon rabatowy na Thief II (USA) – przód
+d0cc5ea1eb10	Thief II: The Metal Age – kupon rabatowy, przód
+5b8a5ee1f62e	Kupon rabatowy na Thief II (USA) – tył
+de5c84099a66	Thief II: The Metal Age – kupon rabatowy, tył
+# --- vault/03_physical_releases_02_UK.json
+ca319bc2cd52	Pudełko The Dark Project (Wielka Brytania)
+94d6afb6f02d	Pudełko (WB) – przód
+191193fe2120	Thief: The Dark Project – pudełko (WB), przód
+fafee21f5bd3	Pudełko (WB) – tył
+d35b566fcd08	Thief: The Dark Project – pudełko (WB), tył
+9468ada2f836	Pudełko (WB) – góra
+0c96d2a829c1	Thief: The Dark Project – pudełko (WB), góra
+8662cb2f65eb	Pudełko (WB) – bok
+43f21d709f48	Thief: The Dark Project – pudełko (WB), bok
+9c5e374537aa	Pudełko (WB) – spód
+27c8ab0b7169	Thief: The Dark Project – pudełko (WB), spód
+7035acf48089	Pudełko Thief Gold (Wielka Brytania)
+adf3d32451ee	Pudełko Gold (WB) – przód
+9d68274fb5e4	Thief Gold – pudełko (WB), przód
+e74e70ddfcd4	Pudełko Gold (WB) – bok
+caf7754d01d1	Thief Gold – pudełko (WB), bok
+ad0d2c92c308	Pudełko Gold (WB) – tył
+1cce34b28e9b	Thief Gold – pudełko (WB), tył
+f628a19b8e6d	Instrukcja (Wielka Brytania)
+aa31e0dc3dd7	Thief The Dark Project – instrukcja (WB), okładka
+1e707fcec63e	Thief Gold – instrukcja (WB), okładka
+9f2b6469879c	Thief: The Dark Project – instrukcja (WB), okładka
+cb3b62912946	Thief Gold – instrukcja (WB), strony # i #
+1d2bee611060	Płyta CD (Wielka Brytania)
+cfc7da39c5ef	Thief – płyta CD (WB)
+fd1a095a69ab	Thief – wkładka do płyty CD (WB)
+48a10d0d4386	Thief – wkładka do płyty CD (WB), tył
+6bc4531be0b5	Płyty CD Gold (Wielka Brytania)
+18da86bd56c3	Thief Gold – płyta CD Gold (WB) #
+240aa0f81a2e	Thief Gold – wkładka do płyty CD Gold (WB), przód
+82d2cdb549ae	Thief Gold – wkładka do płyty CD Gold (WB), tył
+85766d73c745	Karta rejestracyjna (Wielka Brytania)
+a50f4a6b96e8	Thief – karta rejestracyjna (WB), przód i tył
+aac4cbae664c	Thief – karta rejestracyjna (WB), środek
+89f0ab80ce5b	Reklama w broszurze (Wielka Brytania)
+f80231c39c6d	Thief – reklama w broszurze (WB)
+# --- vault/03_physical_releases_03_Other.json
+17d53e0e6a68	Niemcy
+658cee21f4b8	Pudełko Dark Project (Niemcy)
+2cf11ab813b1	Pudełko Dark Project (Niemcy) – przód
+db52646f26ef	Dark Project – pudełko (Niemcy), przód
+e5dca3684c95	Pudełko Dark Project (Niemcy) – tył
+6026448a6d98	Dark Project – pudełko (Niemcy), tył
+60d9ce27a3ec	Pudełko Gold (Niemcy)
+977c5fe170c3	Pudełko Gold (Niemcy) – przód
+d6d7992deccc	Pudełko Gold (Niemcy) – tył
+9fec706e2c6f	Instrukcja Gold (Niemcy)
+88bce4934069	Instrukcja Gold (Niemcy)
+2f60d59d414f	Instrukcja Gold (Niemcy) – przód
+51a981184867	Instrukcja Gold (Niemcy) – przód
+8aa6a56f0f79	Instrukcja Gold (Niemcy) – tył
+48abf4484128	Instrukcja Gold (Niemcy) – tył
+85783334cc2c	Płyta CD Dark Project (Niemcy)
+14d6b6bad220	Pudełko na płytę Dark Project (Niemcy)
+0e0b38442d52	Thief Gold – zdjęcia pudełka na płytę (Niemcy)
+fea8745384d4	Dark Project – pudełko na płytę (Niemcy), przód
+030e2f777469	Dark Project – pudełko na płytę (Niemcy), tył
+14043cb08ccf	Dark Project – pudełko na płytę (Niemcy), lewy grzbiet
+e8c0e04bf68d	Dark Project – pudełko na płytę (Niemcy), prawy grzbiet
+b6ad781be57d	Płyty CD Gold (Niemcy)
+a711f335f54c	Thief Gold – płyta CD (Niemcy)
+f0dcb8ecd5ae	Wkładka do płyty CD Gold (Niemcy)
+6b6206dfd152	Thief Gold – wkładka do płyty CD (Niemcy)
+ad79ef0f076d	Włochy
+ff30cc0b429b	Pudełko Gold (Włochy) – przód
+de38db89b88b	Thief Gold – pudełko (Włochy), przód
+913c05655ca6	Pudełko Gold (Włochy) – tył
+5282cc7aa782	Thief Gold – pudełko (Włochy), tył
+7c20c9d3c4e5	Instrukcja Gold (Włochy) – przód
+27414ec76e31	Thief Gold – instrukcja (Włochy), przód
+a7cff0223a29	Instrukcja Gold (Włochy) – tył
+5b6c93b48ad6	Thief Gold – instrukcja (Włochy), tył
+a495190bcc2e	Portugalia
+9a9e74c3af35	Thief: The Dark Project – pudełko (Portugalia), przód
+54653254f2f0	Thief: The Dark Project – pudełko (Portugalia), tył
+37497aa5a227	Brazylia
+11396042e25c	Thief Gold – pudełko (Brazylia), przód
+0e79889d1f5b	Thief Gold – pudełko (Brazylia), przód
+a9561615b37a	Thief Gold – pudełko (Brazylia), tył
+26462d2b7853	Thief Gold – pudełko (Brazylia), tył
+d2eaf2aa1512	Chiny
+a74741201745	Pudełko The Dark Project (Chiny)
+9ad0b985c7b1	Thief: The Dark Project – pudełko (Chiny), przód
+aa1832bc13e8	Thief – pudełko (Chiny), przód
+26ecd4944db6	Thief: The Dark Project – pudełko (Chiny), tył
+065c714981bc	Thief – pudełko (Chiny), tył
+559daa53f6c0	Thief: The Dark Project – pudełko (Chiny), lewy bok
+ce566804e511	Thief – pudełko (Chiny), lewy bok
+862235dc8db5	Thief: The Dark Project – pudełko (Chiny), prawy bok
+f803c91b0b63	Thief – pudełko (Chiny), prawy bok
+6f3c5b2c90d9	Instrukcja (Chiny)
+b18e07e9faf2	Instrukcja (Chiny) – przód
+cdc6784caa38	Thief – instrukcja (Chiny), przód
+36bc2ec08a7a	Instrukcja (Chiny) – tył
+e5e0d7ec7503	Thief – instrukcja (Chiny), tył
+b8a4c616fcf5	Płyta CD (Chiny)
+a58066b26a98	Thief – płyta CD (Chiny)
+0cc6e7f7103c	Ulotka promocyjna (Chiny)
+2cc1f643d17b	Ulotka promocyjna (Chiny)
+883d270febd4	Ulotka promocyjna (Chiny) – przód
+ddad2d81f247	Ulotka promocyjna (Chiny) – przód
+8921bd4a86d6	Ulotka promocyjna (Chiny) – tył
+808cc87b9d5a	Ulotka promocyjna (Chiny) – tył
+a401ba11ffc5	Karta opinii (Chiny)
+dc779e82f7e7	Karta opinii (Chiny) – przód
+66972be26f29	Thief – karta opinii (Chiny), przód
+7c66eef19b20	Karta opinii (Chiny) – tył
+6b69dd533bae	Thief – karta opinii (Chiny), tył
+fcf29f6cad32	Japonia
+db1c3b695a99	Pudełko (Japonia)
+32eb12dbb561	Instrukcja (Japonia)
+56f6f7333576	Pudełko (Japonia) – przód
+d4c9d79161a5	Pudełko (Japonia) – tył
+c47a77ea4bb6	Instrukcja (Japonia) – przód
+dd0c6b19a61a	Instrukcja (Japonia) – strona #
+10b25b15aa06	Instrukcja (Japonia) – tył
+2b35a9eee3d9	Płyty CD (Japonia)
+6636c891ceb6	Płyty CD (Japonia)
+2d008f3fb614	Pudełko na płytę CD (Japonia) – przód
+fab614c2f4f2	Płyta CD (Japonia) – grzbiet
+6a46a3228c98	Płyta CD (Japonia) – boki grzbietu (#)
+f47d8d4c1d3d	Płyta CD (Japonia) – boki (#)
+eb164dabe5e4	Pudełko na płytę CD (Japonia) – tył
+354ef40b1dd4	Płyta CD (Japonia) #
+a829860c0309	Karta rejestracyjna (Japonia)
+ea38745233c5	Karta rejestracyjna (Japonia) – przód
+893963c0e64b	Karta rejestracyjna (Japonia) – tył
+# --- vault/04_prerelease_screenshots_01_very_early.json
+7aa2107412dc	Wejście do wewnętrznej komnaty
+a618b88520dd	Wewnątrz kaplicy Młota
+6f7d017619d7	Wnęka w katedrze
+5511d386f2cf	Późne popołudnie we wschodnim skrzydle
+899cdb1cf27d	Spod krokwi Wielkiej Sali
+6da9800ed805	Zaułek nocą (#)
+0cd789eac7f9	Nowa sala tronowa
+e97685f79fd5	Katakumby (#)
+00b265b10e93	Oświetlony ołtarz
+2a2623ff5a91	Sala Berła (#)
+20a859c4d7af	Sklepiony pasaż (#)
+90aca9632334	Zagubiony wśród krokwi (#)
+beb534fc345d	Korytarz przy sadzawce
+7b61dd942245	Wejście do rezydencji nocą
+977a1c15aeec	Przyłapany (#)
+fc8a0f4ac631	Po kolana w kanałach
+24165d8c9937	Widok na Wieżę Magów
+b79d7d25fa4e	Wersja Wieży Magów sprzed Thief Gold?
+37ac301ca350	Rynek miejski (#)
+0de64263cf79	Na nabrzeżu (#)
+017da389e228	Tylny zaułek
+94f7ae84e6b6	Kaplica Młotodzierżców
+c4a65423d610	Fasada rezydencji
+8e3d13e8aabe	Wewnątrz rezydencji
+# --- vault/04_prerelease_screenshots_02_early.json
+b24b199490a1	Elementalista ognia rzucający czar
+5b0bd2d2e14d	Elementalista wody rzucający czar
+bcfd0bfb4532	Mag elementalista
+f674f74638ef	Maszynownia (#)
+7a4c578db5f2	Ulice Miasta (#)
+cd0bed04a9b3	Dwugłowy ogr
+1ccf35e33aca	Więzienna fabryka
+3f02274c97af	Panel sterowania wartowni
+2548af5591bc	Gabinet Bafforda
+a6974bd76dca	Salon w wieży
+ae0dc6914c91	Łatwy łup
+7ad2efc4f87c	Złapany!
+3a7e867c9c5c	Więc dlatego nazywają ją Nawiedzoną Katedrą
+5f5dfba5fb78	Z deszczu pod rynnę
+1cf67ec30378	Straż Miejska patroluje nocą ulice...
+373381365752	Co to robi w Zaginionym Mieście?
+ef449fd13702	Giń!
+684bb54225dc	Wejście do katakumb
+2fc4b2be6a2b	Strażnik świątyni Młotodzierżców
+2ccbaacfa1d5	Skradanie się wzdłuż nabrzeża
+f0181b5eef42	Pojedynek Młotów
+4c87c013edb2	Dwóch Młotów atakuje w czymś, co wygląda na wczesną wersję kopalni Rozpadlin.
+953cc1337b6c	Roi się tu od bełkotliwców
+25a48a03dbae	Wczesny obraz #
+789e7e7d4171	Wczesny obraz #.
+# --- vault/04_prerelease_screenshots_03_thief_gold.json
+68f5c282a49d	Przed Gildią Złodziei
+11779eece513	Przed Gildią Złodziei.
+1d6b31eded68	Wewnątrz „Kaprysu Suwerena”
+a3a28d28b430	Wewnątrz „Kaprysu Suwerena”.
+b51d1e861af9	Wewnątrz jaskini hazardu
+d21d9cd87a06	Wewnątrz jaskini hazardu.
+4a3544db1560	W kanałach (#)
+496536fb4214	Zdecydowanie nie najbardziej efektowna część tej roboty...
+56c14bd3d147	W rezydencji lorda Donala (#)
+7bd67261bc6c	W rezydencji lorda Donala.
+824e40d2fa53	Wewnątrz opery
+5bca3a034aa2	Poszukiwanie Talizmanu Wody w operze.
+# --- vault/05_promotional_material_01_advertisements.json
+3c0eb14b46ab	„Computer Games”, paź. '# – rozkładówka na # strony (#)
+6ecc863dc263	„Computer Games”, październik '# – rozkładówka na # strony – strona #
+8908ea4a70f5	PC Accelerator, luty '# – reklama #DFX – rozkładówka na # strony # (#)
+f5b7f35a13f3	PC Accelerator – reklama #DFX – rozkładówka na # strony # – strona #
+1b848f3e2cae	PC Accelerator, luty '# – „Nie daj się zaskoczyć Złodziejowi!”
+e4a25c099cfc	Reklama w PC Accelerator
+2593e0087ffb	„Złodziej wyłania się z cienia...”
+5351f7e0835a	Obraz promocyjny Thief The Dark Project
+7460dece5b5a	„Przemknij przez ciemność...”
+2aa4584e7a32	Obraz promocyjny Thief Gold
+# --- vault/05_promotional_material_02_images.json
+ce380e9a769a	Wczesne obrazy
+8231488a4ace	Wczesny „plakat” gry, widoczny w materiałach promocyjnych.
+7ee7c1c3935b	„Mroczny plakat” (#)
+25233fc087fd	Wczesny „plakat” gry.
+d48ef3f10bcd	„Sceny z intro” (#)
+391fac01c14d	Wczesny zestaw scen z intra gry.
+283ed398f1a5	„Sceny z intro” (#) w wysokiej jakości
+f62f822a554f	Wersja „Scen z intro #” w wysokiej rozdzielczości. Dzięki uprzejmości Eidos.
+bccfe8cb7312	Rendery #D
+3157239e71f6	Rendery #D Garretta
+6c69f18ffd59	Render mgły
+11eaaeee226d	Render mgły #D.
+f7def7d0b38c	Garrett – render #D #
+49aedb20a157	Render #D Garretta.
+b44cff7a9e7f	Katedra
+af931fce775f	Obraz promocyjny zatytułowany „Katedra”.
+a8e39739d8a6	Przerywnik: Miecz
+4a51fcbf732c	Obraz promocyjny z przerywnika z mieczem.
+5e55f2d9166f	Przerywnik: Szachraj
+96ab0bfbf62c	Obraz promocyjny z przerywnika z Szachrajem.
+626a9e8607dc	Finał: Budowniczy
+8f51806044e1	Obraz promocyjny z fragmentu końcowego przerywnika.
+6c411b689e4e	Finał: Chłód
+3df1cf0c1e21	Grafika z pudełka The Dark Project
+d52a150a3767	Nowy układ grafiki The Dark Project.
+3660fc8f8ae1	Grafika z pudełka The Dark Project – wersja alternatywna
+00f7a97e0543	Nowy układ grafiki The Dark Project, bez adresu strony internetowej.
+880ccdf86548	Obraz promocyjny z Młotodzierżcą z odprawy przed misją w Rozpadlinach.
+6710418d500d	Ulice
+743cf7daebc1	Obraz promocyjny ulic Miasta.
+4ce7a63f2570	Grafika z pudełka Thief Gold
+f0a1a6856315	Nowy układ grafiki z pudełka Thief Gold.
+49a51e005eb4	Grafika z pudełka Thief Gold – wersja alternatywna
+13bce228f7e3	Nowy układ grafiki z pudełka Thief Gold, bez logo.
+63eaefbd2fd5	Grafika z pudełka Thief Gold – zbliżenie
+4e220a5d8f11	Panorama miasta
+f109bf23b8b0	Obraz promocyjny Thief Gold.
+6546a94c25b7	Kompozycja (#)
+27657da1c8e1	„Kryj się”
+97ed1cbc503d	„Kryj się” (abstrakcja)
+56499614ed93	„Niebieski szkic”
+8a63c08c1581	„Fioletowy szkic” (#)
+5071086d27ce	„Żółty szkic”
+# --- vault/05_promotional_material_03_sell_sheets.json
+3a7fb6839d2f	Ulotka handlowa: strona #
+fb7114a8c9f9	„Thief: The Dark Project” – ulotka handlowa, strona #
+52f051eb1103	Ulotka handlowa #: strona #
+e01df939300f	„Thief: The Dark Project” – ulotka handlowa #, strona #
+# --- vault/06_documents_manuals_scans_01_previews.json
+699cb5cd1ba9	Zapowiedź The Dark Project autorstwa Emila Pagliarulo
+ff29429a0d51	„Zapowiedź The Dark Project” autorstwa Emila Pagliarulo – strona #
+59270bdb5322	Marzec '# – Next Generation
+eab7638f94ac	Next Generation – marzec #, okładka
+177da7c0a43d	Next Generation – marzec #, okładka
+9bd132cc4895	Next Generation – marzec #, strona #
+92af023f00e0	Październik '# – Computer Games
+3c57ee874fc4	Computer Games Magazine – październik #
+e3c4c2f79b67	Listopad '# – EDGE Magazine
+a2ebb98004eb	EDGE Magazine – listopad #
+046bc999ccb5	Grudzień '# – PC Gamer UK
+2e0c28b90dde	PC Gamer UK – grudzień #
+0afdb5cf3056	Czerwiec '# – PC Gamer USA
+79af3140927f	PC Gamer USA – czerwiec #
+3b1d03854b54	Lipiec '# – Computer Games
+e0f876516175	Computer Games Magazine – lipiec #, strona #
+2333b43523ec	Lipiec '# – PC Gamer USA
+270cd023015c	PC Gamer US – lipiec #
+fbbaec05407b	PC Gamer USA – lipiec #
+50d8191fdd02	Lipiec '# – PC PowerPlay
+839f11b33d83	PC PowerPlay – lipiec #
+356a168f5626	Lipiec '# – PC Zone
+8c0dfa7a8dc1	PC Zone – lipiec #, strona #
+d3d1415c92cb	Sierpień '# – Computer Gaming World
+e28afa50a6d3	Computer Gaming World – sierpień #, okładka
+75cc5e18ad15	Computer Gaming World – sierpień #
+7f70c34b21a2	Sierpień '# – PC Gamer UK
+a92c57a7784c	PC Gamer UK – sierpień #
+056b973b58c1	Sierpień '# – PC Gamer USA
+2eb22da654f9	PC Gamer USA – sierpień #, okładka
+147685b61a7d	PC Gamer USA – sierpień #, okładka
+c726d9241209	PC Gamer USA – sierpień #, strona #
+e9a8e2c1d26d	Wrzesień '# – PC Zone
+122846a04060	PC Zone – wrzesień #, strona #
+b207714f6a36	Wrzesień '# – Computer Gaming World
+38b3d81e812c	Computer Gaming World – wrzesień #, strona #
+fe27e77ad3a9	Grudzień '# – Games Master
+edd29dcd96c5	Games Master – grudzień #, okładka
+4d6f1d037981	Games Master – grudzień #
+e4dcd0050712	Grudzień '# – PC Zone
+4faa2b5516b3	PC Zone – grudzień #, strona #
+96a6eb592af2	Grudzień '# – Ultimate PC
+2e628768953e	Ultimate PC – grudzień #, okładka
+8f4631a9e0ec	Ultimate PC – grudzień #, strona #
+8b6aa8365b0e	Styczeń '# – Gamers Republic
+a36de817b52d	Gamers Republic – styczeń #, okładka
+2f4ea2632fe5	Gamers Republic – styczeń #, okładka
+6dcd1f415883	Gamers Republic – styczeń #
+8b1dc6b581f8	Gamers Republic – styczeń #, strona #
+9fbfb9b397a8	Luty '# – Gamers Republic
+9ce44e381cde	Gamers Republic – luty #, okładka
+86d843d4a646	Gamers Republic – luty #
+6788a7d417cf	Marzec '# – PC Format
+4c2989d21398	PC Format – marzec #, strona #
+# --- vault/06_documents_manuals_scans_02_reviews.json
+32a9519cc780	Grudzień '# – PC Gaming World
+310fe5b956ed	PC Gaming World – grudzień #, strona #
+3bb6c9ff8037	PC Gaming World – styczeń #, strona #
+f870bd4d43cb	EDGE Magazine – styczeń #, strona #
+ddc369f25630	Styczeń '# – EDGE Magazine
+30adcd3b542a	EDGE Magazine – styczeń #, okładka
+3fb74702ffa4	Styczeń '# – PC Format
+a1a24c2c4c77	PC Format – styczeń #, okładka
+1a9bac4e9a2e	PC Format – styczeń #, okładka
+60a30057098e	PC Format – styczeń #, strona #
+e5d66d04b6e6	Styczeń '# – PC Gamer UK
+bfaba0502ac2	PC Gamer UK – styczeń #, okładka
+02c7cc15c74e	PC Gamer UK – styczeń #, strona #
+e48d205a2b86	Styczeń '# – PC Zone
+f56b7375389b	PC Zone – styczeń #, strona #
+b0409788f8b9	Styczeń '# – Total Control
+8c3117725a6f	Total Control – styczeń #, strona #
+87823005e51e	Styczeń '# – UltimatePC
+a609b6ac90f7	UltimatePC – styczeń #, okładka
+928cef2598d7	UltimatePC – styczeń #, strona #
+6874537e64bb	Luty '# – GamesMaster
+541de725a90a	GamesMaster – luty #, okładka
+dbc995f231cf	GamesMaster – luty #, strona #
+a89cf202c9c1	Luty '# – Hyper
+b13a5269e0cd	Hyper – luty #, okładka
+b612f5960920	Hyper – luty #, strona #
+105d72eac4ab	Luty '# – Maximum PC
+00231d477cd7	Maximum PC – luty #, okładka
+a918960cc4b0	Maximum PC – luty #, strona #
+4f90d1eb96f9	Luty '# – PC Accelerator
+880e1f75be99	PC Accelerator – luty #, okładka
+79fc0ca249d7	PC Accelerator – luty #, strona #
+267ba4baece7	Luty '# – PC Games
+7e38019a9e54	PC Games – luty #, okładka
+9a755efaead9	PC Games – luty #, strona #
+e417c611ed83	Luty '# – PC PowerPlay
+354dfff6544d	PC PowerPlay – luty #, okładka
+21a8174ffd48	PC PowerPlay – luty #, strona #
+6fb1979d19d4	Marzec '# – Computer Games
+f3ed2f4d11a2	Computer Games – marzec #
+e9ac27d22f3a	Marzec '# – Computer Gaming World
+e0878f17a617	Computer Gaming World – marzec '#, okładka
+cd7ca8b64d68	Computer Gaming World – marzec '#, strona #
+3f84c236389b	Marzec '# – Gamers' Republic
+e094e8218dcc	Gamers' Republic – marzec #, okładka
+f8c7200ab4a9	Gamers' Republic – marzec #, strona #
+9ff4f4685236	Kwiecień '# – PC Gamer USA
+3e32a0e3b0af	PC Gamer USA – kwiecień #, okładka
+d37445ef91fb	PC Gamer USA – kwiecień #, strona #
+39cbc25b4829	PC PowerPlay – luty #
+# --- vault/06_documents_manuals_scans_03_interviews.json
+7e938a010d74	Wywiad z Warrenem Spectorem – marzec #
+9bec43139e65	„NextGeneration” – wywiad z Warrenem Spectorem, marzec '#
+f8bf3a76c052	Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień #
+89505989e90f	Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień #
+5f7bdf9db8f2	Wywiad z Gregiem LoPiccolo dla Adrenaline Vault – grudzień #, strona #
+1b4e1c7a6451	Game Developer Magazine – lipiec #
+17ff1a6801fe	Game Developer Magazine – lipiec #, okładka
+51684757077e	Okładka Game Developer Magazine – lipiec #
+377193a1b0d6	Game Developer Magazine – lipiec #, strona #
+570e4b462fe5	Okładka Game Developer Magazine – lipiec #, strona #
+# --- vault/06_documents_manuals_scans_04_retrospectives.json
+99ece13ad1aa	PC PowerPlay – Retroversion
+1815838eabd1	PC PowerPlay – Retroversion, strona #
+cef1932a3af4	PC Zone – Gry, które zmieniły świat
+09d677c19042	PC Zone – Gry, które zmieniły świat, strona #
+4bcb4e8b7369	Game Informer – „Into the Darkness”
+c007b2145e88	Game Informer – „Into the Darkness”, strona #
+7014ebe1cbee	NAG – Wspomnienie o... Thief
+f329a2a64b7b	NAG – Wspomnienie o... Thief, strona #
+76db74bebf15	GamesTM Retro, numer # – Game Changers: Thief
+8bb0177fc63b	GamesTM Retro, numer # – Retroversion, strona #
+8d46c06d947d	GamesTM Retro, numer # – Game Changers, strona #
+d0756a2c0a8e	Hyper – „Portrait of a Thief”
+7c271d56278a	Hyper – „Portrait of a Thief”, strona #
+2549e8f441e6	PC PowerPlay – „The Dark-Adapted Eye”
+f9bd14477852	PC PowerPlay – „The Dark-Adapted Eye”, strona #
+94b009ad9013	Retro Gamer, numer # – retrospektywa Thief
+a032b23ccbc3	Retro Gamer, numer # – retrospektywa Thief, strona #
+11ce079b8c03	PC Gamer – artykuł o Thief
+7246127843dc	PC Gamer – artykuł o Thief, strona #
+# --- vault/06_documents_manuals_scans_05_prima_guides.json
+93d70f789353	Thief: The Dark Project – poradnik Prima
+f5cbdf6bfb51	Spis treści
+bf0f7da6004f	Poradnik Prima – okładka
+4655ac5c1c9f	Okładka poradnika Prima
+c413bea159c3	Poradnik Prima – wstęp
+92bab3769cdc	Strona #
+95da762b03d8	Rozdział # – The Dark Project
+dc6c4dc73de1	Poradnik Prima – rozdział #
+be8533f2d333	Rozdział #
+35dad6cedefa	Rozdział #, strona #
+df086a251dec	Rozdział # – Narzędzia
+1132311d7da8	Rozdział # – Przeciwnicy
+a2bd9f539d89	Rozdział # – Ogólna strategia
+2eec7d8c3e1f	Rozdział # – Misja szkoleniowa i Posiadłość Lorda Bafforda
+936ee5ca6350	Rozdział # – Ucieczka z Więzienia Rozpadlin
+c85ce7ccc1ca	Rozdział # – W głąb Kościeliska
+7b7edc6aba53	Rozdział # – Skrytobójcy
+a81759a6624d	Rozdział # – Miecz
+6b8964a14ae1	Rozdział # – Nawiedzona Katedra
+ebf2b1c10103	Rozdział # – Zaginione Miasto
+36ebbb287489	Rozdział # – W przebraniu
+c84c930aaf25	Rozdział # – Powrót do Katedry
+02f1430215a6	Rozdział # – Uciekaj!
+bb65e2460761	Rozdział # – Niespodziewani sojusznicy
+8376589f0985	Rozdział # – W Paszczy Chaosu
+f3f60044b063	Dodatek
+3426fae5ac9e	Poradnik Prima – dodatek
+ec0999667395	Dodatek, strona #
+0d82087c5fdf	Poradnik Prima – tylna okładka
+e726e365abca	Tylna okładka
+6e1ca52080ed	Thief Gold – poradnik Prima
+0a22ba63ddc7	Thief Gold – poradnik Prima, przód
+2b38d701906b	Przednia okładka
+f35cd25a091a	Thief Gold – poradnik Prima, tył
+# --- vault/06_documents_manuals_scans_06_walkthroughs.json
+b7fdd102d08f	ComputerGamingWorld – porady i sztuczki, kwiecień #
+25c2466caec9	ComputerGamingWorld – porady i sztuczki, strona #
+681e47127cdc	PC Gamer – solucja, kwiecień #
+14f36f9e2fbd	PC Gamer – solucja: część #, strona #
+8c16f8a3d4b9	PC PowerPlay – solucja, maj #
+bf7357f93e0d	PC PowerPlay – solucja, strona #
+fce5a8d46c54	PC Zone – solucja, kwiecień #
+b74620e75aa1	PC Zone – solucja, strona #
+# --- vault/07_videos_01_pre-release_videos_and_trailers.json
+d62dc7567aef	Nagranie „Junction Point”
+63d2a4653364	Nagranie z kasety przedstawiające „Junction Point”, niewydaną grę RPG z połowy lat {-}dziewięćdziesiątych, pokazującą technologię Dark Engine. Technologia ta posłużyła później do stworzenia Thief: The Dark Project, System Shock # oraz Thief II: The Metal Age.
+f2fba8b987fe	Zwiastun Dark Camelot
+e48422d920c8	Zanim powstał Thief, był Dark Camelot. W czasach „wyścigu zbrojeń #D” w latach {-}dziewięćdziesiątych Looking Glass chętnie pokazywało swój „Stargate Engine” i tworzoną na nim grę, z której ostatecznie narodził się Thief: The Dark Project. Nagranie w wysokiej jakości udostępnił Josh Randall.
+fc7b2af80eb0	Film ze szkicami koncepcyjnymi
+def03527aeaa	Data pliku wideo: # września #.
+93180f44e325	Zwiastun The Dark Project
+206243ea5dc3	Wydany mniej więcej w połowie # roku. Wersję w wysokiej jakości udostępnił Josh Randall.
+f14a2067c40a	„PC Games” odwiedza Looking Glass Technologies w # roku (po niemiecku)
+18b61c6c6503	Niemiecki magazyn „PC Games” odwiedził Looking Glass Technologies w # roku.
+42373ce10fc5	Zwiastun „Sneak”
+5fee5ad579c5	Data pliku wideo: # sierpnia #.
+fbcf21ca8732	Intro The Dark Project w wersji beta
+7cf9786ba663	Nagranie udostępnił Josh Randall.
+1c6c97a7ac58	Intro The Dark Project
+883480bbb84c	Data pliku wideo: # lipca #.
+150a71c508de	Zwiastun rozgrywki „The Dark Project”
+97cd73ae21f1	Data pliku wideo: # listopada #.
+e948e404d2a7	Zwiastun rozgrywki Thief: The Dark Project
+fe94e506c605	Data pliku wideo: # marca #.
+95449dcc5b33	Zwiastun „Pojedynek”
+6c4b839b37aa	Film „Fabryka Młotów”
+ea612d62f012	Krótki film przedstawiający Młotodzierżców pracujących w fabryce. Data pliku wideo: # lipca #.
+6ad881085b05	Film „Podnieś alarm”
+8da38270fef4	Krótki film, w którym Młotodzierżcy odkrywają Garretta i podnoszą alarm. Data pliku wideo: # lipca #.
+57c7c55b9363	Narzędzia fachu (wersja krótka)
+9e9be15d75f7	Data pliku wideo: # października #.
+5829d6ba00db	Narzędzia fachu (wersja dłuższa)
+77e726762691	Udostępnił Josh Randall.
+964d260c3122	Narzędzia fachu (pałka)
+4010b31bd656	Narzędzia fachu (strzała linowa)
+8239091e56a7	Thief – #-minutowy zwiastun
+3de0a3ce5881	„Garrett oddaje Oko” – wersja beta
+52ab2affd7c8	Wersję w wysokiej jakości udostępnił Josh Randall.
+# --- vault/07_videos_02_the_dark_project_cutscenes_01_english.json
+b4e6a310890f	Intro
+05883625b43b	Intro w wersji z Thief: The Dark Project.
+09ef18ec02bc	Odprawa „Zaginione Miasto”
+f10ddf6e5260	Odprawa „Zaginione Miasto” w wersji z Thief: The Dark Project.
+617dd4db6220	Odprawa „W przebraniu”
+3fe97bd46e51	Odprawa „W przebraniu” w wersji z Thief: The Dark Project.
+bfac50d6424b	Napisy końcowe
+091df5a9216d	The BAND.
+# --- vault/07_videos_02_the_dark_project_cutscenes_02_french.json
+919b166e8b8a	Francuska wersja intra.
+3e89605eb574	Odprawa „Szkolenie Strażnika”
+e029d365d6ad	Francuska wersja odprawy „Szkolenie Strażnika”.
+6f765cd30cb0	Odprawa „Posiadłość Lorda Bafforda”
+1f1a146e2ca1	Francuska wersja odprawy „Posiadłość Lorda Bafforda”.
+f3b0e8b9e013	Odprawa „Ucieczka z Więzienia Rozpadlin”
+00fae649dfe8	Francuska wersja odprawy „Ucieczka z Więzienia Rozpadlin”.
+4750e0d3c1c9	Odprawa „W głąb Kościeliska”
+69d25f358bc5	Francuska wersja odprawy „W głąb Kościeliska”.
+d4466163b294	Odprawa „Skrytobójcy”
+393af464cfbf	Francuska wersja odprawy „Skrytobójcy”.
+efd817492778	Odprawa „Miecz”
+8a65c6a61508	Francuska wersja odprawy „Miecz”.
+2613aecaafc5	Garrett spotyka zleceniodawcę
+d1c6cf336cc4	Garrett zdobył Miecz, po który go posłano, a teraz spotyka się z kupcem...
+0348b43f0f71	Odprawa „Nawiedzona Katedra”
+f01eb15213cb	Francuska wersja odprawy „Nawiedzona Katedra”.
+a92c0b048f1b	Francuska wersja odprawy „Zaginione Miasto”.
+07b87d845626	Francuska wersja odprawy „W przebraniu”.
+175b51ade089	Odprawa „Powrót do Katedry”
+781415ad087b	Francuska wersja odprawy „Powrót do Katedry”.
+d92d97eeb237	Garrett oddaje Oko
+ac932605703c	Garrett oddaje Oko Konstantynowi.
+6992a5b00b3a	Odprawa „Uciekaj!”
+59fa6a74da38	Francuska wersja odprawy „Uciekaj!”.
+4cc96a11f351	Odprawa „Niespodziewani sojusznicy”
+a10775e25dfb	Francuska wersja odprawy „Niespodziewani sojusznicy”.
+e24cc78e52bf	Odprawa „W Paszczy Chaosu”
+138fb9342276	Francuska wersja odprawy „W Paszczy Chaosu”.
+48665993ce3a	Koniec
+9c67145c8098	Garrett podejmuje decyzję co do swojej przyszłości i otrzymuje ostrzeżenie...
+8193c349c619	Film „Misja zakończona”
+4f157959bcc7	Francuska wersja filmu „Misja zakończona”.
+# --- vault/07_videos_02_the_dark_project_cutscenes_03_polish.json
+838bf2176dff	Polska wersja intra.
+6372a518500b	Polska wersja odprawy „Szkolenie Strażnika”.
+2905f44714a9	Polska wersja odprawy „Posiadłość Lorda Bafforda”.
+3a8a343621eb	Polska wersja odprawy „Ucieczka z Więzienia Rozpadlin”.
+d4b2aaf88394	Polska wersja odprawy „W głąb Kościeliska”.
+d708a3962ba6	Polska wersja odprawy „Skrytobójcy”.
+672dc4e74b0c	Polska wersja odprawy „Miecz”.
+5e43e18a17ab	Polska wersja odprawy „Nawiedzona Katedra”.
+b2983097cfbc	Polska wersja odprawy „Zaginione Miasto”.
+f00b22a36674	Polska wersja odprawy „W przebraniu”.
+071158fb0099	Polska wersja odprawy „Powrót do Katedry”.
+d4f239c585b0	Polska wersja odprawy „Uciekaj!”.
+19fc6f3f7c73	Polska wersja odprawy „Niespodziewani sojusznicy”.
+584b90bdbd7f	Polska wersja odprawy „W Paszczy Chaosu”.
+# --- vault/07_videos_03_thief_gold_cutscenes_01_english.json
+afb8bc0da1b8	Intro w wersji z Thief Gold.
+653f32f24d23	Oryginalna odprawa „Szkolenie Strażnika”.
+4da7a97e9f86	Oryginalna odprawa „Posiadłość Lorda Bafforda”.
+5454767fdca7	Oryginalna odprawa „Ucieczka z Więzienia Rozpadlin”.
+4001ad482c9d	Oryginalna odprawa „W głąb Kościeliska”.
+697837875200	Oryginalna odprawa „Skrytobójcy”.
+bb6f6d9ee489	Odprawa „Gildia Złodziei”
+5ea412105130	Oryginalna odprawa „Gildia Złodziei”.
+7e19a0351dc7	Oryginalna odprawa „Miecz”.
+fc223a997aaa	Oryginalna odprawa „Nawiedzona Katedra”.
+9a772197bf10	Odprawa „Wieże Magów”
+407444918099	Oryginalna odprawa „Wieże Magów”.
+d6ed7d2623e1	Odprawa „Zaginione Miasto” z Thief Gold.
+65f1a48e52c9	Odprawa „Pieśń jaskiń”
+cf0957f2841c	Oryginalna odprawa „Pieśń jaskiń”.
+d1b35c74e164	Odprawa „W przebraniu” z Thief Gold.
+5c6149b35d22	Oryginalna odprawa „Powrót do Katedry”.
+15720fd2f371	Oryginalna odprawa „Uciekaj!”.
+8066f0e0428a	Oryginalna odprawa „Niespodziewani sojusznicy”.
+57a9331ec942	Oryginalna odprawa „W Paszczy Chaosu”.
+313b7d4eafb0	Film z napisami końcowymi Thief Gold.
+63b5c824abfa	Misja nieudana
+0f061a593b82	Film „Misja nieudana”.
+8f0278289a48	Film „Misja zakończona”.
+# --- vault/07_videos_03_thief_gold_cutscenes_02_german.json
+2d0fb01ed205	Niemiecka wersja intra Thief Gold.
+fc797cf03f3d	Niemiecka wersja odprawy „Szkolenie Strażnika”.
+d17cec44281f	Niemiecka wersja odprawy „Posiadłość Lorda Bafforda”.
+8cc5eb561acc	Niemiecka wersja odprawy „Ucieczka z Więzienia Rozpadlin”.
+9204bf7e1590	Niemiecka wersja odprawy „W głąb Kościeliska”.
+17184aba5111	Niemiecka wersja odprawy „Skrytobójcy”.
+4afb857ae240	Niemiecka wersja odprawy „Gildia Złodziei”.
+7c993de97990	Niemiecka wersja odprawy „Miecz”.
+6dc42a553e7e	Niemiecka wersja odprawy „Nawiedzona Katedra”.
+03dd9452acb2	Niemiecka wersja odprawy „Wieże Magów”.
+b08bd271629c	Niemiecka wersja odprawy „Zaginione Miasto”.
+044a2fa46eda	Niemiecka wersja odprawy „Pieśń jaskiń”.
+8dc6211fe1dd	Niemiecka wersja odprawy „W przebraniu”.
+325c1417b8b2	Niemiecka wersja odprawy „Powrót do Katedry”.
+b522e2084ba8	Niemiecka wersja odprawy „Uciekaj!”.
+8e5834e160bc	Niemiecka wersja odprawy „Niespodziewani sojusznicy”.
+94d819f09e16	Niemiecka wersja odprawy „W Paszczy Chaosu”.
+a9c9d53e974b	Niemiecka wersja filmu „Misja zakończona”.
+# --- vault/08_miscellaneous.json
+b7e4438f4b32	Podpisane pudełko Thief Gold
+53db1e13d4c3	Podpisane pudełko Thief Gold – przód
+489dd6745a12	Podpisane przez zespół Looking Glass pracujący nad Thief. Udostępnił Petru-Andrei Băleanu.
+744cce5f1232	Tapeta na pulpit
+b7bd2330334a	Tapeta #x# z motywu pulpitu dołączonego do płyty Thief Gold.
+9acfba4a7747	Thief: The Dark Project – grafika instalatora
+1b5773900380	Grafika instalatora Thief: The Dark Project.
+72d02d4fc6d0	Thief Gold – grafika instalatora
+79749ad03df7	Grafika instalatora Thief Gold.
+cf6de7ed3401	Obraz Thief w wysokiej jakości
+ec641e0bfafd	Znaleziony na zarchiwizowanej płycie CD. Bardzo czysty obraz logo z Garrettem.
+040e4a671626	Karta sterowania w wysokiej jakości
+bbf998b30c9c	Obraz karty sterowania w wysokiej jakości z zarchiwizowanej płyty CD.
+db0b2867ce3c	Tło instrukcji w wysokiej jakości
+042efd0273d5	Grafika użyta w instrukcji, w wysokiej jakości.
+1f11df6f4c58	„Wiktoria”
+bb0823e75a2f	Obraz, który Robb Waters namalował dla Warrena Spectora.
+b46c39329d7a	Zrzut strony internetowej Looking Glass – #
+8d68a555f571	Zrzut strony internetowej Looking Glass prezentującej The Dark Project.
+28dd7d37a529	Naklejka Thief od Looking Glass Studios
+3d9ab5889cb9	Naklejka od jednego z pracowników Looking Glass Studios.
+ec3cd2b29a81	Grafika z tyłu pudełka
+0263ac3637b9	Grafika używana z tyłu pudełka w niektórych krajach.
+b6826cb0adf9	Jorge
+f555c42abd70	To Jorge! Jeśli powierzchnia w grze nie miała nałożonej tekstury, pokazywał się na niej Jorge. Miał rzucać się w oczy, żeby twórcy go zauważyli i wiedzieli, że trzeba nałożyć właściwą teksturę.
+# --- vault/09_unused_voices_01_garrett.json
+6bcde26a297a	Najwyraźniej niewykorzystana kwestia Garretta.
+ac0c32dc395f	Najwyraźniej niewykorzystana kwestia Garretta. {line}
+ecc67efe6e49	Najwyraźniej niewykorzystana kwestia Garretta. Miała zostać użyta w Thief #.
+8c6f838e3d57	Najwyraźniej niewykorzystana kwestia Garretta. Prawdopodobnie przeznaczona do misji „Ucieczka z Więzienia Rozpadlin”.
+036e8995a141	Najwyraźniej niewykorzystana kwestia Garretta. Później użyta w Thief #.
+d0874705ce1b	„Hmm...”
+59e9695468cc	Najwyraźniej niewykorzystana kwestia Garretta. W remasterze przywrócona na normalnym poziomie trudności.
+c12be1372c7f	Najwyraźniej niewykorzystana kwestia Garretta, prawdopodobnie do misji „Ucieczka z Więzienia Rozpadlin”.
+877a849300fd	Najwyraźniej niewykorzystana kwestia Garretta. Później użyta w Thief #.
+0d0ba28adfb2	„Właśnie tego światu trzeba... więcej e-maili!”
+142a2b628417	Użyte w motywie pulpitu dla Windows #.
+# --- vault/09_unused_voices_02_guard1.json
+c243a66129c2	Kiedyś przeciwnicy mogli nawzajem wzywać się do uruchomienia alarmu, jeśli był w pobliżu.
+c3fb4a186681	Kwestie nagrano na sytuację, gdy przeciwnik zablokuje cios miecza Garretta, ale chyba nigdy się nie włączają.
+7808139ed34d	Kwestie nagrano na sytuację, gdy przeciwnik zablokuje cios miecza Garretta, ale chyba nigdy nie są używane.
+2f0dcf6a4cb5	Niewykorzystane kwestie na odkrycie czegoś.
+7a9d9660d2c0	Niewykorzystana kwestia na rozpoczęcie ataku, najwyraźniej nigdy nie używana.
+1dc8b48bff9d	Strażnicy mogli komentować brak przedmiotów w świecie gry, ale najwyraźniej nigdy tego nie robią.
+2dac97440761	Strażnicy mogli komentować brak przedmiotów w świecie gry, ale najwyraźniej nigdy tego nie robią.
+92970f78fa49	Strażnicy mogą komentować kradzieże, ale najwyraźniej nigdy tego nie robią.
+4f211216506a	Najwyraźniej niewykorzystana kwestia na kradzież przedmiotów.
+5310b0e83d6e	Niewykorzystana kwestia na kradzież berła.
+80eb01afdfe7	Niewykorzystana kwestia na kradzież miecza.
+38064b9097b6	„Ktoś zwinął wazę. Wygląda na to, że...”
+e28c5ac2f316	Niewykorzystana kwestia na kradzież wazy. „Ktoś zwinął wazę. Wygląda na to, że zrobi się nieprzyjemnie.”
+a47a81c6bc40	„Ktoś mi podbiera zarobek!”
+0b333807278e	„Jakiś łacher bierze, co mu się żywnie podoba. Miejcie oczy otwarte.”
+8f825a477a49	Ostrzeżenie podobne do sceny przy frontowych drzwiach Bafforda, ale najwyraźniej nigdy nie użyte.
+a4b782b43492	Ostrzeżenie podobne do sceny przy frontowych drzwiach Bafforda, ale najwyraźniej nigdy nie użyte. {line}
+07ea4ff79987	Odpowiedzi w tej rozmowie nigdy nie trafiły do angielskiej wersji gry.
+e86bf272249b	Odpowiedzi w tej rozmowie nigdy nie trafiły do angielskiej wersji gry. {line}
+10f776862910	Nagrane do Thief Gold, ale odtwarzane niezwykle rzadko albo wcale.
+# --- vault/09_unused_voices_03_guard2.json
+311296b24a49	Nucenie z pogłosem (#)
+1ff24e931725	Różne melodie nucone w miejscu z silnym pogłosem.
+b7bafbc61a63	Kwestia pijanego strażnika. Niewykorzystana, ale przywrócona w remasterze.
+233d5ee65e3a	„Świetnie... pana nie ma. I podczas gdy reszta pewnie zabawia się na górze, ja tkwię tu na dole i pilnuję piwa, zamiast je pić.”
+# --- vault/09_unused_voices_04_guard3.json
+cc836be3d321	„Pff!”
+5dc8459be7b0	Nigdy niewykorzystane burczenie strażnika.
+63cbf2629eb9	SG#ALMW#WAV. Kiedyś przeciwnicy mogli nawzajem wzywać się do uruchomienia alarmu, jeśli był w pobliżu.
+8506d7a3e6d0	Nagranie strażnika, który brzmi, jakby był czymś zdenerwowany.
+047c3d853a13	Kwestie bojowe, które mogą być niewykorzystane.
+c59487aa1bf4	Mamrotanie (#)
+935d6611cce3	Najwyraźniej niewykorzystane mamrotanie strażnika.
+5b0ab37d97b8	Prawdopodobnie planowane do misji „Skrytobójcy”, ale „Strażnik #” nigdy nie występuje jako skrytobójca i nie ma go w żadnym schemacie.
+61822f34891b	Najwyraźniej niewykorzystana kwestia na kradzież przedmiotów. {line}
+# --- vault/09_unused_voices_05_hammer1.json
+914279439453	Niewykorzystane nucenie
+f15efc0564e6	Nucenie Młotodzierżcy, którego nigdy nie użyto.
+631f9cd4cab6	Kwestia na atak na Garretta i przegraną walkę.
+f307b1853cc0	„Aaaach!”
+24a45df15651	„Aaaaaa!”
+83f9dac96794	„Huuuuu!”
+965018fa18e8	„Ooooch!”
+601eea926285	Rzadko słyszane kwestie bojowe.
+67e6a7c8664c	Niewykorzystana przemowa lub rozmowa. {line}
+e3beca98f529	Niewykorzystana przemowa lub rozmowa.
+777589664404	Niewykorzystana rozmowa. Odpowiedzi nigdy nie nagrano.
+333fb4bf36a5	Niewykorzystana rozmowa. Odpowiedzi nigdy nie nagrano. {line}
+4afec011ce4d	„Oooch!”
+8e208fd0d193	Niewykorzystany głośny odgłos śmierci.
+2c4bc14aa577	Niewykorzystany odgłos ogłuszenia (#)
+ddc6cd28038b	Niewykorzystany cichy odgłos śmierci lub ogłuszenia.
+97d68f54f424	Niewykorzystany odgłos krztuszenia się (#)
+c5397ad39c00	Niewykorzystany odgłos krztuszenia się.
+6dbe77063e55	Rzadko słyszana kwestia bojowa.
+4421f1b9c59c	Osobne kwestie na sytuację, gdy Młotodzierżca zostaje trafiony, ale nie odnosi obrażeń.
+477ccfe3db03	Kwestie do misji „W przebraniu”, najwyraźniej nigdy nie używane. {line}
+0b8169c56434	Kwestie do misji „W przebraniu”, najwyraźniej nigdy nie używane.
+be0547cd0e44	Znacznie dłuższa kwestia do misji „Niespodziewani sojusznicy”; w grze rozmowa jest podzielona na krótsze fragmenty. {line}
+3be3078d6189	Najwyraźniej niewykorzystana kwestia związana z misją ratowania arcykapłana.
+d5cbd40df6ec	Najwyraźniej niewykorzystana kwestia związana z misją ratowania arcykapłana. {line}
+767927f604a3	Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale najwyraźniej nigdy tego nie robią.
+6c60c6037ec9	Mamrotanie z pogłosem (#)
+339f93209c18	Niewykorzystane mamrotanie z pogłosem.
+2328935e4e64	Kwestie na „naruszenie bezpieczeństwa”, słyszane rzadko albo wcale.
+ef9e1549b4b9	Kwestie na „drobną anomalię”, słyszane rzadko albo wcale.
+0e769299397f	Kwestie na „powiadomienie towarzysza przez potwierdzenie”, słyszane rzadko albo wcale.
+652c51378d35	Kwestie na „powiadomienie towarzysza przez odkrycie”, słyszane rzadko albo wcale.
+# --- vault/09_unused_voices_06_hammer2.json
+86aba61f576b	„Uuurgh!”
+e26b3e06ad67	„Aaach!”
+c7e48c19ad04	Kwestia na atak.
+f3e9bc48a3d4	Kwestia na atak na Garretta i wygraną walkę.
+b50a93f3e637	Przeciwnicy mogli komentować brak przedmiotów w świecie gry, ale najwyraźniej nigdy tego nie robią. {line}
+# --- vault/09_unused_voices_07_hammer3.json
+31cba0636d81	Niewykorzystane mamrotanie. {line}
+d6caf64dcabd	Kwestie na „naruszenie bezpieczeństwa”, słyszane rzadko albo wcale. {line}
+# --- vault/09_unused_voices_08_servmale.json
+dc5ee6953c10	Niewykorzystane rozmyślania służącego. {line}
+77c1217f18ca	Niewykorzystane rozmyślania służącego.
+0e1a0328cff3	Chrapanie (#)
+7f3b08be9102	Niewykorzystane odgłosy chrapiącego służącego.
+94070821a4df	Służący mogli wołać o podniesienie alarmu, ale nigdy tego nie użyto.
+d8baec205701	Ta kwestia najwyraźniej nigdy nie jest używana.
+19fd7a024bd7	Kiedyś służący mogli komentować zgaszony ogień, ale najwyraźniej nigdy tego nie robią. {line}
+4482d66f63cb	„«Idź do roboty u Ramireza!» – mówi... «On jest bogaty i wpływowy» – mówi... ostatni raz słucham kobiety.”
+72ecd3fefc34	Służący mogli zauważać, że kogoś brakuje, ale najwyraźniej nigdy tego nie użyto.
+3ea91c4212f1	Służący mogli komentować brakujące przedmioty, ale najwyraźniej nigdy tego nie robią.
+73211f2edb7a	Najwyraźniej niewykorzystane kwestie służących.
+# --- vault/09_unused_voices_09_servfemale.json
+734d62d58117	Służący mogli wołać o podniesienie alarmu, ale nigdy tego nie użyto.
+1133d6b65ab8	Kiedyś służący mogli komentować zgaszony ogień, ale najwyraźniej nigdy tego nie robią.
+ea5b5610a490	„«Więcej wina!» – mówi... «Więcej wina!»... Mam już dość jego i jego wina!”
+a4b08f2b0caa	Niewykorzystana kwestia, najwyraźniej do misji „Skrytobójcy”. {line}
+# --- vault/09_unused_voices_10_thief1.json
+713098af3c16	Niewykorzystana kwestia „Do poziomu #”.
+b46792c9d26c	„Nie dorasta do swojej sławy, co?”
+befd7f667ddb	Najwyraźniej niewykorzystane kwestie bojowe na trafienie przez złodzieja.
+2d3304091212	Osobne kwestie na sytuację, gdy złodziej zostaje trafiony, ale nie odnosi obrażeń.
+759a7ad669ae	„Hej, a co to?”
+# --- vault/09_unused_voices_11_thief2.json
+426174352a6e	Wykomentowana kwestia „Do poziomu czujności #”.
+0f8223732b09	Kwestie nagrano na sytuację, gdy przeciwnik zablokuje cios miecza Garretta, ale chyba nigdy nie są używane. {line}
+002d0ae2103c	Niewykorzystana kwestia na obrażenia złodzieja przy niskim zdrowiu.
+# --- vault/09_unused_voices_12_mage1.json
+b55e375208b6	Niewykorzystana kwestia „Powrót do poziomu czujności #”.
+34d209807837	Najwyraźniej niewykorzystana kwestia „trafienie gracza”; raczej nigdy nie zabrzmi, bo magowie nie atakują wręcz.
+9b79599c477e	Kwestia na trafienie maga przy niskim zdrowiu.
+0eabd8ca5550	Kwestia na trafienie maga bez obrażeń.
+ff6177050bfb	Sytuacyjne kwestie na odkrycie czegoś.
+# --- vault/09_unused_voices_13_mage2.json
+6a86f82ef908	Kwestia do konkretnej sceny na trafienie maga bez obrażeń.
+c7f2bc8116eb	Kwestia do konkretnej sceny na trafienie maga.
+# --- vault/09_unused_voices_14_opera1.json
+282e3aa32aca	Kung-fu #
+d16be5ff2388	Niewykorzystane efekty dźwiękowe „kung-fu”.
+ae8a7212b0f4	Kung-fu #
+2ba4253001df	Dość słabe wołanie straży.
+bc3fb2ef9d35	Rzadko słyszane kwestie na odkrycie czegoś.
+678db9e2cddc	Postacie mogły komentować brakujące przedmioty, ale najwyraźniej nigdy tego nie robią.
+038585de49f3	Niewykorzystane kwestie na odkrycie włamania.
+56936ac639e9	Kwestie, którymi postać informuje straż, że znów wypatrzyła gracza; słyszane rzadko albo wcale.
+# --- vault/09_unused_voices_15_opera2.json
+4596028009e3	Niewykorzystana kwestia „cicha śmierć”.
+4153f935f09e	„Aaaargh!”
+29d875b10a5d	Niewykorzystana kwestia „głośna śmierć”.
+b34d379ff16a	Kwestia prawdopodobnie dla szatniarki, ale nigdy jej nie użyto.
+# --- vault/09_unused_voices_16_ape1.json
+23aaded6f2ea	Niewykorzystana kwestia na wykrycie.
+3830e4759c34	Kwestie na „powiadomienie towarzysza przez potwierdzenie”, słyszane rzadko albo wcale.
+# --- vault/09_unused_voices_17_ape2.json
+d966dfaf6fb0	Niewykorzystana kwestia „Do poziomu czujności #”.
+394e697fbc4b	Niewykorzystana kwestia „Gracz zauważony”.
+4e91ae5c8ed1	Niewykorzystana kwestia „Atak i wygrana”.
+1c14db433da3	Niewykorzystana kwestia „Zablokowany przez gracza”.
+8cb207c0c5d7	Niewykorzystana kwestia „Znaleziono ciało”.
+04d21732a323	Niewykorzystana reakcja na blok mieczem w wykonaniu Garretta.
+82eb7e177d4e	Niewykorzystana kwestia na trafienie małpiej bestii przez Garretta przy jej niskim zdrowiu.
+67a53bd71f1c	Osobne kwestie na sytuację, gdy małpia bestia zostaje trafiona, ale nie odnosi obrażeń.
+c994707c4446	Niewykorzystana kwestia „Gracz zgubiony”.
+# --- vault/09_unused_voices_18_npc_conversations.json
+3d740000d7d8	Strażnik # i strażnik #: „Kamień czy moneta?”
+af7e737d633d	Niewykorzystana rozmowa strażników do misji „Posiadłość Lorda Bafforda”.
+f333cbcc604c	Strażnik # i strażnik #: „Nigdy nic się nie dzieje...”
+49c54e4719fb	Strażnik # i strażnik #: „Dostałeś dziś trochę tego bażanta?”
+f4b5bed2465a	Niewykorzystana rozmowa strażników.
+28eeed3b79ee	Strażnik # i strażnik #: „Gdzie dziś Hal i Joss?”
+8989dbf7b9a5	Niewykorzystana rozmowa strażników do misji „Skrytobójcy”.
+ca8504a71ab0	Strażnik # i strażnik #: „Ci, co czyszczą kanały...”
+2e34a57beab2	Strażnik # i strażnik #: „Nie znoszę tutejszego żarcia.”
+b4c361e584d8	Strażnik # i strażnik #: „Nie do wiary, jak bardzo zeszło Przydroże.”
+e75b8b09a4a5	Strażnik # i strażnik #: „Jak leci?”
+eef2c6bffbec	Luźna rozmowa strażników.
+2b9b0f7626df	Strażnik # i strażnik #: „Spokojnej warty.”
+c5e8873ef67c	Strażnik # i strażnik #: „Nie znoszę nocnej warty.”
+609a34fcc810	Strażnik # i strażnik #: „Idź do studni i przynieś wody.”
+98f062074763	Strażnik # i strażnik #: „Widziałeś, co chłopaki Szemienowa...”
+e69ec408e6a8	Luźna rozmowa strażników. Przywrócona w remasterze.
+3c674554554f	Strażnik # i strażnik #: „Słyszałem, że macie zakłady.”
+ddb019467f8b	Strażnik # i strażnik #: „No więc... jak ci mówiłem wczoraj...”
+a03329fb032c	Strażnik # i strażnik #: „Ale z ciebie śpioch!”
+d7319fb8a2d8	Strażnik # i strażnik #: „Widziałeś coś?”
+cd089b4993ba	Strażnik # i strażnik #: „Ładna noc.”
+2764b9deceb1	Strażnik # i strażnik #: „U mnie wszystko w porządku.”
+d6ff3408152f	Strażnik # i strażnik #: „Pamiętasz, jak policja barona...”
+29c8c6d7547c	Strażnik # i strażnik #: „Widziałeś nowy pokój... te drzewa?”
+867253bb29bf	Strażnik # i strażnik #: „Witaj, towarzyszu broni!”
+f1ed08c03702	Strażnik # i strażnik #: „Co słychać?”
+89a9a2bcb2d5	Strażnik # i strażnik #: „Stój! Kto idzie?”
+68aa13d8958c	Młotodzierżca # i #: „Przeklęty niech będzie ten kurz!”
+c78150807e6d	Niewykorzystana rozmowa Młotodzierżców.
+74670212a546	Młotodzierżca # i #: „Mistrz Kowalski Jaskółczy Ogon...”
+161ba0764ffd	Młotodzierżca # i #: „Niech Budowniczy kroczy z tobą.”
+0f1eca8dc1eb	Luźna rozmowa Młotodzierżców.
+bca7ed7808ae	Młotodzierżca # i #: „Dobry wieczór.”
+a969678418c3	Młotodzierżca # i #: „Czy twa rzeźba gotowa?”
+afeb2e3ea140	Młotodzierżca # i złodziej #: „Na Budowniczego, znajdę cię...”
+cdab84261eea	Wycięta scena między Młotem a złodziejem w Więzieniu Rozpadlin.
+eaa051a7812b	Młotodzierżca # i #: „Słyszałem, że znów wylał kanał...”
+f2f39ebeeafb	Młotodzierżca # i #: „Chwała Budowniczemu.”
+9e8a07657d7b	Młotodzierżca # i #: „Niech twój młot zawsze trafia celnie.”
+39edfa75da0c	Młotodzierżca # i #: „Witaj, bracie!”
+05ad7472aff3	Młotodzierżca # i #: „Łaska Budowniczego z tobą.”
+ddd0b49ca5c7	Młotodzierżca # i #: „Pozdrowienia.”
+d7f6926de17d	Młotodzierżca # i #: „Niech Budowniczy prowadzi twą rękę.”
+64958dca9941	Magowie: „Bibliotekarzu! Zaczekaj! Cieszę się, że nasze ścieżki...”
+b5106a07c3d5	Niewykorzystana rozmowa magów.
+acf01f16a185	Służący: „Nie uwierzysz, co się dziś stało.”
+cefa138596bc	Niewykorzystana rozmowa służących.
+d558a5bcd27d	Służący: „Kucharz mówi, że pan na niego wrzeszczał...”
+26890c51fcf6	Służący: „Coś mi się nie wydaje, żeby mięta w ogrodzie...”
+b72fe342ddd3	Służący: „Pamiętasz, jak mówiłeś, że baron...”
+3298732cfe0b	Służący: „Wracałam rano z targu. Było...”
+4100d083e1f2	Służący: „Martwię się tylko, że mój Jobi nigdy nie wróci.”
+1da48c77e96d	Służący: „Czujesz czasem, jakby ktoś cię obserwował...”
+30bad9dd6782	Służący: „Co się stało z młodym Brenanem?”
+8a1f752b6162	Służący: „Wszystko w porządku?”
+7c579cbf6286	Luźna rozmowa służących.
+5ca429dea6dc	Służący: „Jak ci minął dzień?”
+11f86e817f03	Służący: „Widziałeś gdzieś kucharza?”
+d3fad722add2	Służący: „Jeszcze nie śpisz?”
+b756605a7211	Służący: „Długa noc?”
+2d47706072f2	Służący: „Mam już dość tych zabłoconych butów.”
+930aeed37d63	Służący: „Słyszałeś? Pan powiedział, że dobrze pracuję!”
+ed0a67c7eea5	Służący: „Zgubiłeś guzik? Znalazłem jeden w holu.”
+524d0d535ecc	Złodzieje: „Słyszałem, że jakiś wolny strzelec robi...”
+4208156ab8fc	Luźna rozmowa złodziei.
+9cc289d5d5d1	Złodzieje: „Hej, słyszałeś, co się stało z Gibsonem?”
+ea2b4837a5ef	Lepiej mieć na oku tego Młotodzierżcę...
+# --- vault/09_unused_voices_19_other_characters.json
+d5cc8a5d3424	Kusy
+cb798638a6b5	Stary Kusy miał kilka niewykorzystanych kwestii.
+f9e9114ceeec	Inna wersja kwestii: „Pstryk, pstryk, szczeniaku!”
+f55d32087e8c	Nagrane przez innego aktora głosowego. Użyte w oficjalnym motywie pulpitu Thief dla Windows #.
+26ec7c0ab93d	„Ugh...”
+e06840461983	Niewykorzystana kwestia umierającego Kusego. Ostatecznie po prostu się przewraca.
+d83734f39ba7	Kwestia, która mogła pomagać graczowi ustalić, gdzie jest Kusy, gdy przechodzi obok.
+d06117184020	Instruktor Strażników
+af95abedb349	Niewykorzystane kwestie instruktora Strażników.
+87f8f2d5a4cf	Niewykorzystany dialog Strażnika.
+ecdcafc1b5a2	Raoul / Pustelnik
+377ed6614504	Przystojny młody właściciel opery miał kilka niewykorzystanych kwestii.
+0ec9cab255a0	Raoul może być od początku wrogo nastawiony do gracza i dostał kwestie na ten stan.
+5f908d50c88c	Trafiony przy wysokim zdrowiu (#)
+01860f97493f	Trafiony przy niskim zdrowiu (#)
+5573f9b8f096	Murus
+fb0d07cf1bfe	Murus mógł powiedzieć więcej, ale tego nie wykorzystano.
+50e8f79798bc	Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie padają.
+c4bf4d3090b4	Po rozmowie z Garrettem Murus milknie albo znika, więc te kwestie najwyraźniej nigdy nie padają. {line}
+58deeac21af5	Inna wersja kwestii: „Akolito, ocaliłeś mnie od wiecznej...”
+484ba849aac7	Inne ujęcie kwestii o jego przyjaciołach. {line}
+d6584d2c0c23	Ramirez
+5e5b8f09c6f2	Ramirez znów siedzi w piwnicy, z kilkoma rzadko słyszanymi kwestiami.
+b04f4ad16f28	Ramirez mógł to mówić, idąc podnieść alarm, ale najwyraźniej nigdy tego nie robi.
+a6b83f6e3dbd	Ta kwestia ma niewielką szansę zabrzmieć, jeśli w pobliżu jest strażnik, a Ramirez zostanie trafiony, zanim się zaniepokoi – co jest prawie niemożliwe.
+6b8b7ed95191	Kwestia na „dużą anomalię”.
+c4278b8d9c62	Kwestia na „brak przedmiotu”.
+1019d02b8bb7	Kwestia na „naruszenie bezpieczeństwa”.
+32974cf2e658	Kwestia na „drobną anomalię”.
+3c2827ed4dbb	Konstantyn: „Coś do picia, panie Garrett?”
+741abd4267c6	Użyte w oficjalnym motywie pulpitu Thief dla Windows #.
+# --- vault/09_unused_voices_20_supernatural_undead.json
+b0ed34867010	Zjawa: podejrzliwość
+8d0f396d39a0	Dziwny, alternatywny odgłos podejrzliwej zjawy.
+1de9b93702ad	Zjawa: poziom czujności # (#)
+3febc7ec351f	Niewykorzystany odgłos atakującej zjawy.
+92e646481b84	Tajemniczy głos: „Kto zechce ukraść me serce...”
+506a69937ed6	Pierwotnie miało być użyte w Kościelisku przy Sercu Mistyka, ale ostatecznie nie zostało wykorzystane. {line}
+a1c3a965f63f	Tajemniczy głos: „Dziękuję ci, nieznajomy.”
+2d19ca6e3e61	Miało zabrzmieć po złożeniu złotego szkieletu, ale zostało wyłączone. Przywrócone w remasterze.
+5a2f746f81b1	Kamienna twarz: złowieszczy śmiech
+e757597a9fb6	Po ostrzeżeniu Garretta, by trzymał się z dala od jej twarzy, rozlegał się złowieszczy śmiech po pułapce, który najwyraźniej nie został wykorzystany.
+3476f82716fc	Oko: „Jestem Okiem”.
+0b12900aba0b	Przemowa Oka o tym, czym jest. Najwyraźniej nigdy nie użyta w ostatecznej wersji gry.
+8a9d910811a5	Oko: „Biedny Murus, wciąż ze mną walczy...”
+8418be738ff5	Kwestia o tym, jak Murus wciąż walczy z Okiem.
+b4f970d1770c	Oko: „Panie! Uważaj! Coś jest nie tak!”
+aea71218c395	Wyłączona kwestia Oka, która miała paść w komnacie rytuału.
+bddafda19770	Zombie: spokój (#)
+332c1ddf685b	Niewykorzystane jęki zombie – poziom # (spokój)
+74e79d4ac7f8	Zombie: uwaga (#)
+5c912b5b12bc	Niewykorzystane jęki zombie – poziom # (podejrzliwość)
+12bf7b701f19	Zombie: śmierć (#)
+115cd1227327	Niewykorzystany odgłos umierającego zombie.
+8c449e843435	Zombie: trafienie przy niskim zdrowiu (#)
+850213250758	Niewykorzystany odgłos zombie „trafienie przy niskim zdrowiu”.
+# --- vault/09_unused_voices_21_animals_creatures.json
+5500cbe920c7	Bełkotliwiec: atak wręcz (#)
+81fc2d789c97	W ostatecznej wersji gry bełkotliwce nie atakują wręcz, ale dźwięki do tego wciąż są w plikach gry.
+f992314df877	Żaba: trafienie przy wysokim zdrowiu (#)
+56c8f3ed3f79	Żaba ma dźwięki otrzymywania obrażeń, których nie da się usłyszeć w grze, bo ma bardzo mało zdrowia i wybucha przy każdych obrażeniach.
+# --- vault/09_unused_voices_22_test_voices.json
+685fe2183a46	Poziom #
+2bb7e4c966e9	Tych kwestii używano do łatwego testowania poziomów czujności SI w grze.
+eedb8f26448c	Poziom # – sprawdzanie
+8f37dbce4f04	Atak
+996b2523e117	Atak – N.F.
+81b1a9f41e7b	Atak – przegrana
+b16551338696	Atak – przegrana – N.F.
+95b0c95e08e9	Atak – wygrana
+62cc5f39e1fc	Atak – wygrana – N.F.
+0325c9142972	Powrót do #
+ebdb39621ab6	Zostałem zablokowany
+284e52d9fb03	Zostałem zablokowany – N.F.
+ce3c47f1493a	Wykryto blok
+8c58e13a4eaf	Wykryto blok – N.F.
+1cc3747f57ec	Cicha śmierć
+9b42798ab464	Głośna śmierć
+5d28874357c9	Znaleziono ciało
+cbc9dd7c25ac	Znaleziono dużą anomalię
+6b3ed7022457	Znaleziono brak
+c78478c42c89	Poza zasięgiem
+5a2beb926293	Znaleziono włamanie
+44855fb17898	Znaleziono drobną anomalię
+09414896ed50	Trafiony! Zasadzka!
+1aa0b03e1d7b	Trafiony! Zasadzka! – N.F.
+2ae599c20812	Uff! Trafienie przy wysokim zdrowiu
+8268e15fc44d	Uff! Trafienie przy wysokim zdrowiu – N.F.
+f68defcd16a1	Au! Trafienie przy niskim zdrowiu
+26d60aa2ecd9	Au! Trafienie przy niskim zdrowiu – N.F.
+dbac18652575	Trafiony! Bez obrażeń
+3586b1aa0191	Utracono kontakt
+4e68c407685b	Reakcja: alarm
+b4924e2c50c8	Reakcja: alarm – N.F.
+a8cfc914716f	Niedawno: ciało
+b443bbddb31b	Reakcja: szarża
+61381e9faa37	Reakcja: szarża – N.F.
+bbe7c8249418	Niedawno: intruz
+15f97ffb9fc5	Niedawno: brak
+f294c3e120bb	Niedawno: inne
+a07ec3acb912	Reakcja: ???
+7b26a3e6cd1b	Reakcja: strzał
+dd43b59ee118	Sen
+27cf5926a9cf	Wypatrzenie gracza
+336b25028d62	Wypatrzenie gracza – niesie ciało
+82da88bd68b7	Wypatrzenie gracza – N.F.
+89b5039c03d7	Wypatrzenie gracza – N.F. – ponowne namierzenie
+7848f6170635	Udany blok
+da9cbab5da3b	Udany blok – N.F.
+9ebdc045af11	Udane trafienie
+efe4b66af81a	Udane trafienie – N.F.
+abac12c604f3	Do poziomu #
+ee8e64d7c7e7	Do poziomu # – N.F.
+1f57136655bc	Do poziomu # – wykrycie dźwięku
+4ede0544c79d	Do poziomu # – wykrycie dźwięku – N.F.
+7a624e384951	Do poziomu # – wykrycie wzrokiem
+3cd412d3777e	Do poziomu # – wykrycie wzrokiem – N.F.
+0b355c419d33	Reakcja: ostrzeżenie
+75ff0214aea4	Reakcja: ostrzeżenie #
+6a3cff479dd3	Reakcja: ostatnie ostrzeżenie
+# --- vault/defs.json
+17c9664b6672	Skarbiec Thief #.# – zbudowany przez Salecka z materiałów od wspaniałych twórców Thief i społeczności!
+2eda3142cc82	Szkice koncepcyjne / grafiki
+b6f59f08fd6d	Postacie
+b4e887c839cb	Zbiór grafik stworzonych w trakcie produkcji i po premierze.
+f32d0645a833	Broń
+acba2ad734e7	Zbiór koncepcji broni z różnych źródeł.
+abb7fb208087	Otoczenie i grafiki
+86fa51d33091	Zbiór pozostałych szkiców i lokacji.
+c0480c218cd9	Menu i interfejs
+963964b1a30c	Dawny interfejs
+37b122d01931	Zbiór oryginalnych i niewykorzystanych grafik menu.
+96195cabfea7	Książki, mapy i teksty
+3c9309e97a60	Zbiór oryginalnych i niewykorzystanych grafik książek, map i tekstów do czytania.
+0f7ce0882002	Wydania pudełkowe
+18bc5956dbf1	USA
+f00df36a903d	Amerykańskie wydanie Thief: The Dark Project i Thief Gold.
+7770d04c7bfb	Wielka Brytania
+9045602523c8	Brytyjskie wydanie Thief: The Dark Project i Thief Gold.
+26d20dde3287	Inne kraje
+52b2cae40b20	Wydania Thief: The Dark Project i Thief Gold z innych krajów.
+74cb13a4f52b	Zrzuty ekranu sprzed premiery
+8f9ab75d2a02	Bardzo wczesne
+acd8c0d8248c	Zbiór obrazów z bardzo wczesnego etapu produkcji.
+fe4a84952cff	Wczesne
+9cd5acb03ee7	Zbiór obrazów z późniejszego etapu produkcji.
+82c465f1fd81	Thief Gold
+db40fe341079	Niewielki zbiór wczesnych obrazów poziomów Thief Gold.
+f87ce955d742	Materiały promocyjne
+d67b5838bb3c	Reklamy
+53d1c4048036	Zbiór reklam gry.
+09e871c98fef	Obrazy
+304fae4f2653	Zbiór obrazów promocyjnych gry.
+d73d919dab8d	Ulotki handlowe
+73302e0b6411	Zbiór ulotek handlowych gry.
+c3cc9630ef4d	Dokumenty, instrukcje i skany
+beb86d56202c	Zapowiedzi
+4a3b4a159c6d	Zapowiedzi gry z różnych czasopism.
+b83c4cdafef5	Recenzje
+af8cda879e82	Recenzje gry z różnych czasopism.
+9d20cd4e4010	Wywiady
+588a15586d06	Wywiady o tworzeniu Thief.
+de259f6ba1e9	Retrospektywy
+333886fae9ad	Spojrzenie wstecz na tworzenie Thief: The Dark Project.
+5de7bd954e3f	Poradniki Prima
+0f3da5d6f563	Oficjalny poradnik Prima do gry z roku #.
+0b78ac5827cd	Solucje
+36b36cd10a68	Solucje gry publikowane w prasie
+56b71e89fb10	Filmy
+a18a26448741	Filmy i zwiastuny sprzed premiery
+c24a99d7f021	Zbiór filmów i zwiastunów gry, w tym nagrania sprzed premiery i filmy demonstracyjne.
+aac989a85040	Angielskie przerywniki z Thief: The Dark Project
+cb4743a90dbb	Oryginalny Thief: The Dark Project nie zawierał „misji z wersji Gold”, więc niektóre przerywniki w tej wersji były inne. Oto ich zbiór.
+4e2652c45146	Angielskie przerywniki z Thief Gold
+50bde8f424b3	Oryginalne angielskie przerywniki z Thief Gold.
+0fa8da7678b0	Niemieckie przerywniki z Thief Gold
+978aa77a2855	Oryginalne niemieckie przerywniki z Thief Gold.
+2615984d2e9d	Francuskie przerywniki z Thief: The Dark Project
+2a5dc15aee49	Oryginalne francuskie przerywniki z Thief: The Dark Project.
+8f59108d6b39	Polskie przerywniki z Thief: The Dark Project
+939350ed21f2	Oryginalne polskie przerywniki z Thief: The Dark Project.
+c2cf195ab574	„Cutscene Zero” autorstwa Daniela Throna
+4db24b1a2562	Film fanowski jednego z twórców oryginału. Udostępnił Daniel Thron.
+5f2cbd107037	Różne
+1af22bf27f48	Zbiór różności
+ac283d9e4543	Zbiór różnych materiałów związanych z grą.
+50a48872f805	Bardzo rzadkie lub niewykorzystane nagrania głosu
+1fa1395156af	Garrett
+05449c9fe2bf	Zbiór niewykorzystanych kwestii Garretta z plików gry. Niektóre mogły zostać użyte w remasterze.
+4c2919eea965	Strażnik #
+c34e248923c6	Zbiór różnych niewykorzystanych kwestii strażników z plików gry. Niektóre mogły zostać użyte w remasterze.
+2b8cccfc059d	Zbiór różnych rzadkich i niewykorzystanych kwestii strażnika z plików gry. Niektóre mogły zostać użyte w remasterze.
+e6e8d3dde609	Młot #
+a4c8cddf93cd	Zbiór różnych rzadkich i niewykorzystanych kwestii Młotodzierżców z plików gry. Niektóre mogły zostać użyte w remasterze.
+99dc309e44d5	Służący
+19cc2e3a82e1	Zbiór różnych rzadkich i niewykorzystanych kwestii służącego z plików gry.
+c9ecc06b855b	Służąca
+6700179bd8dd	Zbiór różnych rzadkich i niewykorzystanych kwestii służącej z plików gry.
+549f44f99385	Złodziej #
+a667fe7b3b90	Zbiór różnych rzadkich i niewykorzystanych kwestii złodziei z plików gry.
+6e3965b983d1	Mag #
+35dab2aca03b	Zbiór różnych rzadkich i niewykorzystanych kwestii magów z plików gry.
+b6dff618ea4a	Mężczyzna w operze
+d354da8f0126	Zbiór różnych rzadkich i niewykorzystanych kwestii mężczyzny w operze z plików gry.
+4f3de310559a	Kobieta w operze
+fab9f89d3656	Zbiór różnych rzadkich i niewykorzystanych kwestii kobiety w operze z plików gry.
+44217afe6968	Małpia bestia #
+9e029a20c6f4	Zbiór różnych rzadkich i niewykorzystanych kwestii małpiej bestii z plików gry.
+82255cc09cc3	Rozmowy postaci
+689b3b7d8980	Zbiór wielu rzadkich i niewykorzystanych rozmów z plików gry.
+495d121575b0	Inne postacie
+215824cbf402	Zbiór różnych rzadkich i niewykorzystanych kwestii innych postaci z plików gry.
+b862f716e235	Nadprzyrodzone / nieumarli
+32cb54fab654	Zbiór różnych rzadkich i niewykorzystanych dźwięków z bardziej upiornych zakątków plików gry.
+2e217c603eed	Zwierzęta / stworzenia
+f26d69242e67	Nie mówią, ale mają kilka rzadkich i niewykorzystanych dźwięków.
+cb85402c30a7	Głosy testowe

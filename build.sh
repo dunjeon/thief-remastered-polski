@@ -5,7 +5,8 @@
 #   ./build.sh                 # game in the default Steam folder
 #   THIEF_DIR=/path ./build.sh # game elsewhere
 #
-# Needs: python3, 7z, and an unmodified copy of the game's English text + cutscene subtitles
+# Needs: python3 with numpy and Pillow, 7z, and an unmodified copy of the game's English text,
+# cutscene subtitles and Vault
 # (read from your own game install; nothing from the game is stored in this repository).
 set -e
 cd "$(dirname "$0")"
@@ -31,5 +32,14 @@ python3 -I apply_overrides.py "$T/base_pt.txt" "${OVR[@]}" patch/localization/lo
 #    -> patch/movies/*_pt.srt (timings from the game's English/French files)
 python3 -I srt_tool.py build "$G/movies" srt_work patch/movies | grep -v ' cues -> ' || true
 
-# 4. Installer package
+# 4. The Vault (in-game museum): Polish vault/*.json from the game's English ones
+#    (unused-voice lines reuse the Polish subtitles from step 2)
+rm -rf patch/vault
+python3 -I vault_tool.py build "$G/t1vault.kpf" patch/localization/loc_portuguese.txt \
+    subs_work/loc_english_ref.txt translations/vault_pl.tsv patch
+
+# 5. Start-up photosensitivity warning screen (gfx/warn_brazport_*.dds, built from the game's own)
+[ -f patch/gfx/warn_brazport_2160.dds ] || python3 -I warn_tool.py "$G/base.kpf" patch
+
+# 6. Installer package
 bash build_dist.sh

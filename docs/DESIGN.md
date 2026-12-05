@@ -55,7 +55,9 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
 | Voice subtitles | 4,253 lines, ~28,500 words | `translations/subs_pl.txt` |
 | Tarnished Mirror (missions 21–24) books and goals, other added books | ~7,600 words | `translations/books_pl.txt` |
 | Remaster menus, options, achievements, hints | 790 entries, ~2,400 words | `translations/menus_pl.txt` |
-| Cutscenes and briefings | 27 files, 397 cues, ~4,000 words | `srt_work/done/*.tsv` |
+| Cutscenes and briefings | 27 files, 499 cues | `srt_work/done/*.tsv` |
+| The Vault (in-game museum) | 1,197 strings | `translations/vault_pl.tsv` |
+| Start-up photosensitivity warning | 1 screen | `warn_tool.py` |
 
 **Conventions**
 
@@ -92,7 +94,18 @@ About 57,000 words of game text are Polish; roughly 40,000 of them were translat
 2. Start from `translations/base_pl.txt`, set id `pt` and weight `600`.
 3. `apply_overrides.py` layers `menus_pl.txt`, `fixes_pl.txt`, `subs_pl.txt`, `books_pl.txt` and, if present, `review_fixes_pl.txt`, in that order. It checks that `{}` and `%d` placeholders match the English. Output: `patch/localization/loc_portuguese.txt` (5,218 overrides).
 4. `srt_tool.py build` turns `srt_work/done/*.tsv` into `patch/movies/*_pt.srt`, using the source cue timings. It fails if any cue is missing.
-5. `build_dist.sh` copies both into the installer's `dane/` folder and packs `dist/Thief-Polski.zip`.
+   Briefing videos open with a Keeper quote drawn into the picture; the English `.srt` has no cue for it, but the other
+   official languages do. These cues are found as French cues that overlap no English cue (`frN` keys in the TSVs), and
+   `@start --> end` keys add cues that exist in no language (the *Tarnished Mirror* title card).
+5. `vault_tool.py build` writes `patch/vault/*.json`: the game's English Vault JSON with titles and descriptions
+   from `translations/vault_pl.tsv`, keyed by a SHA-1 of the English text so the repository holds no English game text
+   (`vault_tool.py export … <out.tsv> translations/vault_pl.tsv` lists key, English and Polish side by side). If the
+   game is already patched, the English JSON is read from the installer's backup. Numbers are `#` placeholders, so one entry covers "Chapter 1…12"; quoted
+   unused-voice lines are taken from the Polish voice subtitles by sound file name.
+6. `warn_tool.py` builds `patch/gfx/warn_brazport_{720,2160}.dds`: the background is the per-pixel minimum of the nine
+   official warning screens (which removes their text), the Polish text is set in the game's MarcellusSC font, and
+   `bc7.py` encodes it as BC7 with the original header and mip chain.
+7. `build_dist.sh` copies everything into the installer's `dane/` folder and packs `dist/Thief-Polski.zip`.
 
 The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 
@@ -100,6 +113,8 @@ The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 | --- | --- |
 | `subs_tool.py` | Export subtitles per speaker to work files, merge translations back to every matching key |
 | `srt_tool.py` | Export cutscene cues to work files, build `.srt` files |
+| `vault_tool.py` | Export untranslated Vault strings, build the Polish Vault JSON |
+| `warn_tool.py`, `bc7.py` | Build the Polish warning screen as BC7 DDS |
 | `check_subs.py` | Automated subtitle checks |
 | `review_sheet.py` | Make the reviewer sheet, import reviewers' corrections |
 
@@ -118,15 +133,20 @@ Two installers with identical behaviour share one backup folder, so either can u
 
 1. Refuse if the game is running or there is less than ~650 MB free.
 2. Back up the original Portuguese text, subtitles and config into `<game>/polski_kopia_zapasowa`. This happens only while the archive is still unpatched, so the backup always holds true originals.
-3. Write the Polish text and 7 book fonts into `base.kpf`.
+3. Write the Polish text, 7 book fonts and the Polish warning screen into `base.kpf` (replacing `warn_brazport_*`;
+   the Portuguese originals are backed up separately, so upgrading from an older patch version also backs them up).
 4. Copy the 27 subtitle files.
-5. Set the language to Polski.
+5. Translate the Vault: its JSON entries are the last ones in the ~2 GB `t1vault.kpf`, so the installer backs up the
+   original bytes from the first JSON entry to the end (~0.5 MB, `skarbiec_koniec.bin` + offset/size in
+   `skarbiec_koniec.txt`) and rewrites only that tail and the central directory in place. If `defs.json` is neither the
+   original English nor ours, another mod changed the Vault and it is left alone.
+6. Set the language to Polski.
 
 Running it again changes nothing. All messages are shown in Polish with an English line under each.
 
-**Restore:** put back the original text, remove the added fonts, restore the subtitles and the previous language, then delete the backup folder.
+**Restore:** put back the original text and warning screen, remove the added fonts, write the original tail back into `t1vault.kpf` (byte-identical), restore the subtitles and the previous language, then delete the backup folder.
 
-**Testing:** in a sandbox copy, install, repeat install, restore to a byte-identical archive, and cross-restores both ways all passed. The Windows script was run under PowerShell 7 on Linux; it has not yet run on a real Windows PC.
+**Testing:** in a sandbox copy, install, repeat install, restore to a byte-identical archive, and cross-restores both ways all passed. The Windows script was run under PowerShell 7 on Linux; it has not yet run on a real Windows PC. The Vault and warning-screen changes were tested with the Linux installer (install, repeat, upgrade from the previous version, restore: `t1vault.kpf` byte-identical, `base.kpf` same entries and contents); the Windows Vault code (C# compiled by `Add-Type`) was compiled with the .NET SDK at C# 5 and writes the same bytes as the Python installer, but the PowerShell script as a whole has not been rerun.
 
 ## Quality checks and review
 
@@ -154,6 +174,8 @@ The main open risk is an untested run on real Windows.
 
 - Portuguese is unavailable while the patch is installed.
 - Voices stay English.
+- Text drawn into the videos (place names on the briefing maps, credits) stays English in every official language; translating it would mean re-encoding the videos.
+- The Vault has one language, so with the patch installed it is Polish whatever language is selected.
 - Every Steam update or file verification removes the patch; the user reruns the installer.
 - The base language file `translations/base_pl.txt` is not included in this repository, so building the installer requires obtaining it separately.
 
@@ -168,7 +190,8 @@ The main open risk is an untested run on real Windows.
 **Open items**
 
 - [ ] In-game check of Polish letters in books and scrolls
-- [ ] In-game check of cutscene subtitles (letters, line length)
+- [ ] In-game check of cutscene subtitles (letters, line length), including the briefing quotes
+- [ ] In-game check of the Vault (Polish letters in its font, text length) and of the warning screen
 - [ ] First install on a real Windows PC
 - [ ] Collect the review sheet from Polish reviewers and import fixes
 

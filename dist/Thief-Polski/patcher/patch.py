@@ -7,7 +7,7 @@
 The translation uses the game's Portuguese language slot (the game has a fixed language list),
 so after installing choose  Options > Language > Polski.
 """
-import glob, os, re, shutil, subprocess, sys, tempfile, zipfile
+import glob, os, re, shutil, struct, subprocess, sys, tempfile, zipfile, zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(os.path.dirname(HERE), 'dane')
@@ -15,7 +15,11 @@ GAME_NAME = 'Thief The Dark Project Remastered'
 STEAM_APPID = '4200960'
 LOC = 'localization/loc_portuguese.txt'
 BACKUP = 'polski_kopia_zapasowa'
-MAPLIST = 'mapy_dodane.txt'             # map files we added under <game>/res          # folder inside the game dir
+MAPLIST = 'mapy_dodane.txt'             # map files we added under <game>/res
+WARN = ('gfx/warn_brazport_720.dds', 'gfx/warn_brazport_2160.dds')   # start-up warning screen
+VAULT_KPF = 't1vault.kpf'               # the Vault (museum); its text is in vault/*.json
+VAULT_TAIL = 'skarbiec_koniec.bin'      # original end of t1vault.kpf (from the first JSON entry)
+VAULT_META = 'skarbiec_koniec.txt'      # "<offset> <original size>" of that backup
 
 def say(pl, en):
     print(f'{pl}\n  ({en})')
@@ -93,17 +97,20 @@ def rewrite_kpf(kpf, replace, remove=()):
     os.close(fd)
     try:
         with zipfile.ZipFile(kpf) as zin, zipfile.ZipFile(tmp, 'w', allowZip64=True) as zout:
-            names = set()
-            for info in zin.infolist():
-                if info.filename in replace or info.filename in remove:
+            for info in zin.infolist():      # same order as the original, so a restore is byte-identical
+                if info.filename in remove:
                     continue
-                names.add(info.filename)
                 ni = zipfile.ZipInfo(info.filename, info.date_time)
                 ni.compress_type, ni.external_attr = info.compress_type, info.external_attr
+                if info.filename in replace:
+                    zout.writestr(ni, replace[info.filename], info.compress_type)
+                    continue
                 with zin.open(info) as src, zout.open(ni, 'w', force_zip64=info.file_size > 0x7fffffff) as dst:
                     shutil.copyfileobj(src, dst, 1 << 20)
-            for name, data in replace.items():
-                zout.writestr(zipfile.ZipInfo(name, (2026, 12, 4, 0, 0, 0)), data, zipfile.ZIP_DEFLATED)
+            have = set(zin.namelist())
+            for name, data in replace.items():   # entries the archive did not have (book fonts)
+                if name not in have:
+                    zout.writestr(zipfile.ZipInfo(name, (2026, 12, 4, 0, 0, 0)), data, zipfile.ZIP_DEFLATED)
         with zipfile.ZipFile(tmp) as z:
             if z.testzip() is not None:
                 raise RuntimeError('archive test failed')
@@ -119,6 +126,125 @@ def data_files(sub):
             full = os.path.join(dp, f)
             yield os.path.relpath(full, DATA).replace(os.sep, '/'), full
 
+# ---------- the Vault (t1vault.kpf, ~2 GB) ----------
+# The Vault JSON files are the last entries of t1vault.kpf, so only the end of the archive is
+# rewritten in place: the original bytes from the first JSON entry onwards (~0.5 MB) are backed up,
+# then the JSON entries and the central directory are written anew. Restoring writes the backed-up
+# bytes back, which gives a byte-identical archive.
+def central_directory(path):
+    """[(name, local header offset, raw central record)], in directory order."""
+    size = os.path.getsize(path)
+    with open(path, 'rb') as f:
+        f.seek(max(0, size - 65557))
+        buf = f.read()
+        i = buf.rfind(b'PK\x05\x06')
+        if i < 0:
+            raise RuntimeError('not a zip archive')
+        n, cd_size, cd_off = struct.unpack('<HLL', buf[i + 10:i + 20])
+        if n == 0xFFFF or cd_off == 0xFFFFFFFF:
+            raise RuntimeError('ZIP64 archives are not supported')
+        f.seek(cd_off)
+        cd = f.read(cd_size)
+    recs, p = [], 0
+    while p < len(cd):
+        if cd[p:p + 4] != b'PK\x01\x02':
+            raise RuntimeError('damaged central directory')
+        nlen, elen, clen = struct.unpack('<3H', cd[p + 28:p + 34])
+        off = struct.unpack('<L', cd[p + 42:p + 46])[0]
+        rl = 46 + nlen + elen + clen
+        recs.append((cd[p + 46:p + 46 + nlen].decode('utf-8', 'replace'), off, cd[p:p + rl]))
+        p += rl
+    return recs
+
+def vault_state(kpf):
+    """'en' (original), 'pl' (ours) or 'other' (changed by something else)."""
+    with zipfile.ZipFile(kpf) as z:
+        d = z.read('vault/defs.json')
+    if b'Concept Art / General Art' in d:
+        return 'en'
+    if 'Szkice koncepcyjne'.encode() in d:
+        return 'pl'
+    return 'other'
+
+def write_vault_tail(kpf, files):
+    """Replace the entries in `files` (name -> bytes); all of them must be at the end of the archive."""
+    recs = central_directory(kpf)
+    cut = min(off for name, off, _ in recs if name in files)
+    tail = sorted((r for r in recs if r[1] >= cut), key=lambda r: r[1])
+    with zipfile.ZipFile(kpf) as z:
+        data = {name: files[name] if name in files else z.read(name) for name, _, _ in tail}
+    body, newrec, pos = bytearray(), {}, cut
+    for name, _, raw in tail:
+        b, nb = data[name], name.encode()
+        tm, dt = struct.unpack('<HH', raw[12:16])
+        ext = struct.unpack('<L', raw[38:42])[0]
+        crc = zlib.crc32(b) & 0xFFFFFFFF
+        body += struct.pack('<4s5H3L2H', b'PK\x03\x04', 20, 0, 0, tm, dt, crc, len(b), len(b), len(nb), 0) + nb + b
+        newrec[name] = struct.pack('<4s6H3L5HLL', b'PK\x01\x02', 20, 20, 0, 0, tm, dt, crc, len(b), len(b),
+                                   len(nb), 0, 0, 0, 0, ext, pos) + nb
+        pos = cut + len(body)
+    cd = b''.join(newrec.get(name, raw) if off >= cut else raw for name, off, raw in recs)
+    eocd = struct.pack('<4s4H2LH', b'PK\x05\x06', 0, 0, len(recs), len(recs), len(cd), pos, 0)
+    with open(kpf, 'r+b') as f:
+        f.seek(cut)
+        f.write(bytes(body) + cd + eocd)
+        f.truncate()
+    with zipfile.ZipFile(kpf) as z:                       # check what we wrote
+        for name in files:
+            if z.read(name) != files[name]:
+                raise RuntimeError('vault check failed: ' + name)
+
+def install_vault(game, bdir):
+    kpf = os.path.join(game, VAULT_KPF)
+    files = {name: open(p, 'rb').read() for name, p in data_files('vault')}
+    if not files or not os.path.isfile(kpf):
+        return
+    state = vault_state(kpf)
+    if state == 'other':
+        say('Skarbiec (muzeum) zmienił inny mod – pomijam jego tłumaczenie.',
+            'The Vault (museum) was changed by another mod - skipping its translation.')
+        return
+    with zipfile.ZipFile(kpf) as z:
+        if state == 'pl' and all(z.read(n) == b for n, b in files.items()):
+            say('Skarbiec jest już aktualny.', 'The Vault is already up to date.')
+            return
+    tailf, metaf = os.path.join(bdir, VAULT_TAIL), os.path.join(bdir, VAULT_META)
+    if state == 'en':                                     # back up the original end of the archive
+        recs = central_directory(kpf)
+        cut = min(off for name, off, _ in recs if name in files)
+        size = os.path.getsize(kpf)
+        with open(kpf, 'rb') as f:
+            f.seek(cut)
+            tail = f.read()
+        with open(tailf, 'wb') as f:
+            f.write(tail); f.flush(); os.fsync(f.fileno())
+        open(metaf, 'w').write(f'{cut} {size}')
+    elif not os.path.isfile(tailf):
+        fail('Skarbiec jest już zmieniony, a brak kopii zapasowej. Sprawdź spójność plików w Steam i zainstaluj ponownie.',
+             'The Vault is already changed and there is no backup. Verify the game files in Steam and install again.')
+    write_vault_tail(kpf, files)
+    say('Skarbiec (muzeum) przetłumaczony.', 'The Vault (museum) translated.')
+
+def restore_vault(game, bdir):
+    kpf = os.path.join(game, VAULT_KPF)
+    tailf, metaf = os.path.join(bdir, VAULT_TAIL), os.path.join(bdir, VAULT_META)
+    if not (os.path.isfile(tailf) and os.path.isfile(metaf) and os.path.isfile(kpf)):
+        return
+    if vault_state(kpf) != 'pl':                          # e.g. Steam already put the original back
+        return
+    cut, size = (int(x) for x in open(metaf).read().split())
+    tail = open(tailf, 'rb').read()
+    if cut + len(tail) != size:
+        fail('Uszkodzona kopia zapasowa Skarbca.', 'The Vault backup is damaged.')
+    with open(kpf, 'r+b') as f:
+        f.seek(cut)
+        f.write(tail)
+        f.truncate()
+    if vault_state(kpf) != 'en':
+        fail('Nie udało się przywrócić Skarbca. Sprawdź spójność plików w Steam.',
+             'Could not restore the Vault. Verify the game files in Steam.')
+    say('Przywrócono oryginalny Skarbiec.', 'Original Vault restored.')
+
 # ---------- install / restore ----------
 def install(game):
     kpf = os.path.join(game, 'base.kpf')
@@ -131,12 +257,19 @@ def install(game):
         existing = set(z.namelist())
     new_loc = open(os.path.join(DATA, LOC), 'rb').read()
     fonts = {name: open(p, 'rb').read() for name, p in data_files('books')}
+    fonts.update({name: open(p, 'rb').read() for name, p in data_files('gfx')})   # warning screen
 
     # back up the original Portuguese text (only if the archive is not already patched)
     if b'name = "Polski"' not in cur:
         open(os.path.join(bdir, 'loc_portuguese.txt'), 'wb').write(cur)
         open(os.path.join(bdir, 'fonty_dodane.txt'), 'w').write('\n'.join(n for n in fonts if n not in existing))
     with zipfile.ZipFile(kpf) as z:
+        # original Portuguese warning screen (added in a later version: backed up on its own)
+        for n in WARN:
+            b = os.path.join(bdir, *n.split('/'))
+            if n in existing and n in fonts and not os.path.isfile(b) and z.read(n) != fonts[n]:
+                os.makedirs(os.path.dirname(b), exist_ok=True)
+                open(b, 'wb').write(z.read(n))
         same = cur == new_loc and all(n in existing and z.read(n) == d for n, d in fonts.items())
     if same:
         say('base.kpf jest już aktualny.', 'base.kpf is already up to date.')
@@ -183,6 +316,9 @@ def install(game):
     open(listf, 'w').write('\n'.join(sorted(added)))
     say(f'Mapy misji: zaktualizowano {n} plików.', f'Mission maps: {n} file(s) updated.')
 
+    # the Vault (in-game museum)
+    install_vault(game, bdir)
+
     # select the language
     for cfg in config_files(game):
         t = open(cfg, encoding='utf-8', errors='replace').read()
@@ -207,8 +343,14 @@ def restore(game):
     af = os.path.join(bdir, 'fonty_dodane.txt')
     if os.path.isfile(af):
         added = [l for l in open(af).read().split('\n') if l]
+    put_back = {LOC: open(orig, 'rb').read()}
+    for n in WARN:                                        # original warning screen
+        b = os.path.join(bdir, *n.split('/'))
+        if os.path.isfile(b):
+            put_back[n] = open(b, 'rb').read()
     say('Przywracam oryginalny base.kpf...', 'Restoring original base.kpf...')
-    rewrite_kpf(kpf, {LOC: open(orig, 'rb').read()}, remove=set(added))
+    rewrite_kpf(kpf, put_back, remove=set(added))
+    restore_vault(game, bdir)
     n = 0
     mdir = os.path.join(bdir, 'movies')
     for dp, _, fs in os.walk(mdir):

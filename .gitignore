@@ -17,6 +17,9 @@ patch/
 dist/*.zip
 dist/Thief-Polski/dane/localization/
 dist/Thief-Polski/dane/movies/
+dist/Thief-Polski/dane/vault/
+dist/Thief-Polski/dane/gfx/
+vault_work/
 
 # Superseded tools from before the installer existed
 /patcher/
@@ -37,3 +40,4 @@ translations/base_pl.txt
 # Downloaded third-party files (maps) - fetched by build_dist.sh
 cache/
 dist/Thief-Polski/dane/res/
+.sandbox/

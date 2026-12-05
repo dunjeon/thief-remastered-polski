@@ -22,9 +22,12 @@ with an installer for Windows and Linux / Steam Deck.
 | Menu, opcje, osiągnięcia, podpowiedzi | ✅ gotowe |
 | Napisy do dialogów (4253 kwestie) | ✅ gotowe |
 | Książki, listy, zwoje, zadania misji, nazwy przedmiotów | ✅ gotowe, także misje 21–24 |
-| Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” |
+| Napisy w filmach i odprawach (27 filmów) | ✅ gotowe, także kampania „Zmatowiałe Zwierciadło” i cytaty wyświetlane na początku odpraw |
+| Skarbiec (muzeum w menu: opisy grafik, nagrań i filmów) | ✅ gotowe |
+| Ekran ostrzeżenia o nadwrażliwości na światło (przy starcie gry) | ✅ gotowe |
 | Polskie litery w czcionkach książek | ✅ gotowe |
 | Głosy | ❌ pozostają angielskie |
+| Napisy wtopione w obraz filmów (np. nazwy miejsc na mapach w odprawach) | ❌ pozostają angielskie (są częścią nagrania wideo) |
 | Napisy na mapach misji | ✅ polskie mapy od [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (misje 1–7, 10–13, 15–18; mapy misji 8, 9 i 14 nie mają napisów) |
 
 #### Jak to wygląda w grze
@@ -149,6 +152,8 @@ miejsce języka portugalskiego (Brazylia). Dopóki łatka jest zainstalowana, po
 ### Co dokładnie robi instalator
 
 - podmienia tekst języka portugalskiego w pliku `base.kpf` i dodaje 7 czcionek do książek z polskimi literami,
+- podmienia w `base.kpf` portugalski ekran ostrzeżenia wyświetlany przy starcie gry na polski,
+- podmienia opisy Skarbca na końcu pliku `t1vault.kpf` (zmieniany jest tylko ok. 0,5 MB na końcu pliku; Skarbiec ma jedną wersję językową, więc po instalacji jest po polsku niezależnie od wybranego języka),
 - podmienia 27 plików napisów `*_pt.srt` w folderze `movies`,
 - ustawia język gry na Polski,
 - **oryginały zapisuje** w folderze `polski_kopia_zapasowa` w folderze gry
@@ -192,9 +197,12 @@ Wszystkie znaki towarowe należą do ich właścicieli.
 | Menus, options, achievements, hints | ✅ done |
 | Voice subtitles (4,253 lines) | ✅ done |
 | Books, letters, scrolls, objectives, item names | ✅ done, including missions 21–24 |
-| Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* |
+| Cutscene and briefing subtitles (27 videos) | ✅ done, including *The Tarnished Mirror* and the quotes shown at the start of briefings |
+| The Vault (museum in the menu: descriptions of art, recordings and videos) | ✅ done |
+| Photosensitivity warning screen (at game start) | ✅ done |
 | Polish letters in book fonts | ✅ done |
 | Voices | ❌ stay English |
+| Text drawn into the videos (e.g. place names on briefing maps) | ❌ stays English (part of the video itself) |
 | Lettering on mission maps | ✅ Polish maps by [raven4444](https://github.com/raven4444/thief-tdp-remastered-pl) (missions 1–7, 10–13, 15–18; the maps of missions 8, 9 and 14 have no lettering) |
 
 #### What it looks like in game
@@ -298,6 +306,9 @@ Portuguese (Brazil) slot. Portuguese is unavailable while the patch is installed
 ### What the installer changes
 
 - Replaces the Portuguese text inside `base.kpf` and adds 7 book-font definitions with Polish letters.
+- Replaces the Portuguese start-up warning screen inside `base.kpf` with a Polish one.
+- Replaces the Vault descriptions at the end of `t1vault.kpf` (only about 0.5 MB at the end of the file is rewritten;
+  the Vault has a single language, so it is Polish whatever language is selected).
 - Replaces the 27 `movies/*_pt.srt` subtitle files.
 - Sets the game language to Polski.
 - **Backs up the originals** to `polski_kopia_zapasowa` in the game folder. Both installers share this folder,
