@@ -1,8 +1,5 @@
 # Game files and backups - never commit (copyrighted, large)
 *.kpf
-*.kpf.orig
-movies_orig/
-old_font_mod/
 subs_work/loc_english_ref.txt
 # Exception: the installer's book-font definitions are our own small text files
 !dist/Thief-Polski/dane/books/**
@@ -22,17 +19,10 @@ dist/Thief-Polski/dane/gfx/
 dist/Thief-Polski/dane/fonts/
 vault_work/
 
-# Superseded tools from before the installer existed
-/patcher/
-apply.sh
-restore.sh
-polish_test_*.kpf
-
 __pycache__/
 *.pyc
 
 # Generated reports containing game English text
-report.txt
 review/subtitle_checks.txt
 
 # Base Polish language file - not distributed in this repository
