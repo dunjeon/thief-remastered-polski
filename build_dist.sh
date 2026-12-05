@@ -34,5 +34,6 @@ unzip -q "$T/mods/thief_pl_mod.kpf" 'intrface/*' -d "$D/res"
 echo "maps: $(find "$D/res" -type f | wc -l) files"
 
 rm -f dist/Thief-Polski.zip
-(cd dist && 7z a -tzip -mcu=on Thief-Polski.zip Thief-Polski >/dev/null)
+find dist/Thief-Polski -name __pycache__ -prune -exec rm -rf {} +   # left by test runs of patch.py
+(cd dist && 7z a -tzip -mcu=on Thief-Polski.zip Thief-Polski '-xr!__pycache__' '-xr!*.pyc' >/dev/null)
 echo "dist/Thief-Polski.zip: $(du -h dist/Thief-Polski.zip | cut -f1)"
