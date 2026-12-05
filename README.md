@@ -42,25 +42,38 @@ with an installer for Windows and Linux / Steam Deck.
     <td align="center">✅ <em>Nazwy broni i strzał</em></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/list_cedryk.jpg" alt="List w grze po polsku, z polskimi literami"></td>
-    <td><img src="docs/screenshots/list_bafford.jpg" alt="Drugi list w grze po polsku"></td>
+    <td><img src="docs/screenshots/ksiazka_list.jpg" alt="List Cedryka w odręcznej czcionce gry z polskimi literami"></td>
+    <td><img src="docs/screenshots/ksiazka_kaligrafia.jpg" alt="Dziennik Młotodzierżcy w kaligraficznej czcionce gry z polskimi literami"></td>
   </tr>
   <tr>
-    <td align="center">✅ <em>Listy i książki, z polskimi literami w czcionce</em></td>
-    <td align="center">✅ <em>Listy i książki</em></td>
+    <td align="center">✅ <em>Listy: oryginalne pismo odręczne z polskimi literami</em></td>
+    <td align="center">✅ <em>Księgi: oryginalna kaligrafia z polskimi literami</em></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/napisy_film.jpg" alt="Polskie napisy w filmie wprowadzającym"></td>
-    <td><img src="docs/screenshots/mapa.jpg" alt="Mapa posiadłości Bafforda, parter, z polskimi napisami"></td>
+    <td><img src="docs/screenshots/mapa.jpg" alt="Mapa posiadłości Bafforda z polskimi napisami"></td>
   </tr>
   <tr>
     <td align="center">✅ <em>Napisy w filmach</em> (głos pozostaje angielski)</td>
-    <td align="center">✅ <em>Mapy misji z polskimi napisami</em> (mapy: raven4444)</td>
+    <td align="center">✅ <em>Mapy misji z polskimi napisami</em> (kampania podstawowa: mapy raven4444)</td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="docs/screenshots/mapa_pietro.jpg" width="50%" alt="Mapa posiadłości Bafforda, 1. piętro, z polskimi napisami"><br>✅ <em>Druga strona mapy: 1. piętro</em></td>
+    <td colspan="2"><img src="docs/screenshots/mapa_ttm_przed_po.jpg" alt="Fragment mapy Dziennego Portu: oryginał i wersja polska"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">✅ <em>Nasze mapy misji 21–24: oryginał (po lewej) i spolszczenie (po prawej), w pełnej rozdzielczości</em></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/mapa_ttm.jpg" alt="Mapa Dziennego Portu z polskimi napisami"></td>
+    <td><img src="docs/screenshots/ostrzezenie.jpg" alt="Polski ekran ostrzeżenia przy starcie gry"></td>
+  </tr>
+  <tr>
+    <td align="center">✅ <em>Dzienny Port (misja 22), cała strona mapy</em></td>
+    <td align="center">✅ <em>Ekran ostrzeżenia przy starcie gry</em></td>
   </tr>
 </table>
+
+<sub>Księgi, mapy misji 21–24 i ekran ostrzeżenia są wygenerowane z plików spolszczenia skryptem <code>tools/readme_images.py</code> (tekst, czcionki i mapy z instalatora, tło z gry), więc zawsze pokazują aktualną wersję. Pozostałe obrazy to zrzuty ekranu z gry.</sub>
 
 Tłumaczenie nie zostało jeszcze w całości sprawdzone przez wielu graczy — [pomóż je poprawić](#jak-pomóc).
 
@@ -219,25 +232,38 @@ Wszystkie znaki towarowe należą do ich właścicieli.
     <td align="center">✅ <em>Weapon and arrow names</em></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/list_cedryk.jpg" alt="An in-game letter in Polish, with Polish letters"></td>
-    <td><img src="docs/screenshots/list_bafford.jpg" alt="Another in-game letter in Polish"></td>
+    <td><img src="docs/screenshots/ksiazka_list.jpg" alt="A household notice in the game's handwriting font with Polish letters"></td>
+    <td><img src="docs/screenshots/ksiazka_kaligrafia.jpg" alt="A Hammerite journal in the game's calligraphy font with Polish letters"></td>
   </tr>
   <tr>
-    <td align="center">✅ <em>Letters and books, with Polish characters in the font</em></td>
-    <td align="center">✅ <em>Letters and books</em></td>
+    <td align="center">✅ <em>Letters: the original handwriting, with Polish letters</em></td>
+    <td align="center">✅ <em>Books: the original calligraphy, with Polish letters</em></td>
   </tr>
   <tr>
     <td><img src="docs/screenshots/napisy_film.jpg" alt="Polish subtitles in the intro cutscene"></td>
-    <td><img src="docs/screenshots/mapa.jpg" alt="Bafford's Manor map, ground floor, with Polish lettering"></td>
+    <td><img src="docs/screenshots/mapa.jpg" alt="Bafford's Manor map with Polish lettering"></td>
   </tr>
   <tr>
     <td align="center">✅ <em>Cutscene subtitles</em> (voice stays English)</td>
-    <td align="center">✅ <em>Mission maps with Polish lettering</em> (maps by raven4444)</td>
+    <td align="center">✅ <em>Mission maps with Polish lettering</em> (main campaign: maps by raven4444)</td>
   </tr>
   <tr>
-    <td colspan="2" align="center"><img src="docs/screenshots/mapa_pietro.jpg" width="50%" alt="Bafford's Manor map, first floor, with Polish lettering"><br>✅ <em>Second map page: first floor</em></td>
+    <td colspan="2"><img src="docs/screenshots/mapa_ttm_przed_po.jpg" alt="Detail of the Dayport map: original and Polish"></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">✅ <em>Our maps for missions 21–24: original (left) and Polish (right), at full resolution</em></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/mapa_ttm.jpg" alt="The Dayport map with Polish lettering"></td>
+    <td><img src="docs/screenshots/ostrzezenie.jpg" alt="The Polish start-up warning screen"></td>
+  </tr>
+  <tr>
+    <td align="center">✅ <em>Dayport (mission 22), the whole map page</em></td>
+    <td align="center">✅ <em>Start-up warning screen</em></td>
   </tr>
 </table>
+
+<sub>The books, the mission 21–24 maps and the warning screen are generated from the mod's own files by <code>tools/readme_images.py</code> (text, fonts and maps from the installer, backgrounds from the game), so they always show the current version. The other images are in-game screenshots.</sub>
 
 ### Requirements
 
@@ -362,6 +388,7 @@ applied to repeated lines with the same English and the same old Polish) and cut
 | `tools/warn_tool.py`, `tools/bc7.py` | Polish start-up warning screen (BC7 texture) |
 | `tools/check_subs.py`, `tools/review_sheet.py` | Quality checks, review sheet |
 | `tools/font_tool.py`, `tools/map_tool.py` | Polish book fonts; Polish Tarnished Mirror maps (both built from your own game files) |
+| `tools/readme_images.py` | Regenerates the README pictures of books, maps and the warning screen from the build output |
 
 ### Building
 

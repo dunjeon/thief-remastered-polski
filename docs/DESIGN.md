@@ -145,6 +145,7 @@ The game folder defaults to the Steam path; `THIEF_DIR` overrides it.
 | `tools/warn_tool.py`, `tools/bc7.py` | Build the Polish warning screen as BC7 DDS |
 | `tools/font_tool.py` | Add Polish letters to the game's two English book fonts |
 | `tools/map_tool.py` | Reletter the Tarnished Mirror maps from `translations/maps_pl.txt` (`build`, `preview`, `grid`) |
+| `tools/readme_images.py` | Render the README pictures (books in the Polish fonts on the game's HD pages, map before/after, warning screen) from the build output into `docs/screenshots/` |
 | `tools/check_subs.py` | Automated subtitle checks |
 | `tools/review_sheet.py` | Make the reviewer sheet, import reviewers' corrections |
 
